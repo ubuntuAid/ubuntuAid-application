@@ -1,0 +1,89 @@
+# ubuntuAid-application — CLAUDE.md
+
+Public web app for UbuntuAid: refugees read legal guides and request help (no account needed);
+providers (pro bono lawyers, paralegals) respond from a dashboard; the UbuntuAid team verifies and approves providers.
+Backend is Strapi 5 in `../ubuntuAid-backend`. Versions: latest stable, Node 24 LTS — see "Versions policy" in `../CLAUDE.md`.
+Workspace context and the plan:
+`../CLAUDE.md` and `../ROADMAP.md`.
+
+## Status — read first
+- Rebuild in progress on branch **`nextjs`**. The old React + Vite app lives in `legacy/`
+  as a design/content reference only — don't add features to it; delete it at launch.
+- `main` still deploys the old Vite app until the Next.js app reaches feature parity.
+
+## Stack
+Next.js (App Router) · TypeScript (strict) · Tailwind CSS · `next-intl` (en, fr, sw, ar + RTL)
+· `next/image` with Cloudinary · zod for validation · deployed on Vercel (or Netlify).
+
+## Commands
+```bash
+npm install
+npm run dev        # http://localhost:3000
+npm run build      # production build — must pass before every PR
+npm run start
+npm run lint
+npm run typecheck  # tsc --noEmit
+```
+`.env.local` (never commit; keep `.env.example` in sync):
+```
+STRAPI_URL=http://localhost:1337
+STRAPI_API_TOKEN=          # read-only token from Strapi admin → Settings → API Tokens
+REVALIDATE_SECRET=         # shared with the Strapi webhook
+NEXT_PUBLIC_SITE_URL=http://localhost:3000
+```
+Only `NEXT_PUBLIC_*` vars reach the browser — never put tokens there.
+
+## Layout
+```
+src/
+  app/[locale]/
+    layout.tsx               html lang/dir, header, footer, NextIntlClientProvider
+    page.tsx                 home
+    guides/[slug]/page.tsx   static + revalidated
+    providers/page.tsx, providers/[slug]/page.tsx
+    help/page.tsx            Get Help flow (client form → server action)
+    help/status/page.tsx     check request by reference code
+    dashboard/...            provider area (protected by proxy.ts)
+    login/, offer-aid/
+  app/api/revalidate/route.ts   Strapi webhook target
+  actions/                   server actions (createHelpRequest, submitReview, login…)
+  components/                ui/ (buttons, inputs), layout/, providers/, guides/, help/
+  lib/strapi.ts              typed server-only Strapi client (`import 'server-only'`)
+  lib/media.ts               image URL helper
+  lib/auth.ts                read/write httpOnly session cookie
+  i18n/                      routing.ts, request.ts
+  messages/{en,fr,sw,ar}.json
+  proxy.ts                   locale detection + /dashboard protection (Next.js 16 name for middleware.ts)
+```
+
+## Conventions
+- **Server Components by default.** Add `"use client"` only for interactivity (forms,
+  language switcher, menus). Keep client components small.
+- **All Strapi calls go through `src/lib/strapi.ts` on the server.** No direct browser calls to
+  Strapi, no hard-coded hosts. Use cache tags (`provider`, `guide`, …) so `/api/revalidate`
+  can refresh exactly what changed.
+- Strapi 5 responses are flat (`item.name`, `item.documentId`). Type every response.
+- Public content pages are static (`generateStaticParams`) with on-demand revalidation.
+- Mutations use **server actions** with zod validation; return field errors inline — never `alert()`.
+- **Every user-facing string uses next-intl** (`useTranslations` / `getTranslations`). Add keys
+  to all four message files; English is the fallback. Check Arabic layout with `dir="rtl"` —
+  use logical Tailwind classes (`ms-`, `me-`, `ps-`, `pe-`, `start-`, `end-`), not `ml-`/`mr-`.
+- Every page sets `generateMetadata` (title, description, alternates per locale).
+- **Low-bandwidth first:** test at 360px and "Slow 3G"; `next/image` with sizes; no heavy
+  client libraries (no carousels/sliders, no UI kits); fonts via `next/font`.
+- Accessible: semantic HTML, `<label htmlFor>`, focus states, colour contrast AA.
+- **Typography:** brand font **Atkinson Hyperlegible Next** (variable, wght 200–800, self-hosted
+  via `@fontsource-variable/atkinson-hyperlegible-next` + `next/font/local`; never a runtime request
+  to fonts.googleapis.com, never a CSS `@import`). Latin subset, **normal style only** (no italic file).
+  It has no Arabic glyphs: for `ar` use the **system Arabic font** stack
+  (`"Noto Sans Arabic", "Noto Naskh Arabic", "Segoe UI", Tahoma, system-ui`) via `:root:lang(ar)` —
+  no Arabic font download (Android already ships Noto Arabic).
+- Brand colours as Tailwind theme tokens: `brand-blue #0A72BA`, `brand-green #6AA84F`.
+- Auth: Strapi JWT lives only in an httpOnly, secure, sameSite cookie set by a server action.
+  The help-request flow never requires login.
+
+## Never
+- Expose `STRAPI_API_TOKEN` or any private field to the client or the console.
+- Show demo/sample people as real providers, or use photos without consent.
+- Add Bootstrap or another UI library alongside Tailwind.
+- Store personal data in `localStorage`.
