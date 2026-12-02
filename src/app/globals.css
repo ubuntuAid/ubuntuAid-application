@@ -8,7 +8,19 @@
 }
 
 @theme inline {
-  --font-sans: var(--font-roboto), system-ui, sans-serif;
+  /* Resolved per language below. */
+  --font-sans: var(--font-app);
+}
+
+:root {
+  --font-app: var(--font-atkinson), system-ui, sans-serif;
+}
+
+/* Atkinson has no Arabic glyphs: use system fonts, with nothing to download. */
+:root:lang(ar) {
+  --font-app:
+    "Noto Sans Arabic", "Noto Naskh Arabic", "Segoe UI", Tahoma, system-ui,
+    sans-serif;
 }
 
 :focus-visible {
