@@ -32,7 +32,7 @@ export type Provider = {
   locations?: { id: number; district: string; country: string }[];
   phone?: string | null;
   acceptsProBono: boolean;
-  verified: boolean;
+  verificationStatus: "pending" | "verified" | "rejected" | "suspended";
   isDemo: boolean;
 } & Partial<Record<(typeof profileSections)[number], ProfileEntry[]>>;
 

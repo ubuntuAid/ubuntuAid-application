@@ -8,7 +8,7 @@ export async function Badges({ provider }: { provider: Provider }) {
       {provider.isDemo && (
         <li className="rounded bg-amber-200 px-2 py-1">{t("demo")}</li>
       )}
-      {provider.verified && !provider.isDemo && (
+      {provider.verificationStatus === "verified" && !provider.isDemo && (
         <li className="rounded bg-brand-green-dark px-2 py-1 text-white">
           {t("verified")}
         </li>
