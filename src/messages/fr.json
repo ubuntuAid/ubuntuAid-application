@@ -1,37 +1,82 @@
 {
   "nav": {
-    "home": "Accueil",
-    "providers": "Aide juridique",
+    "help": "Demander de l’aide",
+    "guides": "Guides",
+    "lawyers": "Nos juristes",
     "about": "À propos",
+    "signIn": "Se connecter",
     "main": "Navigation principale",
     "menu": "Menu",
     "language": "Langue",
-    "skip": "Aller au contenu",
-    "help": "Demander de l’aide",
-    "status": "Suivre ma demande",
-    "offer": "Proposer de l’aide",
-    "signIn": "Connexion des aidants"
+    "skip": "Aller au contenu"
   },
   "footer": {
-    "rights": "© UbuntuAid"
+    "rights": "© UbuntuAid",
+    "links": {
+      "help": "Aide",
+      "guides": "Guides",
+      "lawyers": "Juristes",
+      "about": "À propos",
+      "status": "Suivre votre demande",
+      "offer": "Proposer de l’aide",
+      "terms": "Conditions",
+      "privacy": "Confidentialité"
+    }
   },
   "home": {
-    "metaTitle": "UbuntuAid : aide juridique pour les réfugiés",
-    "title": "Redonner espoir, bâtir l’avenir",
-    "intro": "UbuntuAid aide les réfugiés et les migrants à trouver des informations juridiques et une aide juridique gratuite.",
-    "findProvider": "Trouver une aide juridique",
+    "metaTitle": "UbuntuAid: Aide juridique gratuite pour les réfugiés",
     "ubuntuTitle": "Le sens d’Ubuntu",
     "ubuntu": "Ubuntu (ou-boun-tou) signifie « l’humanité envers les autres ». UbuntuAid apporte cet esprit aux réfugiés et aux demandeurs d’asile.",
-    "getHelp": "Demander de l’aide"
+    "title": "Aide juridique gratuite pour les réfugiés",
+    "intro": "Expliquez-nous votre problème. Un juriste vérifié peut vous aider, sans créer de compte.",
+    "getHelp": "Demander de l’aide",
+    "offerAid": "Proposer de l’aide",
+    "asked": "Vous avez déjà demandé de l’aide ?",
+    "checkRequest": "Suivre votre demande",
+    "how": {
+      "title": "Comment ça marche",
+      "tell": "Expliquez-nous votre problème",
+      "match": "Nous vous mettons en relation avec un juriste vérifié",
+      "help": "Recevez une aide gratuite"
+    },
+    "ways": {
+      "title": "Contactez-nous à votre façon",
+      "soon": "Bientôt disponible",
+      "web": {
+        "title": "Web",
+        "text": "Répondez à quelques questions sur ce site."
+      },
+      "sms": {
+        "title": "SMS",
+        "text": "Demandez par SMS depuis n’importe quel téléphone."
+      },
+      "call": {
+        "title": "Appel téléphonique",
+        "text": "Appelez, nous vous aidons à faire votre demande."
+      }
+    },
+    "topics": "Guides par thème",
+    "lawyers": {
+      "title": "Nos juristes",
+      "none": "Nos premiers juristes vérifiés apparaîtront ici.",
+      "all": "Voir tous les juristes"
+    },
+    "forLawyers": {
+      "label": "Pour les juristes",
+      "title": "Offrez votre expertise",
+      "text": "Rejoignez-nous comme avocat, parajuriste ou organisation d’aide juridique. Notre équipe vérifie chaque candidature."
+    }
   },
   "about": {
     "title": "À propos d’UbuntuAid",
-    "why": "Nous voulons que les réfugiés puissent accéder à la justice, comprendre la loi et s’en servir."
+    "why": "Nous voulons que les réfugiés puissent accéder à la justice, comprendre la loi et s’en servir.",
+    "ubuntu": "Ubuntu (ou-boun-tou) signifie « l’humanité envers les autres ». UbuntuAid apporte cet esprit aux réfugiés et aux demandeurs d’asile.",
+    "ubuntuTitle": "Ce que signifie Ubuntu"
   },
   "providers": {
-    "title": "Aide juridique",
-    "intro": "Avocats, parajuristes et organisations d’aide juridique.",
-    "empty": "Aucun intervenant n’est encore répertorié.",
+    "title": "Nos juristes",
+    "intro": "Avocats, parajuristes et organisations d’aide juridique vérifiés.",
+    "empty": "Aucun juriste pour le moment.",
     "demo": "Profil de démonstration : personne fictive",
     "verified": "Vérifié",
     "proBono": "Aide gratuite (pro bono)",
@@ -133,8 +178,8 @@
     "values": {
       "new": "Reçue",
       "triaged": "En cours d’examen",
-      "assigned": "Confiée à un aidant",
-      "in_progress": "Un aidant s’en occupe",
+      "assigned": "Confiée à un juriste",
+      "in_progress": "Un juriste s’en occupe",
       "referred": "Orientée vers un autre service",
       "closed": "Clôturée"
     },
@@ -195,12 +240,14 @@
     "signIn": "Se connecter"
   },
   "login": {
-    "title": "Connexion des aidants",
-    "intro": "Pour les aidants juridiques. Pour demander de l’aide, aucune connexion n’est nécessaire.",
+    "title": "Se connecter",
     "email": "E-mail",
     "password": "Mot de passe",
     "send": "Se connecter",
     "wait": "Veuillez patienter…",
+    "forgot": "Mot de passe oublié ?",
+    "needHelp": "Besoin d’aide juridique ? Aucun compte n’est nécessaire.",
+    "getHelp": "Demander de l’aide",
     "errors": {
       "wrong": "E-mail ou mot de passe incorrect.",
       "tooMany": "Trop d’essais. Réessayez plus tard.",
@@ -208,16 +255,15 @@
     }
   },
   "dashboard": {
-    "title": "Demandes qui me sont confiées",
-    "intro": "Pour les aidants juridiques.",
+    "title": "Tableau de bord",
+    "intro": "Votre compte UbuntuAid.",
     "loading": "Chargement…",
-    "none": "Aucune demande ne vous est encore confiée.",
+    "none": "Aucune demande pour le moment.",
     "location": "Lieu",
     "phone": "Téléphone",
     "previous": "Précédent",
     "next": "Suivant",
     "signOut": "Se déconnecter",
-    "noProfile": "Ce compte n’a pas de profil d’aidant.",
     "unavailable": "Chargement impossible. Réessayez plus tard.",
     "application": {
       "pending": {
@@ -232,6 +278,51 @@
         "title": "Votre compte est suspendu",
         "text": "Vous ne pouvez pas voir les demandes. Contactez l’équipe UbuntuAid."
       }
+    },
+    "assignedTitle": "Demandes qui me sont confiées",
+    "partnerTitle": "Demandes de votre organisation",
+    "nothing": "Rien à afficher pour ce compte. Contactez l’équipe UbuntuAid si vous attendiez autre chose."
+  },
+  "forgot": {
+    "title": "Mot de passe oublié",
+    "intro": "Saisissez votre e-mail : nous vous enverrons un lien pour choisir un nouveau mot de passe.",
+    "email": "E-mail",
+    "send": "Envoyer le lien",
+    "wait": "Veuillez patienter…",
+    "sent": "Si un compte utilise cet e-mail, un lien vous est envoyé.",
+    "errors": {
+      "tooMany": "Trop d’essais. Réessayez plus tard.",
+      "network": "Un problème est survenu. Réessayez."
     }
+  },
+  "reset": {
+    "title": "Choisissez un nouveau mot de passe",
+    "password": "Nouveau mot de passe",
+    "hint": "Au moins 10 caractères.",
+    "send": "Enregistrer",
+    "wait": "Veuillez patienter…",
+    "done": "Votre mot de passe est modifié.",
+    "signIn": "Se connecter",
+    "again": "Demander un nouveau lien",
+    "errors": {
+      "invalid": "Ce lien est invalide ou expiré. Demandez-en un nouveau.",
+      "short": "Utilisez au moins 10 caractères.",
+      "tooMany": "Trop d’essais. Réessayez plus tard.",
+      "network": "Un problème est survenu. Réessayez."
+    }
+  },
+  "guides": {
+    "title": "Guides par thème",
+    "intro": "Des informations simples sur vos droits, vérifiées par un juriste avant publication.",
+    "none": "Pas encore de guide.",
+    "getHelp": "Demander de l’aide"
+  },
+  "terms": {
+    "title": "Conditions d’utilisation",
+    "pending": "Cette page est en cours de rédaction. Un juriste la relira avant le lancement d’UbuntuAid."
+  },
+  "privacy": {
+    "title": "Confidentialité",
+    "pending": "Cette page est en cours de rédaction. Un juriste la relira avant le lancement d’UbuntuAid."
   }
 }

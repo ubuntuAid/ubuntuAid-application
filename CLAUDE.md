@@ -41,7 +41,7 @@ src/
     layout.tsx               html lang/dir, header, footer, NextIntlClientProvider
     page.tsx                 home
     guides/[slug]/page.tsx   static + revalidated
-    providers/page.tsx, providers/[slug]/page.tsx
+    our-lawyers/page.tsx, our-lawyers/[slug]/page.tsx
     help/page.tsx            Get Help flow (client form → server action)
     help/status/page.tsx     check request by reference code
     dashboard/...            provider area (protected by proxy.ts)
@@ -56,6 +56,30 @@ src/
   messages/{en,fr,sw,ar}.json
   proxy.ts                   locale detection + /dashboard protection (Next.js 16 name for middleware.ts)
 ```
+
+## Navigation & design
+Keep these unless the team decides otherwise.
+- **Header:** logo | Get help, Guides, Our lawyers, About | language dropdown (globe icon) |
+  "Sign in". Mobile: slide-out menu. Nothing else goes in the main nav (links in
+  `components/layout/links.ts`).
+- **"Our lawyers"** is the name everywhere, at `/our-lawyers` (`/providers` redirects).
+- **One "Sign in" page** for all accounts, with no "helper" wording: email, password, "Forgot
+  password?", and "Need legal help? You don't need an account. Get help". After sign-in,
+  `/dashboard` shows by role: verified provider (assigned requests), other providers
+  (application status), partner (organisation requests, summary fields only), else a neutral note.
+- **"Check my request"** is not in the nav: under the hero button, on the confirmation screen,
+  in the reference-code SMS and in the footer.
+- **"Offer aid"** is the hero's secondary link, the "For lawyers" home section and a footer link.
+- **Home, in order:** hero → How it works (3 steps) → Reach us your way (web; SMS and call
+  marked "coming soon" until built) → Guides by topic → 3 verified lawyers + "See all lawyers"
+  → For lawyers → footer.
+- **Style:** white, generous spacing, max width 1100px, Atkinson Hyperlegible Next, large calm
+  headings, `rounded-xl` cards with thin borders and minimal shadow, `brand-blue` for primary
+  actions, `brand-green-dark` for accents (never light green on white for text), `lucide-react`
+  line icons, no carousels, no large photos (never distressing images of refugees). Use the
+  classes in `components/ui/styles.ts` on every page.
+- **Mobile first:** check at 360px, on slow 3G and on `/ar` (RTL); tap targets at least 44px;
+  visible focus states; menus work without JavaScript (`<details>`).
 
 ## Conventions
 - **Server Components by default.** Add `"use client"` only for interactivity (forms,

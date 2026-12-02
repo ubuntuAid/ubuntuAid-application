@@ -1,3 +1,4 @@
+import { narrow, h1, lead, textLink } from "@/components/ui/styles";
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
@@ -18,9 +19,9 @@ export async function generateMetadata({
 export default async function Help() {
   const t = await getTranslations("helpStart");
   return (
-    <div className="mx-auto max-w-xl px-4 py-8">
-      <h1 className="text-2xl font-bold">{t("title")}</h1>
-      <p className="mt-2">{t("intro")}</p>
+    <div className={narrow}>
+      <h1 className={h1}>{t("title")}</h1>
+      <p className={lead}>{t("intro")}</p>
       <h2 className="mt-6 font-bold">{t("choose")}</h2>
       <ul className="mt-3 grid gap-3">
         {routing.locales.map((locale) => (
@@ -30,7 +31,7 @@ export default async function Help() {
               locale={locale}
               lang={locale}
               prefetch={false}
-              className="block rounded border border-brand-blue px-4 py-4 text-center text-lg font-bold text-brand-blue"
+              className="flex min-h-14 items-center justify-center rounded-xl border border-neutral-300 px-4 text-lg font-bold text-brand-blue hover:border-brand-blue"
             >
               {localeNames[locale]}
             </Link>
@@ -38,7 +39,7 @@ export default async function Help() {
         ))}
       </ul>
       <p className="mt-6">
-        <Link href="/help/status" className="text-brand-blue underline">
+        <Link href="/help/status" className={textLink}>
           {t("check")}
         </Link>
       </p>

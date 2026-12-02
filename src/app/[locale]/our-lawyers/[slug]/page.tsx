@@ -4,12 +4,13 @@ import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { getTranslations } from "next-intl/server";
 import { Badges } from "@/components/providers/Badges";
+import { h1, primaryClass, wide } from "@/components/ui/styles";
 import { routing, type Locale } from "@/i18n/routing";
 import { mediaProps } from "@/lib/media";
 import { pageMetadata } from "@/lib/metadata";
 import { getProvider, getProviders, profileSections } from "@/lib/strapi";
 
-type Props = PageProps<"/[locale]/providers/[slug]">;
+type Props = PageProps<"/[locale]/our-lawyers/[slug]">;
 
 export async function generateStaticParams() {
   const providers = await getProviders(routing.defaultLocale);
@@ -27,7 +28,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const t = await getTranslations({ locale, namespace: "providers" });
   return pageMetadata(
     locale,
-    `/providers/${slug}`,
+    `/our-lawyers/${slug}`,
     provider.name,
     t(`type.${provider.type}`),
   );
@@ -37,7 +38,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 // Unknown slugs get their HTTP 404 from proxy.ts, before streaming starts.
 export default function ProviderPage({ params }: Props) {
   return (
-    <article className="mx-auto max-w-3xl px-4 py-10">
+    <article className={wide}>
       <Suspense fallback={<ProfileSkeleton />}>
         <ProviderProfile params={params} />
       </Suspense>
@@ -70,7 +71,7 @@ async function ProviderProfile({ params }: Pick<Props, "params">) {
           className="mb-4 h-auto w-40 rounded-xl"
         />
       )}
-      <h1 className="text-3xl font-bold">
+      <h1 className={h1}>
         <bdi>{provider.name}</bdi>
       </h1>
       <p>{t(`type.${provider.type}`)}</p>
@@ -90,7 +91,7 @@ async function ProviderProfile({ params }: Pick<Props, "params">) {
       {provider.phone && !provider.isDemo && (
         <a
           href={`tel:${provider.phone}`}
-          className="mt-4 inline-block rounded bg-brand-blue px-4 py-3 font-bold text-white"
+          className={`mt-4 ${primaryClass}`}
         >
           {t("call")} <bdi dir="ltr">{provider.phone}</bdi>
         </a>

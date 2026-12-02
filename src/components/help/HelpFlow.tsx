@@ -1,5 +1,6 @@
 "use client";
 
+import { card, h1, textLink } from "@/components/ui/styles";
 import { useActionState, useEffect, useRef } from "react";
 import { helpStep } from "@/actions/help";
 import {
@@ -35,17 +36,17 @@ export function HelpFlow({ locale, areas, t }: Props) {
   if (step === "done") {
     return (
       <div>
-        <h1 ref={heading} tabIndex={-1} className="text-2xl font-bold">
+        <h1 ref={heading} tabIndex={-1} className={h1}>
           {t.done.title}
         </h1>
         <p className="mt-4">{t.done.code}</p>
-        <p dir="ltr" className="my-3 text-center text-4xl font-black">
+        <p dir="ltr" className={`my-4 text-center text-4xl font-bold ${card}`}>
           {state.referenceCode}
         </p>
         <p className="font-bold">{t.done.keep}</p>
         <p className="mt-3">{t.done.next}</p>
         <p className="mt-6">
-          <Link href="/help/status" className="text-brand-blue underline">
+          <Link href="/help/status" className={textLink}>
             {t.done.check}
           </Link>
         </p>
@@ -72,7 +73,7 @@ export function HelpFlow({ locale, areas, t }: Props) {
           .replace("#", String(number))
           .replace("%", String(HELP_STEPS.length))}
       </p>
-      <h1 ref={heading} tabIndex={-1} className="text-2xl font-bold">
+      <h1 ref={heading} tabIndex={-1} className={h1}>
         {t[step].title}
       </h1>
       <ErrorMessage>{state.error && t.errors[state.error]}</ErrorMessage>
@@ -188,7 +189,7 @@ export function HelpFlow({ locale, areas, t }: Props) {
           value="resend"
           formNoValidate
           disabled={pending}
-          className="mt-4 py-2 text-brand-blue underline"
+          className={`mt-4 ${textLink}`}
         >
           {t.code.resend}
         </button>

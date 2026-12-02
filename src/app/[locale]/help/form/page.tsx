@@ -1,3 +1,4 @@
+import { narrow } from "@/components/ui/styles";
 import type { Metadata } from "next";
 import { locale as rootLocale } from "next/root-params";
 import { getMessages, getTranslations } from "next-intl/server";
@@ -21,7 +22,7 @@ export default async function HelpForm() {
     getMessages(),
   ]);
   return (
-    <div className="mx-auto max-w-xl px-4 py-8">
+    <div className={narrow}>
       {areas.length ? (
         <HelpFlow locale={locale} areas={areas} t={help} />
       ) : (

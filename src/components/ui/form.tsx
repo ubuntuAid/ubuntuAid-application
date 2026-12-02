@@ -1,12 +1,8 @@
 import type { ComponentProps } from "react";
 import { HONEYPOT } from "@/lib/form";
+import { inputClass, primaryClass, secondaryClass } from "./styles";
 
-export const inputClass =
-  "mt-1 block w-full rounded border border-neutral-500 bg-white px-3 py-3 text-base";
-export const primaryClass =
-  "rounded bg-brand-blue px-6 py-3 font-bold text-white disabled:opacity-60";
-export const secondaryClass =
-  "rounded border border-brand-blue px-6 py-3 font-bold text-brand-blue disabled:opacity-60";
+export { inputClass, primaryClass, secondaryClass };
 
 export function Field({
   label,
@@ -38,7 +34,7 @@ export function Choice({
   ...props
 }: ComponentProps<"input"> & { label: string }) {
   return (
-    <label className="flex cursor-pointer items-start gap-3 py-2">
+    <label className="flex min-h-11 cursor-pointer items-start gap-3 py-2.5">
       <input className="mt-1 size-5 shrink-0" {...props} />
       <span>{label}</span>
     </label>
@@ -49,7 +45,7 @@ export function ErrorMessage({ children }: { children?: string }) {
   return children ? (
     <p
       role="alert"
-      className="mt-4 rounded border border-red-700 bg-red-50 p-3 text-red-800"
+      className="mt-4 rounded-lg border border-red-700 bg-red-50 p-3 text-red-800"
     >
       {children}
     </p>

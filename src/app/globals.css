@@ -27,3 +27,19 @@
   outline: 3px solid var(--color-brand-blue);
   outline-offset: 2px;
 }
+/* Mobile menu: slides in from the end side (left in Arabic). */
+@media (prefers-reduced-motion: no-preference) {
+  details[open] > .menu-panel {
+    animation: menu-in 0.2s ease-out;
+  }
+}
+
+@keyframes menu-in {
+  from {
+    translate: var(--menu-from, 100%) 0;
+  }
+}
+
+:root:dir(rtl) {
+  --menu-from: -100%;
+}

@@ -7,7 +7,7 @@ import { SESSION_COOKIE } from "./lib/session";
 const handleLocale = createMiddleware(routing);
 
 const providerPath = new RegExp(
-  `^/(${routing.locales.join("|")})/providers/([^/]+)/?$`,
+  `^/(${routing.locales.join("|")})/our-lawyers/([^/]+)/?$`,
 );
 
 /**

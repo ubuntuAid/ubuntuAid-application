@@ -102,6 +102,27 @@ export async function getPracticeAreas(
   return areas.map(({ documentId, name, slug }) => ({ documentId, name, slug }));
 }
 
+export type Guide = {
+  documentId: string;
+  title: string;
+  slug: string;
+  summary?: string | null;
+  practiceArea?: PracticeArea | null;
+};
+
+export async function getGuides(locale: Locale): Promise<Guide[]> {
+  "use cache";
+  cacheTag("legal-guide", "practice-area");
+  cacheLife("hours");
+  return fetchLocalised<Guide>("legal-guides", locale, {
+    "fields[0]": "title",
+    "fields[1]": "slug",
+    "fields[2]": "summary",
+    "populate[0]": "practiceArea",
+    sort: "title:asc",
+  });
+}
+
 const providerPopulate: Record<string, string> = Object.fromEntries(
   ["photo", "practiceAreas", "locations", ...profileSections].map(
     (field, i) => [`populate[${i}]`, field],

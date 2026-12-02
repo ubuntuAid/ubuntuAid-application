@@ -23,7 +23,7 @@ export default async function DashboardPage({
   const locale = (await rootLocale()) as Locale;
   const t = await getTranslations("dashboard");
   return (
-    <div className="mx-auto max-w-3xl px-4 py-8">
+    <div className="mx-auto max-w-3xl px-5 py-10 sm:py-16">
       <Suspense fallback={<p>{t("loading")}</p>}>
         <Dashboard locale={locale} searchParams={searchParams} />
       </Suspense>

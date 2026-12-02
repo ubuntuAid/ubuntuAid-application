@@ -1,34 +1,28 @@
 import { redirect } from "next/navigation";
 import { getTranslations } from "next-intl/server";
 import { signOut } from "@/actions/auth";
-import type { RequestStatus } from "@/actions/status";
 import { secondaryClass } from "@/components/ui/form";
-import { Link } from "@/i18n/navigation";
+import { h1, lead } from "@/components/ui/styles";
 import type { Locale } from "@/i18n/routing";
 import { callStrapi } from "@/lib/api";
 import { getSession } from "@/lib/auth";
-import { getPracticeAreas } from "@/lib/strapi";
+import { RequestList } from "./RequestList";
 
-type Application = {
-  data: {
-    name: string;
-    verificationStatus: "pending" | "verified" | "rejected" | "suspended";
-  };
-};
-
-type Requests = {
-  data: {
-    documentId: string;
-    referenceCode: string;
-    language: Locale;
-    status: RequestStatus;
-    createdAt: string;
-    description?: string | null;
-    contactPhone: string;
-    location?: string | null;
-    practiceArea: { documentId: string; name: string } | null;
-  }[];
-  meta: { pagination: { page: number; pageCount: number } };
+type Account = {
+  data:
+    | {
+        role: "provider";
+        provider: {
+          name: string;
+          verificationStatus:
+            | "pending"
+            | "verified"
+            | "rejected"
+            | "suspended";
+        };
+      }
+    | { role: "partner"; organisation: { name: string } }
+    | { role: "other" };
 };
 
 export async function Dashboard({
@@ -41,138 +35,67 @@ export async function Dashboard({
   const token = await getSession();
   if (!token) redirect(`/${locale}/login`);
 
-  const application = await callStrapi<Application>("my/provider", { token });
+  const result = await callStrapi<Account>("my/account", { token });
   // An expired or revoked token: sign in again.
-  if (!application.ok && application.status === 401) {
-    redirect(`/${locale}/login`);
-  }
+  if (!result.ok && result.status === 401) redirect(`/${locale}/login`);
 
   const t = await getTranslations("dashboard");
   const leave = (
-    <form action={signOut} className="mt-8">
+    <form action={signOut} className="mt-10">
       <input type="hidden" name="locale" value={locale} />
       <button type="submit" className={secondaryClass}>
         {t("signOut")}
       </button>
     </form>
   );
-
-  if (!application.ok) {
-    return (
-      <>
-        <h1 className="text-2xl font-bold">{t("title")}</h1>
-        <p className="mt-3">
-          {[403, 404].includes(application.status)
-            ? t("noProfile")
-            : t("unavailable")}
-        </p>
-        {leave}
-      </>
-    );
-  }
-
-  const { name, verificationStatus } = application.data.data;
-  if (verificationStatus !== "verified") {
-    return (
-      <>
-        <h1 className="text-2xl font-bold">
-          {t(`application.${verificationStatus}.title`)}
-        </h1>
+  const message = (title: string, text: string, name?: string) => (
+    <>
+      <h1 className={h1}>{title}</h1>
+      {name && (
         <p className="mt-2">
           <bdi>{name}</bdi>
         </p>
-        <p className="mt-3">{t(`application.${verificationStatus}.text`)}</p>
-        {leave}
-      </>
-    );
+      )}
+      <p className={lead}>{text}</p>
+      {leave}
+    </>
+  );
+
+  // Roles without a dashboard are refused by Strapi (403).
+  const account = result.ok ? result.data.data : null;
+  if (!account && !result.ok && result.status !== 403) {
+    return message(t("title"), t("unavailable"));
+  }
+  if (!account || account.role === "other") {
+    return message(t("title"), t("nothing"));
   }
 
-  const page = Math.max(1, Number((await searchParams).page) || 1);
-  const [requests, areas, language, status] = await Promise.all([
-    callStrapi<Requests>(`my/help-requests?page=${page}`, { token }),
-    getPracticeAreas(locale),
-    getTranslations("languageNames"),
-    getTranslations("status.values"),
-  ]);
-  const areaNames = new Map(areas.map((a) => [a.documentId, a.name]));
-  const date = new Intl.DateTimeFormat(locale, {
-    dateStyle: "medium",
-    timeZone: "Africa/Kampala",
-  });
+  if (account.role === "provider") {
+    const { name, verificationStatus } = account.provider;
+    if (verificationStatus !== "verified") {
+      return message(
+        t(`application.${verificationStatus}.title`),
+        t(`application.${verificationStatus}.text`),
+        name,
+      );
+    }
+  }
 
+  const partner = account.role === "partner";
+  const { page } = await searchParams;
   return (
     <>
-      <p>
-        <bdi>{name}</bdi>
+      <p className="text-neutral-700">
+        <bdi>
+          {partner ? account.organisation.name : account.provider.name}
+        </bdi>
       </p>
-      <h1 className="text-2xl font-bold">{t("title")}</h1>
-      {!requests.ok ? (
-        <p className="mt-4">{t("unavailable")}</p>
-      ) : requests.data.data.length === 0 ? (
-        <p className="mt-4">{t("none")}</p>
-      ) : (
-        <ul className="mt-4 grid gap-4">
-          {requests.data.data.map((request) => (
-            <li
-              key={request.documentId}
-              className="rounded-xl border border-neutral-300 p-4"
-            >
-              <h2 className="text-lg font-bold">
-                <bdi>{request.referenceCode}</bdi> · {status(request.status)}
-              </h2>
-              <p>
-                {request.practiceArea &&
-                  (areaNames.get(request.practiceArea.documentId) ??
-                    request.practiceArea.name)}
-              </p>
-              <p className="text-sm text-neutral-700">
-                {date.format(new Date(request.createdAt))} ·{" "}
-                {language(request.language)}
-              </p>
-              {request.description && (
-                <p dir="auto" className="mt-2 break-words whitespace-pre-wrap">
-                  {request.description}
-                </p>
-              )}
-              {request.location && (
-                <p className="mt-2">
-                  {t("location")}: <bdi>{request.location}</bdi>
-                </p>
-              )}
-              <p className="mt-2">
-                {t("phone")}:{" "}
-                <a
-                  href={`tel:${request.contactPhone}`}
-                  dir="ltr"
-                  className="text-brand-blue underline"
-                >
-                  {request.contactPhone}
-                </a>
-              </p>
-            </li>
-          ))}
-        </ul>
-      )}
-      {requests.ok && requests.data.meta.pagination.pageCount > 1 && (
-        <nav className="mt-4 flex gap-6">
-          {page > 1 && (
-            <Link
-              href={`/dashboard?page=${page - 1}`}
-              className="text-brand-blue underline"
-            >
-              {t("previous")}
-            </Link>
-          )}
-          {page < requests.data.meta.pagination.pageCount && (
-            <Link
-              href={`/dashboard?page=${page + 1}`}
-              className="text-brand-blue underline"
-            >
-              {t("next")}
-            </Link>
-          )}
-        </nav>
-      )}
+      <h1 className={h1}>{partner ? t("partnerTitle") : t("assignedTitle")}</h1>
+      <RequestList
+        locale={locale}
+        token={token}
+        page={Math.max(1, Number(page) || 1)}
+      />
       {leave}
     </>
   );

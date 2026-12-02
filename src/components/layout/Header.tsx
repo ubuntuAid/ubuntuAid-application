@@ -1,50 +1,63 @@
 import Image from "next/image";
+import { locale as rootLocale } from "next/root-params";
 import { Suspense } from "react";
 import { getTranslations } from "next-intl/server";
+import { container, secondaryClass } from "@/components/ui/styles";
 import { Link } from "@/i18n/navigation";
+import type { Locale } from "@/i18n/routing";
 import { LanguageSwitcher } from "./LanguageSwitcher";
 import { links } from "./links";
+import { MobileMenu } from "./MobileMenu";
 
 export async function Header() {
   const t = await getTranslations("nav");
-  const items = links.map(({ href, key }) => (
-    <li key={href}>
-      <Link href={href} className="block px-3 py-3 font-bold hover:underline">
-        {t(key)}
-      </Link>
-    </li>
-  ));
+  const locale = (await rootLocale()) as Locale;
+  const items = links.map(({ href, key }) => ({ href, label: t(key) }));
 
   return (
-    <header>
-      <div className="mx-auto flex max-w-5xl flex-wrap items-center justify-between gap-2 px-4 py-3">
-        <Link href="/">
+    <header className="border-b border-neutral-200">
+      <div className={`${container} flex min-h-16 items-center gap-2`}>
+        <Link href="/" className="flex min-h-11 items-center">
           <Image
             src="/ubuntuAid-logo.svg"
             alt="UbuntuAid"
             width={160}
             height={48}
-            className="h-10 w-auto"
+            className="h-9 w-auto"
             unoptimized
             loading="eager"
           />
         </Link>
-        <Suspense>
-          <LanguageSwitcher label={t("language")} />
-        </Suspense>
-      </div>
-      <nav aria-label={t("main")} className="bg-brand-green-dark text-white">
-        <div className="mx-auto max-w-5xl px-1">
-          {/* <details> gives a mobile menu with no JavaScript. */}
-          <details className="sm:hidden">
-            <summary className="cursor-pointer px-3 py-3 font-bold">
-              {t("menu")}
-            </summary>
-            <ul>{items}</ul>
-          </details>
-          <ul className="hidden gap-2 sm:flex">{items}</ul>
+        <nav aria-label={t("main")} className="ms-6 max-md:hidden">
+          <ul className="flex gap-1">
+            {items.map((item) => (
+              <li key={item.href}>
+                <Link
+                  href={item.href}
+                  className="flex min-h-11 items-center px-3 font-bold hover:underline"
+                >
+                  {item.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </nav>
+        <div className="ms-auto flex items-center gap-1">
+          <Suspense>
+            <LanguageSwitcher label={t("language")} current={locale} />
+          </Suspense>
+          <Link href="/login" className={`max-md:hidden ${secondaryClass}`}>
+            {t("signIn")}
+          </Link>
+          <Suspense>
+            <MobileMenu
+              label={t("menu")}
+              items={items}
+              signIn={t("signIn")}
+            />
+          </Suspense>
         </div>
-      </nav>
+      </div>
     </header>
   );
 }

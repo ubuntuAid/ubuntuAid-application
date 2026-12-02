@@ -1,3 +1,4 @@
+import { h1, h2, lead, narrow } from "@/components/ui/styles";
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import type { Locale } from "@/i18n/routing";
@@ -14,11 +15,11 @@ export async function generateMetadata({
 export default async function About() {
   const t = await getTranslations();
   return (
-    <div className="mx-auto max-w-3xl px-4 py-10">
-      <h1 className="text-3xl font-bold">{t("about.title")}</h1>
-      <p className="mt-4 text-lg">{t("about.why")}</p>
-      <h2 className="mt-8 text-2xl font-bold">{t("home.ubuntuTitle")}</h2>
-      <p className="mt-3">{t("home.ubuntu")}</p>
+    <div className={narrow}>
+      <h1 className={h1}>{t("about.title")}</h1>
+      <p className={lead}>{t("about.why")}</p>
+      <h2 className={`mt-10 ${h2}`}>{t("about.ubuntuTitle")}</h2>
+      <p className="mt-3">{t("about.ubuntu")}</p>
     </div>
   );
 }

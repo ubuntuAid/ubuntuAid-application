@@ -1,37 +1,82 @@
 {
   "nav": {
-    "home": "Home",
-    "providers": "Legal helpers",
+    "help": "Get help",
+    "guides": "Guides",
+    "lawyers": "Our lawyers",
     "about": "About",
+    "signIn": "Sign in",
     "main": "Main navigation",
     "menu": "Menu",
     "language": "Language",
-    "skip": "Skip to content",
-    "help": "Get help",
-    "status": "Check my request",
-    "offer": "Offer aid",
-    "signIn": "Helper sign in"
+    "skip": "Skip to content"
   },
   "footer": {
-    "rights": "© UbuntuAid"
+    "rights": "© UbuntuAid",
+    "links": {
+      "help": "Help",
+      "guides": "Guides",
+      "lawyers": "Lawyers",
+      "about": "About",
+      "status": "Check your request",
+      "offer": "Offer aid",
+      "terms": "Terms",
+      "privacy": "Privacy"
+    }
   },
   "home": {
-    "metaTitle": "UbuntuAid: legal help for refugees",
-    "title": "Restoring hope, building futures",
-    "intro": "UbuntuAid helps refugees and migrants find legal information and free legal help.",
-    "findProvider": "Find legal help",
+    "metaTitle": "UbuntuAid: Free legal help for refugees",
     "ubuntuTitle": "What Ubuntu means",
     "ubuntu": "Ubuntu (oo-boon-too) means “humanity to others”. UbuntuAid brings that spirit to refugees and asylum seekers.",
-    "getHelp": "Get help"
+    "title": "Free legal help for refugees",
+    "intro": "Tell us your problem. A verified lawyer can help you, and you do not need an account.",
+    "getHelp": "Get help",
+    "offerAid": "Offer aid",
+    "asked": "Already asked for help?",
+    "checkRequest": "Check your request",
+    "how": {
+      "title": "How it works",
+      "tell": "Tell us your problem",
+      "match": "We match you with a verified lawyer",
+      "help": "Get free help"
+    },
+    "ways": {
+      "title": "Reach us your way",
+      "soon": "Coming soon",
+      "web": {
+        "title": "Web",
+        "text": "Answer a few short questions on this site."
+      },
+      "sms": {
+        "title": "SMS",
+        "text": "Ask by text message from any phone."
+      },
+      "call": {
+        "title": "Phone call",
+        "text": "Call and we help you make your request."
+      }
+    },
+    "topics": "Guides by topic",
+    "lawyers": {
+      "title": "Our lawyers",
+      "none": "Our first verified lawyers will appear here.",
+      "all": "See all lawyers"
+    },
+    "forLawyers": {
+      "label": "For lawyers",
+      "title": "Offer your expertise",
+      "text": "Join as a lawyer, paralegal or legal aid organisation. Our team checks every application."
+    }
   },
   "about": {
     "title": "About UbuntuAid",
-    "why": "We want refugees to be able to reach justice, and to understand and use the law."
+    "why": "We want refugees to be able to reach justice, and to understand and use the law.",
+    "ubuntu": "Ubuntu (oo-boon-too) means “humanity to others”. UbuntuAid brings that spirit to refugees and asylum seekers.",
+    "ubuntuTitle": "What Ubuntu means"
   },
   "providers": {
-    "title": "Legal helpers",
-    "intro": "Lawyers, paralegals and legal aid organisations.",
-    "empty": "No legal helpers are listed yet.",
+    "title": "Our lawyers",
+    "intro": "Verified lawyers, paralegals and legal aid organisations.",
+    "empty": "No lawyers are listed yet.",
     "demo": "Demo profile: not a real person",
     "verified": "Verified",
     "proBono": "Free help (pro bono)",
@@ -133,8 +178,8 @@
     "values": {
       "new": "Received",
       "triaged": "Being reviewed",
-      "assigned": "Given to a legal helper",
-      "in_progress": "A helper is working on it",
+      "assigned": "Given to a lawyer",
+      "in_progress": "A lawyer is working on it",
       "referred": "Sent to another service",
       "closed": "Closed"
     },
@@ -195,12 +240,14 @@
     "signIn": "Sign in"
   },
   "login": {
-    "title": "Helper sign in",
-    "intro": "For legal helpers. If you need help, you do not need to sign in.",
+    "title": "Sign in",
     "email": "Email",
     "password": "Password",
     "send": "Sign in",
     "wait": "Please wait…",
+    "forgot": "Forgot password?",
+    "needHelp": "Need legal help? You don’t need an account.",
+    "getHelp": "Get help",
     "errors": {
       "wrong": "The email or password is wrong.",
       "tooMany": "Too many tries. Please wait and try later.",
@@ -208,16 +255,15 @@
     }
   },
   "dashboard": {
-    "title": "Requests assigned to me",
-    "intro": "For legal helpers.",
+    "title": "Dashboard",
+    "intro": "Your UbuntuAid account.",
     "loading": "Loading…",
-    "none": "No request is assigned to you yet.",
+    "none": "There are no requests yet.",
     "location": "Place",
     "phone": "Phone",
     "previous": "Previous",
     "next": "Next",
     "signOut": "Sign out",
-    "noProfile": "This account has no helper profile.",
     "unavailable": "We cannot load this now. Please try again later.",
     "application": {
       "pending": {
@@ -232,6 +278,51 @@
         "title": "Your account is paused",
         "text": "You cannot see requests now. Please contact the UbuntuAid team."
       }
+    },
+    "assignedTitle": "Requests assigned to me",
+    "partnerTitle": "Your organisation’s requests",
+    "nothing": "There is nothing to show for this account. Contact the UbuntuAid team if you expected something."
+  },
+  "forgot": {
+    "title": "Forgot password",
+    "intro": "Enter your email and we will send you a link to choose a new password.",
+    "email": "Email",
+    "send": "Send the link",
+    "wait": "Please wait…",
+    "sent": "If an account uses this email, a link is on its way.",
+    "errors": {
+      "tooMany": "Too many tries. Please wait and try later.",
+      "network": "Something went wrong. Please try again."
     }
+  },
+  "reset": {
+    "title": "Choose a new password",
+    "password": "New password",
+    "hint": "At least 10 characters.",
+    "send": "Save password",
+    "wait": "Please wait…",
+    "done": "Your password is changed.",
+    "signIn": "Sign in",
+    "again": "Ask for a new link",
+    "errors": {
+      "invalid": "This link is wrong or too old. Ask for a new one.",
+      "short": "Use at least 10 characters.",
+      "tooMany": "Too many tries. Please wait and try later.",
+      "network": "Something went wrong. Please try again."
+    }
+  },
+  "guides": {
+    "title": "Guides by topic",
+    "intro": "Plain information about your rights, checked by a lawyer before it is published.",
+    "none": "No guide yet.",
+    "getHelp": "Get help"
+  },
+  "terms": {
+    "title": "Terms",
+    "pending": "This page is being written. A lawyer will review it before UbuntuAid launches."
+  },
+  "privacy": {
+    "title": "Privacy",
+    "pending": "This page is being written. A lawyer will review it before UbuntuAid launches."
   }
 }

@@ -1,37 +1,82 @@
 {
   "nav": {
-    "home": "Mwanzo",
-    "providers": "Wasaidizi wa kisheria",
+    "help": "Pata msaada",
+    "guides": "Miongozo",
+    "lawyers": "Wanasheria wetu",
     "about": "Kuhusu",
+    "signIn": "Ingia",
     "main": "Urambazaji mkuu",
     "menu": "Menyu",
     "language": "Lugha",
-    "skip": "Ruka hadi maudhui",
-    "help": "Pata msaada",
-    "status": "Angalia ombi langu",
-    "offer": "Toa msaada",
-    "signIn": "Ingia (wasaidizi)"
+    "skip": "Ruka hadi maudhui"
   },
   "footer": {
-    "rights": "© UbuntuAid"
+    "rights": "© UbuntuAid",
+    "links": {
+      "help": "Msaada",
+      "guides": "Miongozo",
+      "lawyers": "Wanasheria",
+      "about": "Kuhusu",
+      "status": "Angalia ombi lako",
+      "offer": "Toa msaada",
+      "terms": "Masharti",
+      "privacy": "Faragha"
+    }
   },
   "home": {
-    "metaTitle": "UbuntuAid: msaada wa kisheria kwa wakimbizi",
-    "title": "Kurejesha matumaini, kujenga mustakabali",
-    "intro": "UbuntuAid huwasaidia wakimbizi na wahamiaji kupata taarifa za kisheria na msaada wa kisheria bila malipo.",
-    "findProvider": "Tafuta msaada wa kisheria",
+    "metaTitle": "UbuntuAid: Msaada wa kisheria bila malipo kwa wakimbizi",
     "ubuntuTitle": "Maana ya Ubuntu",
     "ubuntu": "Ubuntu inamaanisha “utu kwa wengine”. UbuntuAid inaleta moyo huo kwa wakimbizi na waomba hifadhi.",
-    "getHelp": "Pata msaada"
+    "title": "Msaada wa kisheria bila malipo kwa wakimbizi",
+    "intro": "Tueleze tatizo lako. Mwanasheria aliyethibitishwa anaweza kukusaidia, bila kufungua akaunti.",
+    "getHelp": "Pata msaada",
+    "offerAid": "Toa msaada",
+    "asked": "Umeshaomba msaada?",
+    "checkRequest": "Angalia ombi lako",
+    "how": {
+      "title": "Jinsi inavyofanya kazi",
+      "tell": "Tueleze tatizo lako",
+      "match": "Tunakuunganisha na mwanasheria aliyethibitishwa",
+      "help": "Pata msaada bila malipo"
+    },
+    "ways": {
+      "title": "Wasiliana nasi kwa njia yako",
+      "soon": "Inakuja hivi karibuni",
+      "web": {
+        "title": "Tovuti",
+        "text": "Jibu maswali machache mafupi kwenye tovuti hii."
+      },
+      "sms": {
+        "title": "SMS",
+        "text": "Omba kwa ujumbe mfupi kutoka simu yoyote."
+      },
+      "call": {
+        "title": "Kupiga simu",
+        "text": "Piga simu tukusaidie kutuma ombi."
+      }
+    },
+    "topics": "Miongozo kwa mada",
+    "lawyers": {
+      "title": "Wanasheria wetu",
+      "none": "Wanasheria wetu wa kwanza waliothibitishwa wataonekana hapa.",
+      "all": "Ona wanasheria wote"
+    },
+    "forLawyers": {
+      "label": "Kwa wanasheria",
+      "title": "Toa utaalamu wako",
+      "text": "Jiunge kama mwanasheria, msaidizi wa kisheria au shirika la msaada wa kisheria. Timu yetu hukagua kila ombi."
+    }
   },
   "about": {
     "title": "Kuhusu UbuntuAid",
-    "why": "Tunataka wakimbizi waweze kupata haki, waielewe sheria na kuitumia."
+    "why": "Tunataka wakimbizi waweze kupata haki, waielewe sheria na kuitumia.",
+    "ubuntu": "Ubuntu inamaanisha “utu kwa wengine”. UbuntuAid inaleta moyo huo kwa wakimbizi na waomba hifadhi.",
+    "ubuntuTitle": "Maana ya Ubuntu"
   },
   "providers": {
-    "title": "Wasaidizi wa kisheria",
-    "intro": "Mawakili, wasaidizi wa kisheria na mashirika ya msaada wa kisheria.",
-    "empty": "Bado hakuna wasaidizi walioorodheshwa.",
+    "title": "Wanasheria wetu",
+    "intro": "Wanasheria, wasaidizi wa kisheria na mashirika yaliyothibitishwa.",
+    "empty": "Bado hakuna wanasheria walioorodheshwa.",
     "demo": "Wasifu wa majaribio: si mtu halisi",
     "verified": "Amethibitishwa",
     "proBono": "Msaada wa bure",
@@ -133,8 +178,8 @@
     "values": {
       "new": "Limepokelewa",
       "triaged": "Linakaguliwa",
-      "assigned": "Limepewa msaidizi",
-      "in_progress": "Msaidizi analishughulikia",
+      "assigned": "Limepewa mwanasheria",
+      "in_progress": "Mwanasheria analishughulikia",
       "referred": "Limepelekwa kwa huduma nyingine",
       "closed": "Limefungwa"
     },
@@ -195,12 +240,14 @@
     "signIn": "Ingia"
   },
   "login": {
-    "title": "Ingia (wasaidizi)",
-    "intro": "Kwa wasaidizi wa kisheria. Kama unahitaji msaada, huhitaji kuingia.",
+    "title": "Ingia",
     "email": "Barua pepe",
     "password": "Nenosiri",
     "send": "Ingia",
     "wait": "Tafadhali subiri…",
+    "forgot": "Umesahau nenosiri?",
+    "needHelp": "Unahitaji msaada wa kisheria? Huhitaji akaunti.",
+    "getHelp": "Pata msaada",
     "errors": {
       "wrong": "Barua pepe au nenosiri si sahihi.",
       "tooMany": "Umejaribu mara nyingi mno. Jaribu baadaye.",
@@ -208,16 +255,15 @@
     }
   },
   "dashboard": {
-    "title": "Maombi niliyopewa",
-    "intro": "Kwa wasaidizi wa kisheria.",
+    "title": "Dashibodi",
+    "intro": "Akaunti yako ya UbuntuAid.",
     "loading": "Inapakia…",
-    "none": "Bado hujapewa ombi lolote.",
+    "none": "Bado hakuna maombi.",
     "location": "Mahali",
     "phone": "Simu",
     "previous": "Iliyotangulia",
     "next": "Inayofuata",
     "signOut": "Ondoka",
-    "noProfile": "Akaunti hii haina wasifu wa msaidizi.",
     "unavailable": "Hatuwezi kupakia kwa sasa. Jaribu baadaye.",
     "application": {
       "pending": {
@@ -232,6 +278,51 @@
         "title": "Akaunti yako imesimamishwa",
         "text": "Huwezi kuona maombi kwa sasa. Wasiliana na timu ya UbuntuAid."
       }
+    },
+    "assignedTitle": "Maombi niliyopewa",
+    "partnerTitle": "Maombi ya shirika lako",
+    "nothing": "Hakuna cha kuonyesha kwa akaunti hii. Wasiliana na timu ya UbuntuAid kama ulitarajia kitu."
+  },
+  "forgot": {
+    "title": "Umesahau nenosiri",
+    "intro": "Weka barua pepe yako, tutakutumia kiungo cha kuchagua nenosiri jipya.",
+    "email": "Barua pepe",
+    "send": "Tuma kiungo",
+    "wait": "Tafadhali subiri…",
+    "sent": "Kama kuna akaunti yenye barua pepe hii, kiungo kinatumwa.",
+    "errors": {
+      "tooMany": "Umejaribu mara nyingi mno. Jaribu baadaye.",
+      "network": "Hitilafu imetokea. Tafadhali jaribu tena."
     }
+  },
+  "reset": {
+    "title": "Chagua nenosiri jipya",
+    "password": "Nenosiri jipya",
+    "hint": "Angalau herufi 10.",
+    "send": "Hifadhi nenosiri",
+    "wait": "Tafadhali subiri…",
+    "done": "Nenosiri lako limebadilishwa.",
+    "signIn": "Ingia",
+    "again": "Omba kiungo kipya",
+    "errors": {
+      "invalid": "Kiungo hiki si sahihi au kimeisha muda. Omba kipya.",
+      "short": "Tumia angalau herufi 10.",
+      "tooMany": "Umejaribu mara nyingi mno. Jaribu baadaye.",
+      "network": "Hitilafu imetokea. Tafadhali jaribu tena."
+    }
+  },
+  "guides": {
+    "title": "Miongozo kwa mada",
+    "intro": "Maelezo rahisi kuhusu haki zako, yaliyokaguliwa na mwanasheria kabla ya kuchapishwa.",
+    "none": "Bado hakuna mwongozo.",
+    "getHelp": "Pata msaada"
+  },
+  "terms": {
+    "title": "Masharti ya matumizi",
+    "pending": "Ukurasa huu unaandikwa. Mwanasheria ataukagua kabla UbuntuAid haijaanza rasmi."
+  },
+  "privacy": {
+    "title": "Faragha",
+    "pending": "Ukurasa huu unaandikwa. Mwanasheria ataukagua kabla UbuntuAid haijaanza rasmi."
   }
 }

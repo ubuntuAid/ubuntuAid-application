@@ -13,7 +13,7 @@ const messages = { en, fr, sw, ar };
 export function missingProvider(locale: Locale) {
   const { notFound, providers } = messages[locale];
   return new Response(
-    `<!doctype html><html lang="${locale}" dir="${direction(locale)}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>${notFound.title}</title></head><body style="font-family:system-ui,sans-serif;max-width:40rem;margin:0 auto;padding:2rem 1rem"><h1>${notFound.title}</h1><p><a href="/${locale}/providers">${providers.title}</a></p></body></html>`,
+    `<!doctype html><html lang="${locale}" dir="${direction(locale)}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>${notFound.title}</title></head><body style="font-family:system-ui,sans-serif;max-width:40rem;margin:0 auto;padding:2rem 1rem"><h1>${notFound.title}</h1><p><a href="/${locale}/our-lawyers">${providers.title}</a></p></body></html>`,
     { status: 404, headers: { "content-type": "text/html; charset=utf-8" } },
   );
 }

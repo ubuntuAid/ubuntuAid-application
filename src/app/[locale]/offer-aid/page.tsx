@@ -1,3 +1,4 @@
+import { narrow, h1, lead } from "@/components/ui/styles";
 import type { Metadata } from "next";
 import { locale as rootLocale } from "next/root-params";
 import { getMessages, getTranslations } from "next-intl/server";
@@ -29,9 +30,9 @@ export default async function OfferAid() {
     name: names.of(code) ?? code,
   }));
   return (
-    <div className="mx-auto max-w-xl px-4 py-8">
-      <h1 className="text-2xl font-bold">{offer.title}</h1>
-      <p className="mt-2">{offer.intro}</p>
+    <div className={narrow}>
+      <h1 className={h1}>{offer.title}</h1>
+      <p className={lead}>{offer.intro}</p>
       {areas.length ? (
         <OfferForm
           locale={locale}
