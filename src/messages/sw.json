@@ -1,0 +1,51 @@
+{
+  "nav": {
+    "home": "Mwanzo",
+    "providers": "Wasaidizi wa kisheria",
+    "about": "Kuhusu",
+    "main": "Urambazaji mkuu",
+    "menu": "Menyu",
+    "language": "Lugha",
+    "skip": "Ruka hadi maudhui"
+  },
+  "footer": {
+    "rights": "© UbuntuAid"
+  },
+  "home": {
+    "metaTitle": "UbuntuAid: msaada wa kisheria kwa wakimbizi",
+    "title": "Kurejesha matumaini, kujenga mustakabali",
+    "intro": "UbuntuAid huwasaidia wakimbizi na wahamiaji kupata taarifa za kisheria na msaada wa kisheria bila malipo.",
+    "findProvider": "Tafuta msaada wa kisheria",
+    "ubuntuTitle": "Maana ya Ubuntu",
+    "ubuntu": "Ubuntu inamaanisha “utu kwa wengine”. UbuntuAid inaleta moyo huo kwa wakimbizi na waomba hifadhi."
+  },
+  "about": {
+    "title": "Kuhusu UbuntuAid",
+    "why": "Tunataka wakimbizi waweze kupata haki, waielewe sheria na kuitumia."
+  },
+  "providers": {
+    "title": "Wasaidizi wa kisheria",
+    "intro": "Mawakili, wasaidizi wa kisheria na mashirika ya msaada wa kisheria.",
+    "empty": "Bado hakuna wasaidizi walioorodheshwa.",
+    "demo": "Wasifu wa majaribio: si mtu halisi",
+    "verified": "Amethibitishwa",
+    "proBono": "Msaada wa bure",
+    "call": "Piga simu",
+    "type": {
+      "lawyer": "Wakili",
+      "paralegal": "Msaidizi wa kisheria",
+      "organisation": "Shirika"
+    },
+    "sections": {
+      "experience": "Uzoefu wa kazi",
+      "education": "Elimu",
+      "publications": "Machapisho",
+      "honours": "Tuzo na heshima",
+      "associations": "Uanachama",
+      "engagements": "Mihadhara"
+    }
+  },
+  "notFound": {
+    "title": "Ukurasa haukupatikana"
+  }
+}

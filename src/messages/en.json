@@ -1,0 +1,51 @@
+{
+  "nav": {
+    "home": "Home",
+    "providers": "Legal helpers",
+    "about": "About",
+    "main": "Main navigation",
+    "menu": "Menu",
+    "language": "Language",
+    "skip": "Skip to content"
+  },
+  "footer": {
+    "rights": "© UbuntuAid"
+  },
+  "home": {
+    "metaTitle": "UbuntuAid: legal help for refugees",
+    "title": "Restoring hope, building futures",
+    "intro": "UbuntuAid helps refugees and migrants find legal information and free legal help.",
+    "findProvider": "Find legal help",
+    "ubuntuTitle": "What Ubuntu means",
+    "ubuntu": "Ubuntu (oo-boon-too) means “humanity to others”. UbuntuAid brings that spirit to refugees and asylum seekers."
+  },
+  "about": {
+    "title": "About UbuntuAid",
+    "why": "We want refugees to be able to reach justice, and to understand and use the law."
+  },
+  "providers": {
+    "title": "Legal helpers",
+    "intro": "Lawyers, paralegals and legal aid organisations.",
+    "empty": "No legal helpers are listed yet.",
+    "demo": "Demo profile: not a real person",
+    "verified": "Verified",
+    "proBono": "Free help (pro bono)",
+    "call": "Call",
+    "type": {
+      "lawyer": "Lawyer",
+      "paralegal": "Paralegal",
+      "organisation": "Organisation"
+    },
+    "sections": {
+      "experience": "Work experience",
+      "education": "Education",
+      "publications": "Publications",
+      "honours": "Honours and awards",
+      "associations": "Associations",
+      "engagements": "Speaking engagements"
+    }
+  },
+  "notFound": {
+    "title": "Page not found"
+  }
+}

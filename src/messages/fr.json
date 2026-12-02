@@ -1,0 +1,51 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "providers": "Aide juridique",
+    "about": "À propos",
+    "main": "Navigation principale",
+    "menu": "Menu",
+    "language": "Langue",
+    "skip": "Aller au contenu"
+  },
+  "footer": {
+    "rights": "© UbuntuAid"
+  },
+  "home": {
+    "metaTitle": "UbuntuAid : aide juridique pour les réfugiés",
+    "title": "Redonner espoir, bâtir l’avenir",
+    "intro": "UbuntuAid aide les réfugiés et les migrants à trouver des informations juridiques et une aide juridique gratuite.",
+    "findProvider": "Trouver une aide juridique",
+    "ubuntuTitle": "Le sens d’Ubuntu",
+    "ubuntu": "Ubuntu (ou-boun-tou) signifie « l’humanité envers les autres ». UbuntuAid apporte cet esprit aux réfugiés et aux demandeurs d’asile."
+  },
+  "about": {
+    "title": "À propos d’UbuntuAid",
+    "why": "Nous voulons que les réfugiés puissent accéder à la justice, comprendre la loi et s’en servir."
+  },
+  "providers": {
+    "title": "Aide juridique",
+    "intro": "Avocats, parajuristes et organisations d’aide juridique.",
+    "empty": "Aucun intervenant n’est encore répertorié.",
+    "demo": "Profil de démonstration : personne fictive",
+    "verified": "Vérifié",
+    "proBono": "Aide gratuite (pro bono)",
+    "call": "Appeler",
+    "type": {
+      "lawyer": "Avocat",
+      "paralegal": "Parajuriste",
+      "organisation": "Organisation"
+    },
+    "sections": {
+      "experience": "Expérience professionnelle",
+      "education": "Formation",
+      "publications": "Publications",
+      "honours": "Distinctions",
+      "associations": "Associations",
+      "engagements": "Conférences"
+    }
+  },
+  "notFound": {
+    "title": "Page introuvable"
+  }
+}

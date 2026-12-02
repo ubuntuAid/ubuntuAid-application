@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-blue: #0a72ba;
+  --color-brand-green: #6aa84f;
+  /* Darker green for text and buttons: brand green with white fails AA contrast. */
+  --color-brand-green-dark: #3f7a2a;
+}
+
+@theme inline {
+  --font-sans: var(--font-roboto), system-ui, sans-serif;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-brand-blue);
+  outline-offset: 2px;
+}
