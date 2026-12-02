@@ -90,6 +90,18 @@ async function fetchLocalised<T extends { documentId: string }>(
   return base.map((item) => translated.get(item.documentId) ?? item);
 }
 
+export async function getPracticeAreas(
+  locale: Locale,
+): Promise<PracticeArea[]> {
+  "use cache";
+  cacheTag("practice-area");
+  cacheLife("hours");
+  const areas = await fetchLocalised<PracticeArea>("practice-areas", locale, {
+    sort: "name:asc",
+  });
+  return areas.map(({ documentId, name, slug }) => ({ documentId, name, slug }));
+}
+
 const providerPopulate: Record<string, string> = Object.fromEntries(
   ["photo", "practiceAreas", "locations", ...profileSections].map(
     (field, i) => [`populate[${i}]`, field],

@@ -16,3 +16,6 @@ The fr, sw and ar translations in `src/messages/` are machine drafts and need
 review by native speakers before launch.
 
 The old Vite app is in `legacy/` for reference until launch.
+
+Forms and sign-in need Strapi running, and `WEB_PROXY_SECRET` in `.env.local` set to the
+same value as in Strapi. Locally, SMS codes are printed in the Strapi terminal.

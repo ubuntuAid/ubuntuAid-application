@@ -29,6 +29,7 @@ npm run typecheck  # tsc --noEmit
 STRAPI_URL=http://localhost:1337
 STRAPI_API_TOKEN=          # read-only token from Strapi admin → Settings → API Tokens
 REVALIDATE_SECRET=         # shared with the Strapi webhook
+WEB_PROXY_SECRET=          # same value as in Strapi (per-visitor rate limits)
 NEXT_PUBLIC_SITE_URL=http://localhost:3000
 ```
 Only `NEXT_PUBLIC_*` vars reach the browser — never put tokens there.
@@ -59,7 +60,8 @@ src/
 ## Conventions
 - **Server Components by default.** Add `"use client"` only for interactivity (forms,
   language switcher, menus). Keep client components small.
-- **All Strapi calls go through `src/lib/strapi.ts` on the server.** No direct browser calls to
+- **All Strapi calls go through the server:** cached public content in `src/lib/strapi.ts`,
+  per-visitor calls (forms, sign-in, dashboard) in `src/lib/api.ts`, which is never cached. No direct browser calls to
   Strapi, no hard-coded hosts. Use cache tags (`provider`, `guide`, …) so `/api/revalidate`
   can refresh exactly what changed.
 - Strapi 5 responses are flat (`item.name`, `item.documentId`). Type every response.

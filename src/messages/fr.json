@@ -6,7 +6,11 @@
     "main": "Navigation principale",
     "menu": "Menu",
     "language": "Langue",
-    "skip": "Aller au contenu"
+    "skip": "Aller au contenu",
+    "help": "Demander de l’aide",
+    "status": "Suivre ma demande",
+    "offer": "Proposer de l’aide",
+    "signIn": "Connexion des aidants"
   },
   "footer": {
     "rights": "© UbuntuAid"
@@ -17,7 +21,8 @@
     "intro": "UbuntuAid aide les réfugiés et les migrants à trouver des informations juridiques et une aide juridique gratuite.",
     "findProvider": "Trouver une aide juridique",
     "ubuntuTitle": "Le sens d’Ubuntu",
-    "ubuntu": "Ubuntu (ou-boun-tou) signifie « l’humanité envers les autres ». UbuntuAid apporte cet esprit aux réfugiés et aux demandeurs d’asile."
+    "ubuntu": "Ubuntu (ou-boun-tou) signifie « l’humanité envers les autres ». UbuntuAid apporte cet esprit aux réfugiés et aux demandeurs d’asile.",
+    "getHelp": "Demander de l’aide"
   },
   "about": {
     "title": "À propos d’UbuntuAid",
@@ -47,5 +52,186 @@
   },
   "notFound": {
     "title": "Page introuvable"
+  },
+  "languageNames": {
+    "en": "Anglais",
+    "fr": "Français",
+    "sw": "Kiswahili",
+    "ar": "Arabe"
+  },
+  "helpStart": {
+    "title": "Obtenir une aide juridique",
+    "intro": "C’est gratuit. Pas besoin de compte. Il vous faut un téléphone qui reçoit les SMS.",
+    "choose": "Choisissez votre langue",
+    "check": "J’ai déjà fait une demande. La suivre"
+  },
+  "help": {
+    "progress": "Étape # sur %",
+    "next": "Suivant",
+    "back": "Retour",
+    "wait": "Veuillez patienter…",
+    "unavailable": "Le service ne fonctionne pas pour le moment. Réessayez plus tard.",
+    "issue": {
+      "title": "De quoi s’agit-il ?"
+    },
+    "describe": {
+      "title": "Que s’est-il passé ?",
+      "hint": "Écrivez quelques phrases, avec vos mots."
+    },
+    "location": {
+      "title": "Où êtes-vous ?",
+      "label": "Ville, district ou camp",
+      "hint": "Vous pouvez laisser vide."
+    },
+    "phone": {
+      "title": "Votre numéro de téléphone",
+      "label": "Numéro de téléphone",
+      "hint": "Commencez par l’indicatif : +256 Ouganda, +254 Kenya. Nous enverrons un code par SMS."
+    },
+    "code": {
+      "title": "Entrez le code",
+      "label": "Code à 6 chiffres",
+      "hint": "Envoyé par SMS au #.",
+      "resend": "Envoyer un nouveau code",
+      "resent": "Un nouveau code arrive."
+    },
+    "consent": {
+      "title": "Êtes-vous d’accord ?",
+      "text": "L’équipe UbuntuAid lira votre demande. Nous pouvons la transmettre, avec votre numéro, à un aidant juridique que nous avons vérifié, pour qu’il vous aide.",
+      "agree": "Oui, je suis d’accord",
+      "send": "Envoyer ma demande"
+    },
+    "done": {
+      "title": "Nous avons reçu votre demande",
+      "code": "Votre code de référence :",
+      "keep": "Notez-le maintenant. Il faut ce code pour suivre votre demande.",
+      "next": "Notre équipe lira votre demande et cherchera un aidant.",
+      "check": "Suivre ma demande"
+    },
+    "errors": {
+      "chooseIssue": "Choisissez une réponse.",
+      "describeMore": "Écrivez un peu plus.",
+      "tooLong": "C’est trop long.",
+      "phone": "Vérifiez le numéro. Commencez par + et l’indicatif.",
+      "code": "Code erroné ou expiré. Réessayez ou demandez-en un nouveau.",
+      "consent": "Nous ne pouvons l’envoyer qu’avec votre accord.",
+      "confirmAgain": "Confirmez à nouveau votre téléphone.",
+      "tooMany": "Trop d’essais. Réessayez plus tard.",
+      "notAccepted": "Nous ne pouvons pas accepter cette demande.",
+      "smsFailed": "Impossible d’envoyer le SMS. Réessayez plus tard.",
+      "network": "Un problème est survenu. Réessayez."
+    }
+  },
+  "status": {
+    "title": "Suivre ma demande",
+    "intro": "Voyez où en est votre demande.",
+    "code": "Code de référence",
+    "codeHint": "Par exemple UA-7K3P",
+    "digits": "Les 4 derniers chiffres de votre numéro",
+    "check": "Vérifier",
+    "wait": "Veuillez patienter…",
+    "values": {
+      "new": "Reçue",
+      "triaged": "En cours d’examen",
+      "assigned": "Confiée à un aidant",
+      "in_progress": "Un aidant s’en occupe",
+      "referred": "Orientée vers un autre service",
+      "closed": "Clôturée"
+    },
+    "errors": {
+      "invalid": "Entrez le code et 4 chiffres.",
+      "notFound": "Aucune demande ne correspond.",
+      "tooMany": "Trop d’essais. Réessayez plus tard.",
+      "network": "Un problème est survenu. Réessayez."
+    }
+  },
+  "offer": {
+    "title": "Proposer une aide juridique",
+    "intro": "Pour les avocats, parajuristes et organisations d’aide juridique. Notre équipe vérifie chaque candidature.",
+    "unavailable": "Les candidatures sont indisponibles pour le moment.",
+    "fields": {
+      "name": "Votre nom ou celui de l’organisation",
+      "type": "Vous êtes",
+      "practiceAreas": "Domaines où vous pouvez aider",
+      "languages": "Langues parlées",
+      "district": "Ville ou district",
+      "country": "Pays",
+      "barNumber": "Numéro au barreau ou d’enregistrement",
+      "phone": "Numéro de téléphone",
+      "email": "E-mail",
+      "password": "Choisissez un mot de passe",
+      "bio": "Courte présentation (facultatif)",
+      "consentToChecks": "Accord aux vérifications"
+    },
+    "hints": {
+      "barNumber": "Si vous en avez un. N’envoyez pas de pièces d’identité.",
+      "phone": "Avec l’indicatif, par exemple +256…",
+      "email": "Il servira à vous connecter.",
+      "password": "Au moins 10 caractères."
+    },
+    "types": {
+      "lawyer": "Avocat",
+      "paralegal": "Parajuriste",
+      "organisation": "Organisation"
+    },
+    "countries": {
+      "UG": "Ouganda",
+      "KE": "Kenya"
+    },
+    "consent": "J’accepte qu’UbuntuAid vérifie mes informations et qualifications.",
+    "send": "Envoyer la candidature",
+    "wait": "Veuillez patienter…",
+    "errors": {
+      "invalid": "Veuillez vérifier :",
+      "tooMany": "Trop d’essais. Réessayez plus tard.",
+      "notAccepted": "Nous ne pouvons pas accepter cette candidature.",
+      "network": "Un problème est survenu. Réessayez."
+    }
+  },
+  "received": {
+    "title": "Nous allons examiner votre candidature",
+    "intro": "Merci. L’équipe UbuntuAid vérifie chaque candidature.",
+    "next": "Votre profil n’est pas public et vous ne voyez aucune demande avant notre accord. Connectez-vous pour voir le statut. Si vous avez déjà postulé avec cet e-mail, utilisez ce mot de passe.",
+    "signIn": "Se connecter"
+  },
+  "login": {
+    "title": "Connexion des aidants",
+    "intro": "Pour les aidants juridiques. Pour demander de l’aide, aucune connexion n’est nécessaire.",
+    "email": "E-mail",
+    "password": "Mot de passe",
+    "send": "Se connecter",
+    "wait": "Veuillez patienter…",
+    "errors": {
+      "wrong": "E-mail ou mot de passe incorrect.",
+      "tooMany": "Trop d’essais. Réessayez plus tard.",
+      "network": "Un problème est survenu. Réessayez."
+    }
+  },
+  "dashboard": {
+    "title": "Demandes qui me sont confiées",
+    "intro": "Pour les aidants juridiques.",
+    "loading": "Chargement…",
+    "none": "Aucune demande ne vous est encore confiée.",
+    "location": "Lieu",
+    "phone": "Téléphone",
+    "previous": "Précédent",
+    "next": "Suivant",
+    "signOut": "Se déconnecter",
+    "noProfile": "Ce compte n’a pas de profil d’aidant.",
+    "unavailable": "Chargement impossible. Réessayez plus tard.",
+    "application": {
+      "pending": {
+        "title": "Votre candidature est en cours d’examen",
+        "text": "Notre équipe vérifie vos informations. Les demandes n’apparaîtront qu’après approbation."
+      },
+      "rejected": {
+        "title": "Votre candidature n’a pas été retenue",
+        "text": "Contactez l’équipe UbuntuAid si vous pensez qu’il s’agit d’une erreur."
+      },
+      "suspended": {
+        "title": "Votre compte est suspendu",
+        "text": "Vous ne pouvez pas voir les demandes. Contactez l’équipe UbuntuAid."
+      }
+    }
   }
 }

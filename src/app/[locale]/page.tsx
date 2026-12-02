@@ -20,12 +20,20 @@ export default async function Home() {
         <div className="mx-auto max-w-5xl px-4 py-12">
           <h1 className="text-3xl font-black sm:text-5xl">{t("title")}</h1>
           <p className="mt-4 max-w-2xl text-lg">{t("intro")}</p>
-          <Link
-            href="/providers"
-            className="mt-6 inline-block rounded bg-white px-5 py-3 font-bold text-brand-blue"
-          >
-            {t("findProvider")}
-          </Link>
+          <div className="mt-6 flex flex-wrap gap-3">
+            <Link
+              href="/help"
+              className="rounded bg-white px-5 py-3 font-bold text-brand-blue"
+            >
+              {t("getHelp")}
+            </Link>
+            <Link
+              href="/providers"
+              className="rounded border border-white px-5 py-3 font-bold"
+            >
+              {t("findProvider")}
+            </Link>
+          </div>
         </div>
       </section>
       <section className="mx-auto max-w-3xl px-4 py-10">

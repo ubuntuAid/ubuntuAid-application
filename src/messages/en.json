@@ -6,7 +6,11 @@
     "main": "Main navigation",
     "menu": "Menu",
     "language": "Language",
-    "skip": "Skip to content"
+    "skip": "Skip to content",
+    "help": "Get help",
+    "status": "Check my request",
+    "offer": "Offer aid",
+    "signIn": "Helper sign in"
   },
   "footer": {
     "rights": "© UbuntuAid"
@@ -17,7 +21,8 @@
     "intro": "UbuntuAid helps refugees and migrants find legal information and free legal help.",
     "findProvider": "Find legal help",
     "ubuntuTitle": "What Ubuntu means",
-    "ubuntu": "Ubuntu (oo-boon-too) means “humanity to others”. UbuntuAid brings that spirit to refugees and asylum seekers."
+    "ubuntu": "Ubuntu (oo-boon-too) means “humanity to others”. UbuntuAid brings that spirit to refugees and asylum seekers.",
+    "getHelp": "Get help"
   },
   "about": {
     "title": "About UbuntuAid",
@@ -47,5 +52,186 @@
   },
   "notFound": {
     "title": "Page not found"
+  },
+  "languageNames": {
+    "en": "English",
+    "fr": "French",
+    "sw": "Kiswahili",
+    "ar": "Arabic"
+  },
+  "helpStart": {
+    "title": "Get legal help",
+    "intro": "It is free. You do not need an account. You need a phone that can receive SMS.",
+    "choose": "Choose your language",
+    "check": "I already asked. Check my request"
+  },
+  "help": {
+    "progress": "Step # of %",
+    "next": "Next",
+    "back": "Back",
+    "wait": "Please wait…",
+    "unavailable": "This is not working right now. Please try again later.",
+    "issue": {
+      "title": "What is your problem about?"
+    },
+    "describe": {
+      "title": "What happened?",
+      "hint": "Write a few sentences. Use your own words."
+    },
+    "location": {
+      "title": "Where are you?",
+      "label": "Town, district or settlement",
+      "hint": "You can leave this empty."
+    },
+    "phone": {
+      "title": "Your phone number",
+      "label": "Phone number",
+      "hint": "Start with the country code: +256 Uganda, +254 Kenya. We will send you a code by SMS."
+    },
+    "code": {
+      "title": "Enter the code",
+      "label": "6-digit code",
+      "hint": "We sent it by SMS to #.",
+      "resend": "Send a new code",
+      "resent": "A new code is on its way."
+    },
+    "consent": {
+      "title": "Do you agree?",
+      "text": "The UbuntuAid team will read your request. We may share it, with your phone number, with a legal helper we have checked, so that they can help you.",
+      "agree": "Yes, I agree",
+      "send": "Send my request"
+    },
+    "done": {
+      "title": "We have your request",
+      "code": "Your reference code is:",
+      "keep": "Write it down now. You need it to check your request.",
+      "next": "Our team will read your request and look for a helper.",
+      "check": "Check my request"
+    },
+    "errors": {
+      "chooseIssue": "Choose one.",
+      "describeMore": "Please write a little more.",
+      "tooLong": "This is too long.",
+      "phone": "Check the number. Start with + and the country code.",
+      "code": "That code is wrong or too old. Try again or ask for a new one.",
+      "consent": "We can only send your request if you agree.",
+      "confirmAgain": "Please confirm your phone again.",
+      "tooMany": "Too many tries. Please wait and try later.",
+      "notAccepted": "We cannot accept this request.",
+      "smsFailed": "We could not send the SMS. Try again later.",
+      "network": "Something went wrong. Please try again."
+    }
+  },
+  "status": {
+    "title": "Check my request",
+    "intro": "See where your request is.",
+    "code": "Reference code",
+    "codeHint": "For example UA-7K3P",
+    "digits": "Last 4 digits of your phone number",
+    "check": "Check",
+    "wait": "Please wait…",
+    "values": {
+      "new": "Received",
+      "triaged": "Being reviewed",
+      "assigned": "Given to a legal helper",
+      "in_progress": "A helper is working on it",
+      "referred": "Sent to another service",
+      "closed": "Closed"
+    },
+    "errors": {
+      "invalid": "Enter your code and 4 digits.",
+      "notFound": "We found no request with these details.",
+      "tooMany": "Too many tries. Please wait and try later.",
+      "network": "Something went wrong. Please try again."
+    }
+  },
+  "offer": {
+    "title": "Offer legal aid",
+    "intro": "For lawyers, paralegals and legal aid organisations. Our team checks every application before it is accepted.",
+    "unavailable": "Applications are not working right now. Please try again later.",
+    "fields": {
+      "name": "Your name or organisation name",
+      "type": "You are",
+      "practiceAreas": "Areas you can help with",
+      "languages": "Languages you speak",
+      "district": "Town or district",
+      "country": "Country",
+      "barNumber": "Bar or registration number",
+      "phone": "Phone number",
+      "email": "Email",
+      "password": "Choose a password",
+      "bio": "Short description (optional)",
+      "consentToChecks": "Agreement to checks"
+    },
+    "hints": {
+      "barNumber": "If you have one. Do not send identity documents.",
+      "phone": "With the country code, for example +256…",
+      "email": "You will use it to sign in.",
+      "password": "At least 10 characters."
+    },
+    "types": {
+      "lawyer": "Lawyer",
+      "paralegal": "Paralegal",
+      "organisation": "Organisation"
+    },
+    "countries": {
+      "UG": "Uganda",
+      "KE": "Kenya"
+    },
+    "consent": "I agree that UbuntuAid checks my details and qualifications.",
+    "send": "Send application",
+    "wait": "Please wait…",
+    "errors": {
+      "invalid": "Please check:",
+      "tooMany": "Too many tries. Please wait and try later.",
+      "notAccepted": "We cannot accept this application.",
+      "network": "Something went wrong. Please try again."
+    }
+  },
+  "received": {
+    "title": "We’ll review your application",
+    "intro": "Thank you. The UbuntuAid team checks every application by hand.",
+    "next": "Your profile is not public, and you cannot see any request, until we approve it. You can sign in to see the status. If you applied before with this email, use that password.",
+    "signIn": "Sign in"
+  },
+  "login": {
+    "title": "Helper sign in",
+    "intro": "For legal helpers. If you need help, you do not need to sign in.",
+    "email": "Email",
+    "password": "Password",
+    "send": "Sign in",
+    "wait": "Please wait…",
+    "errors": {
+      "wrong": "The email or password is wrong.",
+      "tooMany": "Too many tries. Please wait and try later.",
+      "network": "Something went wrong. Please try again."
+    }
+  },
+  "dashboard": {
+    "title": "Requests assigned to me",
+    "intro": "For legal helpers.",
+    "loading": "Loading…",
+    "none": "No request is assigned to you yet.",
+    "location": "Place",
+    "phone": "Phone",
+    "previous": "Previous",
+    "next": "Next",
+    "signOut": "Sign out",
+    "noProfile": "This account has no helper profile.",
+    "unavailable": "We cannot load this now. Please try again later.",
+    "application": {
+      "pending": {
+        "title": "Your application is being reviewed",
+        "text": "Our team is checking your details. You will see requests here only after approval."
+      },
+      "rejected": {
+        "title": "Your application was not accepted",
+        "text": "Please contact the UbuntuAid team if you think this is a mistake."
+      },
+      "suspended": {
+        "title": "Your account is paused",
+        "text": "You cannot see requests now. Please contact the UbuntuAid team."
+      }
+    }
   }
 }

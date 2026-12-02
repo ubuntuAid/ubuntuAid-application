@@ -1,7 +1,8 @@
-import type { NextRequest } from "next/server";
+import { NextResponse, type NextRequest } from "next/server";
 import createMiddleware from "next-intl/middleware";
 import { routing, type Locale } from "./i18n/routing";
 import { missingProvider } from "./lib/missing-page";
+import { SESSION_COOKIE } from "./lib/session";
 
 const handleLocale = createMiddleware(routing);
 
@@ -42,7 +43,16 @@ async function isMissingProvider(slug: string) {
   }
 }
 
+const dashboardPath = new RegExp(
+  `^/(${routing.locales.join("|")})/dashboard(/|$)`,
+);
+
 export default async function proxy(request: NextRequest) {
+  // A first, cheap check. The dashboard itself asks Strapi who this is.
+  const dashboard = dashboardPath.exec(request.nextUrl.pathname);
+  if (dashboard && !request.cookies.has(SESSION_COOKIE)) {
+    return NextResponse.redirect(new URL(`/${dashboard[1]}/login`, request.url));
+  }
   const [, locale, slug] = providerPath.exec(request.nextUrl.pathname) ?? [];
   if (slug && (await isMissingProvider(slug))) {
     return missingProvider(locale as Locale);
