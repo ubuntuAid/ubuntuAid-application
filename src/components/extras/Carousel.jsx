@@ -1,3 +1,4 @@
+import { API_URL } from '../../config';
 /* eslint-disable react/prop-types */
 
 import { useEffect, useState } from "react";
@@ -74,7 +75,7 @@ function LawyerCarousel() {
     async function fetchData() {
       try {
         const response = await fetch(
-          "http://localhost:1337/api/lawyers?populate=*"
+          `${API_URL}/api/lawyers?populate=*`
         );
         const dataObject = await response.json();
         let lawyerData = dataObject.data;
@@ -102,7 +103,7 @@ function LawyerCarousel() {
                   <div className="flex gap-5 mb-5">
                     <div>
                       <img
-                        src={`http://localhost:1337${lawyer.attributes.profile.data.attributes.url}`}
+                        src={`${API_URL}${lawyer.attributes.profile.data.attributes.url}`}
                         alt="Lawyer Image"
                       />
                     </div>

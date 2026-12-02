@@ -1,3 +1,4 @@
+import { API_URL } from '../config';
 lawyers !== null ? (
     lawyers.map((item)=>{
     return(
@@ -5,7 +6,7 @@ lawyers !== null ? (
         <div>
               <div className="flex gap-5 mb-5">
                   <div>
-                      <img src={`http://localhost:1337${item.attributes.profile.data.attributes.url}`} alt="AiderImage" />
+                      <img src={`${API_URL}${item.attributes.profile.data.attributes.url}`} alt="AiderImage" />
                   </div>
                   <div>
                   <h1 className="text-xl font-bold text-[#0A72BA] mb-1">{item.attributes.name}</h1>
@@ -105,7 +106,7 @@ const ReviewForm = () => {
     try {
       // Submit form data to Strapi CMS
       const response = await axios.post(
-        "http://localhost:1337/api/reviews",
+        `${API_URL}/api/reviews`,
         values
       );
 

@@ -1,3 +1,4 @@
+import { API_URL } from '../config';
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { Link } from "react-router-dom";
@@ -24,7 +25,7 @@ function Signup() {
 
     try {
       const response = await fetch(
-        "https://ubuntuaid-backend.onrender.com/api/auth/local/register",
+        `${API_URL}/api/auth/local/register`,
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },

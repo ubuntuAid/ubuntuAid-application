@@ -1,3 +1,4 @@
+import { API_URL } from '../config';
 import { useState, useEffect } from "react";
 
 function AiderHero() {
@@ -5,7 +6,7 @@ function AiderHero() {
 
   useEffect(() => {
     function fetchData() {
-      let apiurl = "https://ubuntuaid-backend.onrender.com/api/ubuntu-aidercarouselcards/4";
+      let apiurl = `${API_URL}/api/ubuntu-aidercarouselcards/4`;
       fetch(apiurl)
         .then((response) => response.json())
         .then((dataObject) => {

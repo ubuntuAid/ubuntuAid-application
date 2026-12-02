@@ -1,3 +1,4 @@
+import { API_URL } from '../config';
 // // import { Link } from "react-router-dom";
 // // import { useState } from "react";
 
@@ -14,7 +15,7 @@
 
 // //   const handleSendCode = async () => {
 // //     try {
-// //       const response = await fetch("https://ubuntuaid-backend.onrender.com/auth/send-code", {
+// //       const response = await fetch(`${API_URL}/auth/send-code`, {
 // //         method: "POST",
 // //         headers: { "Content-Type": "application/json" },
 // //         body: JSON.stringify({ email }),
@@ -33,7 +34,7 @@
 // //   const handleLoginWithCode = async () => {
 // //     try {
 // //       const response = await fetch(
-// //         "https://ubuntuaid-backend.onrender.com/auth/login-with-code",
+// //         `${API_URL}/auth/login-with-code`,
 // //         {
 // //           method: "POST",
 // //           headers: { "Content-Type": "application/json" },
@@ -54,7 +55,7 @@
 
 // //   const handleLoginWithPassword = async () => {
 // //     try {
-// //       const response = await fetch("https://ubuntuaid-backend.onrender.com/auth/local", {
+// //       const response = await fetch(`${API_URL}/auth/local`, {
 // //         method: "POST",
 // //         headers: { "Content-Type": "application/json" },
 // //         body: JSON.stringify({ identifier: email, password }),
@@ -219,7 +220,7 @@
 //   // const handleSendCode = async () => {
 //   //   try {
 //   //     const response = await fetch(
-//   //       "https://ubuntuaid-backend.onrender.com/api/auth/send-code",
+//   //       `${API_URL}/api/auth/send-code`,
 //   //       {
 //   //         method: "POST",
 //   //         headers: { "Content-Type": "application/json" },
@@ -241,7 +242,7 @@
 //   // const handleLoginWithCode = async () => {
 //   //   try {
 //   //     const response = await fetch(
-//   //       "https://ubuntuaid-backend.onrender.com/api/auth/login-with-code",
+//   //       `${API_URL}/api/auth/login-with-code`,
 //   //       {
 //   //         method: "POST",
 //   //         headers: { "Content-Type": "application/json" },
@@ -265,7 +266,7 @@
 //   const handleLoginWithPassword = async () => {
 //     try {
 //       const response = await fetch(
-//         "https://ubuntuaid-backend.onrender.com/api/auth/local",
+//         `${API_URL}/api/auth/local`,
 //         {
 //           method: "POST",
 //           headers: { "Content-Type": "application/json" },
@@ -430,7 +431,7 @@ function Login() {
 
   const handleLoginWithPassword = async () => {
     try {
-      const response = await fetch("https://ubuntuaid-backend.onrender.com/api/auth/local", {
+      const response = await fetch(`${API_URL}/api/auth/local`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ identifier: email, password }),

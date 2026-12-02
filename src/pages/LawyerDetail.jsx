@@ -1,3 +1,4 @@
+import { API_URL } from '../config';
 import { useEffect, useState, useContext } from "react"; // Import useContext
 import { useParams, useNavigate } from "react-router-dom";
 import axios from "axios";
@@ -25,7 +26,7 @@ const LawyerDetail = () => {
   useEffect(() => {
     if (id) {
       axios
-        .get(`https://ubuntuaid-backend.onrender.com/api/lawyers/${id}?populate=*`)
+        .get(`${API_URL}/api/lawyers/${id}?populate=*`)
         .then((response) => setLawyer(response.data.data))
         .catch((error) => console.error(error));
     } else {
@@ -181,7 +182,7 @@ const LawyerDetail = () => {
               <div>
                 {profile?.data?.attributes?.url && (
                   <img
-                    src={`https://ubuntuaid-backend.onrender.com${profile.data.attributes.url}`}
+                    src={`${API_URL}${profile.data.attributes.url}`}
                     alt={name}
                     className="img-fluid"
                   />

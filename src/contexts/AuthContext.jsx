@@ -1,3 +1,4 @@
+import { API_URL } from '../config';
 import { createContext, useState, useEffect } from "react";
 
 export const AuthContext = createContext();
@@ -8,7 +9,7 @@ export const AuthProvider = ({ children }) => {
   useEffect(() => {
     const token = localStorage.getItem("token");
     if (token) {
-      fetch("https://ubuntuaid-backend.onrender.com/api/users/me", {
+      fetch(`${API_URL}/api/users/me`, {
         headers: {
           Authorization: `Bearer ${token}`,
         },

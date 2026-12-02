@@ -1,3 +1,4 @@
+import { API_URL } from '../../config';
 import { useState, useEffect } from "react";
 
 function Aiders() {
@@ -5,7 +6,7 @@ function Aiders() {
   let [aider, setAider] = useState(null);
 
   function fetchData() {
-    let apiurl = "https://ubuntuaid-backend.onrender.com/api/aiders?populate=*";
+    let apiurl = `${API_URL}/api/aiders?populate=*`;
     fetch(apiurl)
       .then((response) => {
         return response.json();
@@ -29,7 +30,7 @@ function Aiders() {
                 <div className="flex gap-5 mb-5">
                   <div>
                     <img
-                      src={`http://localhost:1337${item.attributes.AiderImage.data.attributes.url}`}
+                      src={`${API_URL}${item.attributes.AiderImage.data.attributes.url}`}
                       alt=""
                       width={150}
                     />

@@ -1,3 +1,4 @@
+import { API_URL } from '../../config';
 /* eslint-disable react/prop-types */
 import { useEffect, useState } from "react";
 import Slider from "react-slick";
@@ -73,7 +74,7 @@ function LawyerCarousel() {
     async function fetchData() {
       try {
         const response = await fetch(
-          "https://ubuntuaid-backend.onrender.com/api/lawyers?populate=*"
+          `${API_URL}/api/lawyers?populate=*`
         );
         const dataObject = await response.json();
         let lawyerData = dataObject.data;
@@ -162,7 +163,7 @@ function LawyerCarousel() {
                   <div className="flex gap-5 mb-5">
                     <div>
                       <img
-                        src={`https://ubuntuaid-backend.onrender.com${lawyer.attributes.profile.data.attributes.url}`}
+                        src={`${API_URL}${lawyer.attributes.profile.data.attributes.url}`}
                         alt="Lawyer Image"
                       />
                     </div>

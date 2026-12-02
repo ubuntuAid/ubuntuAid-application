@@ -1,3 +1,4 @@
+import { API_URL } from '../../config';
 import { useState, useEffect } from "react";
 import axios from "axios";
 import { FaStar } from "react-icons/fa";
@@ -24,7 +25,7 @@ const ReviewForm = () => {
   useEffect(() => {
     const fetchLawyers = async () => {
       try {
-        const response = await axios.get("https://ubuntuaid-backend.onrender.com/api/lawyers");
+        const response = await axios.get(`${API_URL}/api/lawyers`);
         setLawyers(response.data.data);
       } catch (error) {
         console.error("Error fetching lawyers:", error);
@@ -78,7 +79,7 @@ const ReviewForm = () => {
     };
   
     try {
-      const response = await axios.post("https://ubuntuaid-backend.onrender.com/api/reviews", formData);
+      const response = await axios.post(`${API_URL}/api/reviews`, formData);
       console.log("Review submitted successfully:", response.data);
       // Reset form
       setCurrentValue(0);

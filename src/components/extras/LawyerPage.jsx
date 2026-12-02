@@ -1,3 +1,4 @@
+import { API_URL } from '../../config';
 /* eslint-disable react/prop-types */
 import { useEffect, useState } from "react";
 import { useParams, Link } from "react-router-dom";
@@ -26,7 +27,7 @@ const LawyerDetail = () => {
     // console.log("ID from params:", id); // Add this line for debugging
     if (id) {
       axios
-        .get(`http://localhost:1337/api/lawyers/${id}?populate=*`)
+        .get(`${API_URL}/api/lawyers/${id}?populate=*`)
         .then((response) => setLawyer(response.data.data))
         .catch((error) => console.error(error));
     } else {
@@ -191,7 +192,7 @@ const LawyerDetail = () => {
               <div>
                 {profile?.data?.attributes?.url && (
                   <img
-                    src={`http://localhost:1337${profile.data.attributes.url}`}
+                    src={`${API_URL}${profile.data.attributes.url}`}
                     alt={name}
                     className="img-fluid"
                   />

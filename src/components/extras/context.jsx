@@ -1,3 +1,4 @@
+import { API_URL } from '../../config';
 /* eslint-disable react/prop-types */
 import { createContext, useState, useEffect } from "react";
 
@@ -9,7 +10,7 @@ export const AuthProvider = ({ children }) => {
   useEffect(() => {
     const token = localStorage.getItem("token");
     if (token) {
-      fetch("http://localhost:1337/api/users/me", {
+      fetch(`${API_URL}/api/users/me`, {
         headers: {
           Authorization: `Bearer ${token}`,
         },
