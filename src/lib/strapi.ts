@@ -100,10 +100,22 @@ export async function getProviders(locale: Locale): Promise<Provider[]> {
   "use cache";
   cacheTag("provider", "practice-area");
   cacheLife("hours");
-  return fetchLocalised<Provider>("providers", locale, {
-    ...providerPopulate,
-    sort: "name:asc",
-  });
+  const [providers, areas] = await Promise.all([
+    fetchLocalised<Provider>("providers", locale, {
+      ...providerPopulate,
+      sort: "name:asc",
+    }),
+    // A provider's populated relations come in the provider's own locale, so
+    // take the area names from the requested one (English where untranslated).
+    fetchLocalised<PracticeArea>("practice-areas", locale, {}),
+  ]);
+  const byId = new Map(areas.map((area) => [area.documentId, area]));
+  return providers.map((provider) => ({
+    ...provider,
+    practiceAreas: provider.practiceAreas?.map(
+      (area) => byId.get(area.documentId) ?? area,
+    ),
+  }));
 }
 
 export async function getProvider(
