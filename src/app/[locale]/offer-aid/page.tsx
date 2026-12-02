@@ -1,4 +1,5 @@
-import { narrow, h1, lead } from "@/components/ui/styles";
+import { PageHeader } from "@/components/ui/PageHeader";
+import { narrow } from "@/components/ui/styles";
 import type { Metadata } from "next";
 import { locale as rootLocale } from "next/root-params";
 import { getMessages, getTranslations } from "next-intl/server";
@@ -30,19 +31,20 @@ export default async function OfferAid() {
     name: names.of(code) ?? code,
   }));
   return (
-    <div className={narrow}>
-      <h1 className={h1}>{offer.title}</h1>
-      <p className={lead}>{offer.intro}</p>
-      {areas.length ? (
-        <OfferForm
-          locale={locale}
-          areas={areas}
-          languages={languages}
-          t={offer}
-        />
-      ) : (
-        <p className="mt-4">{offer.unavailable}</p>
-      )}
-    </div>
+    <>
+      <PageHeader title={offer.title} intro={offer.intro} />
+      <div className={narrow}>
+        {areas.length ? (
+          <OfferForm
+            locale={locale}
+            areas={areas}
+            languages={languages}
+            t={offer}
+          />
+        ) : (
+          <p className="mt-4">{offer.unavailable}</p>
+        )}
+      </div>
+    </>
   );
 }

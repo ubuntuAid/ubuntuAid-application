@@ -83,16 +83,19 @@ export function HelpFlow({ locale, areas, t }: Props) {
         {step === "issue" && (
           <fieldset>
             <legend className="sr-only">{t.issue.title}</legend>
-            {areas.map((area) => (
-              <Choice
-                key={area.documentId}
-                type="radio"
-                name="practiceArea"
-                value={area.documentId}
-                defaultChecked={answers.practiceArea === area.documentId}
-                label={area.name}
-              />
-            ))}
+            <div className="grid gap-2">
+              {areas.map((area) => (
+                <Choice
+                  key={area.documentId}
+                  type="radio"
+                  tile
+                  name="practiceArea"
+                  value={area.documentId}
+                  defaultChecked={answers.practiceArea === area.documentId}
+                  label={area.name}
+                />
+              ))}
+            </div>
           </fieldset>
         )}
         {step === "describe" && (

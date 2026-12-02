@@ -1,4 +1,5 @@
-import { narrow, h1, lead, textLink } from "@/components/ui/styles";
+import { PageHeader } from "@/components/ui/PageHeader";
+import { narrow, textLink } from "@/components/ui/styles";
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
@@ -19,30 +20,31 @@ export async function generateMetadata({
 export default async function Help() {
   const t = await getTranslations("helpStart");
   return (
-    <div className={narrow}>
-      <h1 className={h1}>{t("title")}</h1>
-      <p className={lead}>{t("intro")}</p>
-      <h2 className="mt-6 font-bold">{t("choose")}</h2>
-      <ul className="mt-3 grid gap-3">
-        {routing.locales.map((locale) => (
-          <li key={locale}>
-            <Link
-              href="/help/form"
-              locale={locale}
-              lang={locale}
-              prefetch={false}
-              className="flex min-h-14 items-center justify-center rounded-xl border border-neutral-300 px-4 text-lg font-bold text-brand-blue hover:border-brand-blue"
-            >
-              {localeNames[locale]}
-            </Link>
-          </li>
-        ))}
-      </ul>
-      <p className="mt-6">
-        <Link href="/help/status" className={textLink}>
-          {t("check")}
-        </Link>
-      </p>
-    </div>
+    <>
+      <PageHeader title={t("title")} intro={t("intro")} />
+      <div className={narrow}>
+        <h2 className="mt-6 font-bold">{t("choose")}</h2>
+        <ul className="mt-3 grid gap-3">
+          {routing.locales.map((locale) => (
+            <li key={locale}>
+              <Link
+                href="/help/form"
+                locale={locale}
+                lang={locale}
+                prefetch={false}
+                className="flex min-h-14 items-center justify-center border border-neutral-300 px-4 text-lg font-bold text-brand-blue hover:border-brand-blue"
+              >
+                {localeNames[locale]}
+              </Link>
+            </li>
+          ))}
+        </ul>
+        <p className="mt-6">
+          <Link href="/help/status" className={textLink}>
+            {t("check")}
+          </Link>
+        </p>
+      </div>
+    </>
   );
 }

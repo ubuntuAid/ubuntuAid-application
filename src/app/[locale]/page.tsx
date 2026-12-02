@@ -18,6 +18,7 @@ import {
   h2,
   lead,
   primaryClass,
+  secondaryClass,
   textLink,
 } from "@/components/ui/styles";
 import { Link } from "@/i18n/navigation";
@@ -60,26 +61,38 @@ export default async function Home() {
 
   return (
     <>
-      <section className={`${container} py-14 text-center sm:py-24`}>
-        <h1 className="mx-auto max-w-3xl text-4xl font-bold tracking-tight sm:text-6xl">
-          {t("title")}
-        </h1>
-        <p className={`mx-auto max-w-2xl ${lead}`}>{t("intro")}</p>
-        <div className="mt-8 flex flex-col items-center gap-2">
-          <Link href="/help" className={`${primaryClass} min-w-56 text-lg`}>
-            {t("getHelp")}
-          </Link>
-          <Link href="/offer-aid" className={textLink}>
-            {t("offerAid")}
-          </Link>
-          <p className="text-neutral-700">
-            {t("asked")}{" "}
-            <Link href="/help/status" className={textLink}>
-              {t("checkRequest")}
-            </Link>
-          </p>
-        </div>
-      </section>
+      <div className="border-b border-neutral-200 bg-brand-blue/5">
+        <section
+          className={`${container} grid items-center gap-10 py-10 sm:py-16`}
+        >
+          <div className="text-center">
+            <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">
+              {t("title")}
+            </h1>
+            <p className={lead}>{t("intro")}</p>
+            <div className="mt-8 flex justify-center gap-3">
+              <Link
+                href="/help"
+                className={`${primaryClass} flex-1 text-center sm:max-w-52`}
+              >
+                {t("getHelp")}
+              </Link>
+              <Link
+                href="/offer-aid"
+                className={`${secondaryClass} flex-1 text-center sm:max-w-52`}
+              >
+                {t("offerAid")}
+              </Link>
+            </div>
+            <p className="mt-3 text-neutral-700">
+              {t("asked")}{" "}
+              <Link href="/help/status" className={textLink}>
+                {t("checkRequest")}
+              </Link>
+            </p>
+          </div>
+        </section>
+      </div>
 
       <section className={section}>
         <h2 className={h2}>{t("how.title")}</h2>
@@ -110,7 +123,7 @@ export default async function Home() {
                   {t("getHelp")}
                 </Link>
               ) : (
-                <p className="mt-3 inline-block rounded-lg bg-neutral-100 px-2 py-1 text-sm font-bold">
+                <p className="mt-3 inline-block bg-neutral-100 px-2 py-1 text-sm font-bold">
                   {t("ways.soon")}
                 </p>
               )}
@@ -127,7 +140,7 @@ export default async function Home() {
               <li key={area.documentId}>
                 <Link
                   href={`/guides#${area.slug}`}
-                  className="flex min-h-11 items-center gap-2 rounded-full border border-neutral-300 px-4 hover:border-brand-blue"
+                  className="flex min-h-11 items-center gap-2 border border-neutral-300 px-4 hover:border-brand-blue"
                 >
                   <FileText
                     aria-hidden="true"

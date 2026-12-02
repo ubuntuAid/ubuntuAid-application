@@ -38,147 +38,162 @@ export function OfferForm({ locale, areas, languages, t }: Props) {
       <input type="hidden" name="locale" value={locale} />
       <Honeypot />
       <ErrorMessage>
-        {state.error &&
-          `${t.errors[state.error]}${wrong ? ` ${wrong}` : ""}`}
+        {state.error && `${t.errors[state.error]}${wrong ? ` ${wrong}` : ""}`}
       </ErrorMessage>
 
       <div key={state.attempt}>
-        <Field
-          name="name"
-          label={t.fields.name}
-          required
-          minLength={2}
-          maxLength={120}
-          autoComplete="name"
-          defaultValue={value("name")}
-          aria-invalid={invalid("name")}
-        />
-
-        <label htmlFor="type" className="mt-4 block font-bold">
-          {t.fields.type}
-        </label>
-        <select
-          id="type"
-          name="type"
-          defaultValue={value("type") || "lawyer"}
-          className={inputClass}
-        >
-          {(["lawyer", "paralegal", "organisation"] as const).map((type) => (
-            <option key={type} value={type}>
-              {t.types[type]}
-            </option>
-          ))}
-        </select>
-
-        <fieldset className="mt-4">
-          <legend className="font-bold">{t.fields.practiceAreas}</legend>
-          {areas.map((area) => (
-            <Choice
-              key={area.documentId}
-              type="checkbox"
-              name="practiceAreas"
-              value={area.documentId}
-              defaultChecked={picked("practiceAreas", area.documentId)}
-              label={area.name}
-            />
-          ))}
-        </fieldset>
-
-        <fieldset className="mt-4">
-          <legend className="font-bold">{t.fields.languages}</legend>
-          <div className="grid grid-cols-2 gap-x-3">
-            {languages.map((language) => (
-              <Choice
-                key={language.code}
-                type="checkbox"
-                name="languages"
-                value={language.code}
-                defaultChecked={picked("languages", language.code)}
-                label={language.name}
-              />
+        <section className="border-t border-neutral-200 py-8 first:border-t-0 first:pt-0">
+          <h2 className="text-xl font-bold">{t.sections.you}</h2>
+          <Field
+            name="name"
+            label={t.fields.name}
+            required
+            minLength={2}
+            maxLength={120}
+            autoComplete="name"
+            defaultValue={value("name")}
+            aria-invalid={invalid("name")}
+          />
+          <label htmlFor="type" className="mt-4 block font-bold">
+            {t.fields.type}
+          </label>
+          <select
+            id="type"
+            name="type"
+            defaultValue={value("type") || "lawyer"}
+            className={inputClass}
+          >
+            {(["lawyer", "paralegal", "organisation"] as const).map((type) => (
+              <option key={type} value={type}>
+                {t.types[type]}
+              </option>
             ))}
+          </select>
+        </section>
+        <section className="border-t border-neutral-200 py-8 first:border-t-0 first:pt-0">
+          <h2 className="text-xl font-bold">{t.sections.work}</h2>
+          <fieldset className="mt-4">
+            <legend className="mb-2 font-bold">{t.fields.practiceAreas}</legend>
+            <div className="grid gap-2 sm:grid-cols-2">
+              {areas.map((area) => (
+                <Choice
+                  key={area.documentId}
+                  type="checkbox"
+                  tile
+                  name="practiceAreas"
+                  value={area.documentId}
+                  defaultChecked={picked("practiceAreas", area.documentId)}
+                  label={area.name}
+                />
+              ))}
+            </div>
+          </fieldset>
+
+          <fieldset className="mt-4">
+            <legend className="mb-2 font-bold">{t.fields.languages}</legend>
+            <div className="grid grid-cols-2 gap-2 sm:grid-cols-3">
+              {languages.map((language) => (
+                <Choice
+                  key={language.code}
+                  type="checkbox"
+                  tile
+                  name="languages"
+                  value={language.code}
+                  defaultChecked={picked("languages", language.code)}
+                  label={language.name}
+                />
+              ))}
+            </div>
+          </fieldset>
+          <Field
+            name="barNumber"
+            label={t.fields.barNumber}
+            hint={t.hints.barNumber}
+            maxLength={60}
+            dir="ltr"
+            defaultValue={value("barNumber")}
+          />
+          <label htmlFor="bio" className="mt-4 block font-bold">
+            {t.fields.bio}
+          </label>
+          <textarea
+            id="bio"
+            name="bio"
+            rows={4}
+            maxLength={600}
+            dir="auto"
+            defaultValue={value("bio")}
+            className={inputClass}
+          />
+        </section>
+        <section className="border-t border-neutral-200 py-8 first:border-t-0 first:pt-0">
+          <h2 className="text-xl font-bold">{t.sections.where}</h2>
+          <div className="grid items-start gap-x-4 sm:grid-cols-2">
+            <div>
+              <Field
+                name="district"
+                label={t.fields.district}
+                required
+                minLength={2}
+                maxLength={80}
+                defaultValue={value("district")}
+                aria-invalid={invalid("district")}
+              />
+            </div>
+            <div>
+              <label htmlFor="country" className="mt-4 block font-bold">
+                {t.fields.country}
+              </label>
+              <select
+                id="country"
+                name="country"
+                defaultValue={value("country") || "UG"}
+                className={inputClass}
+              >
+                <option value="UG">{t.countries.UG}</option>
+                <option value="KE">{t.countries.KE}</option>
+              </select>
+            </div>
           </div>
-        </fieldset>
-
-        <Field
-          name="district"
-          label={t.fields.district}
-          required
-          minLength={2}
-          maxLength={80}
-          defaultValue={value("district")}
-          aria-invalid={invalid("district")}
-        />
-        <label htmlFor="country" className="mt-4 block font-bold">
-          {t.fields.country}
-        </label>
-        <select
-          id="country"
-          name="country"
-          defaultValue={value("country") || "UG"}
-          className={inputClass}
-        >
-          <option value="UG">{t.countries.UG}</option>
-          <option value="KE">{t.countries.KE}</option>
-        </select>
-
-        <Field
-          name="barNumber"
-          label={t.fields.barNumber}
-          hint={t.hints.barNumber}
-          maxLength={60}
-          dir="ltr"
-          defaultValue={value("barNumber")}
-        />
-        <Field
-          name="phone"
-          type="tel"
-          label={t.fields.phone}
-          hint={t.hints.phone}
-          required
-          autoComplete="tel"
-          dir="ltr"
-          defaultValue={value("phone")}
-          aria-invalid={invalid("phone")}
-        />
-        <Field
-          name="email"
-          type="email"
-          label={t.fields.email}
-          hint={t.hints.email}
-          required
-          autoComplete="email"
-          dir="ltr"
-          defaultValue={value("email")}
-          aria-invalid={invalid("email")}
-        />
-        <Field
-          name="password"
-          type="password"
-          label={t.fields.password}
-          hint={t.hints.password}
-          required
-          minLength={10}
-          maxLength={72}
-          autoComplete="new-password"
-          dir="ltr"
-          aria-invalid={invalid("password")}
-        />
-
-        <label htmlFor="bio" className="mt-4 block font-bold">
-          {t.fields.bio}
-        </label>
-        <textarea
-          id="bio"
-          name="bio"
-          rows={4}
-          maxLength={600}
-          dir="auto"
-          defaultValue={value("bio")}
-          className={inputClass}
-        />
-
-        <div className="mt-4">
+        </section>
+        <section className="border-t border-neutral-200 py-8 first:border-t-0 first:pt-0">
+          <h2 className="text-xl font-bold">{t.sections.account}</h2>
+          <Field
+            name="phone"
+            type="tel"
+            label={t.fields.phone}
+            hint={t.hints.phone}
+            required
+            autoComplete="tel"
+            dir="ltr"
+            defaultValue={value("phone")}
+            aria-invalid={invalid("phone")}
+          />
+          <Field
+            name="email"
+            type="email"
+            label={t.fields.email}
+            hint={t.hints.email}
+            required
+            autoComplete="email"
+            dir="ltr"
+            defaultValue={value("email")}
+            aria-invalid={invalid("email")}
+          />
+          <Field
+            name="password"
+            type="password"
+            label={t.fields.password}
+            hint={t.hints.password}
+            required
+            minLength={10}
+            maxLength={72}
+            autoComplete="new-password"
+            dir="ltr"
+            aria-invalid={invalid("password")}
+          />
+        </section>
+        <div className="border-t border-neutral-200 pt-6">
           <Choice
             type="checkbox"
             name="consentToChecks"
@@ -192,7 +207,7 @@ export function OfferForm({ locale, areas, languages, t }: Props) {
       <button
         type="submit"
         disabled={pending}
-        className={`mt-6 ${primaryClass}`}
+        className={`mt-6 w-full ${primaryClass}`}
       >
         {pending ? t.wait : t.send}
       </button>

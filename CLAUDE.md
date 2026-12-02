@@ -69,12 +69,12 @@ Keep these unless the team decides otherwise.
   (application status), partner (organisation requests, summary fields only), else a neutral note.
 - **"Check my request"** is not in the nav: under the hero button, on the confirmation screen,
   in the reference-code SMS and in the footer.
-- **"Offer aid"** is the hero's secondary link, the "For lawyers" home section and a footer link.
+- **"Offer aid"** is the hero's secondary button (beside "Get help"), the "For lawyers" home section and a footer link.
 - **Home, in order:** hero → How it works (3 steps) → Reach us your way (web; SMS and call
   marked "coming soon" until built) → Guides by topic → 3 verified lawyers + "See all lawyers"
   → For lawyers → footer.
-- **Style:** white, generous spacing, max width 1100px, Atkinson Hyperlegible Next, large calm
-  headings, `rounded-xl` cards with thin borders and minimal shadow, `brand-blue` for primary
+- **Style:** white (the home hero alone has a full-width, very light blue band), generous spacing, max width 1100px, Atkinson Hyperlegible Next, large calm
+  headings, square corners everywhere (no `rounded-*` classes), a tinted title band on pages (`components/ui/PageHeader.tsx`), long forms split into titled sections, thin borders and minimal shadow, `brand-blue` for primary
   actions, `brand-green-dark` for accents (never light green on white for text), `lucide-react`
   line icons, no carousels, no large photos (never distressing images of refugees). Use the
   classes in `components/ui/styles.ts` on every page.

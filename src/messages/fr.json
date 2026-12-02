@@ -93,7 +93,18 @@
       "honours": "Distinctions",
       "associations": "Associations",
       "engagements": "Conférences"
-    }
+    },
+    "count": "{count, plural, one {# profil} other {# profils}}",
+    "view": "Voir le profil",
+    "languages": "Langues",
+    "areas": "Domaines",
+    "about": "Présentation",
+    "locations": "Lieu",
+    "resume": "Expérience et formation",
+    "onPage": "Sur cette page",
+    "helpTitle": "Besoin d’aide juridique ?",
+    "helpText": "Expliquez-nous votre problème. Notre équipe vous met en relation avec un juriste vérifié.",
+    "helpButton": "Demander de l’aide"
   },
   "notFound": {
     "title": "Page introuvable"
@@ -231,6 +242,12 @@
       "tooMany": "Trop d’essais. Réessayez plus tard.",
       "notAccepted": "Nous ne pouvons pas accepter cette candidature.",
       "network": "Un problème est survenu. Réessayez."
+    },
+    "sections": {
+      "you": "Vous",
+      "work": "Votre travail",
+      "where": "Où vous êtes",
+      "account": "Contact et connexion"
     }
   },
   "received": {

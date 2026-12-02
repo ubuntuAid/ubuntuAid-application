@@ -31,10 +31,13 @@ export function Field({
 
 export function Choice({
   label,
+  tile = false,
   ...props
-}: ComponentProps<"input"> & { label: string }) {
+}: ComponentProps<"input"> & { label: string; tile?: boolean }) {
   return (
-    <label className="flex min-h-11 cursor-pointer items-start gap-3 py-2.5">
+    <label
+      className={`flex min-h-11 cursor-pointer items-start gap-3 py-2.5 ${tile ? "border border-neutral-300 px-3 has-checked:border-brand-blue has-checked:bg-brand-blue/5" : ""}`}
+    >
       <input className="mt-1 size-5 shrink-0" {...props} />
       <span>{label}</span>
     </label>
@@ -45,7 +48,7 @@ export function ErrorMessage({ children }: { children?: string }) {
   return children ? (
     <p
       role="alert"
-      className="mt-4 rounded-lg border border-red-700 bg-red-50 p-3 text-red-800"
+      className="mt-4 border border-red-700 bg-red-50 p-3 text-red-800"
     >
       {children}
     </p>

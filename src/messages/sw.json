@@ -93,7 +93,18 @@
       "honours": "Tuzo na heshima",
       "associations": "Uanachama",
       "engagements": "Mihadhara"
-    }
+    },
+    "count": "{count, plural, one {Wasifu #} other {Wasifu #}}",
+    "view": "Ona wasifu",
+    "languages": "Lugha",
+    "areas": "Maeneo ya sheria",
+    "about": "Kuhusu",
+    "locations": "Mahali",
+    "resume": "Uzoefu na elimu",
+    "onPage": "Kwenye ukurasa huu",
+    "helpTitle": "Unahitaji msaada wa kisheria?",
+    "helpText": "Tueleze tatizo lako. Timu yetu itakuunganisha na mwanasheria aliyethibitishwa.",
+    "helpButton": "Pata msaada"
   },
   "notFound": {
     "title": "Ukurasa haukupatikana"
@@ -231,6 +242,12 @@
       "tooMany": "Umejaribu mara nyingi mno. Jaribu baadaye.",
       "notAccepted": "Hatuwezi kupokea ombi hili.",
       "network": "Hitilafu imetokea. Tafadhali jaribu tena."
+    },
+    "sections": {
+      "you": "Kukuhusu",
+      "work": "Kazi yako",
+      "where": "Mahali ulipo",
+      "account": "Mawasiliano na kuingia"
     }
   },
   "received": {

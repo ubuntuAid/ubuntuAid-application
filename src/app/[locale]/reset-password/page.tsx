@@ -1,8 +1,9 @@
+import { PageHeader } from "@/components/ui/PageHeader";
 import type { Metadata } from "next";
 import { Suspense } from "react";
 import { getMessages, getTranslations } from "next-intl/server";
 import { ResetForm } from "@/components/auth/ResetForm";
-import { h1, narrow } from "@/components/ui/styles";
+import { narrow } from "@/components/ui/styles";
 import type { Locale } from "@/i18n/routing";
 import { pageMetadata } from "@/lib/metadata";
 
@@ -24,12 +25,14 @@ export default async function ResetPassword({
 }: PageProps<"/[locale]/reset-password">) {
   const { reset } = await getMessages();
   return (
-    <div className={narrow}>
-      <h1 className={h1}>{reset.title}</h1>
-      <Suspense>
-        <Form searchParams={searchParams} t={reset} />
-      </Suspense>
-    </div>
+    <>
+      <PageHeader title={reset.title} />
+      <div className={narrow}>
+        <Suspense>
+          <Form searchParams={searchParams} t={reset} />
+        </Suspense>
+      </div>
+    </>
   );
 }
 

@@ -1,6 +1,7 @@
+import { PageHeader } from "@/components/ui/PageHeader";
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
-import { h1, lead, narrow } from "@/components/ui/styles";
+import { narrow } from "@/components/ui/styles";
 import type { Locale } from "@/i18n/routing";
 import { pageMetadata } from "@/lib/metadata";
 
@@ -19,9 +20,9 @@ export async function generateMetadata({
 export default async function Terms() {
   const t = await getTranslations("terms");
   return (
-    <div className={narrow}>
-      <h1 className={h1}>{t("title")}</h1>
-      <p className={lead}>{t("pending")}</p>
-    </div>
+    <>
+      <PageHeader title={t("title")} intro={t("pending")} />
+      <div className={narrow}></div>
+    </>
   );
 }

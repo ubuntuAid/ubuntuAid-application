@@ -20,7 +20,7 @@ export function MobileMenu({ label, items, signIn }: Props) {
   return (
     <details ref={ref} className="group md:hidden">
       {/* Above the panel, so the same button closes it. */}
-      <summary className="relative z-50 flex size-11 cursor-pointer list-none items-center justify-center rounded-lg [&::-webkit-details-marker]:hidden">
+      <summary className="relative z-50 flex size-11 cursor-pointer list-none items-center justify-center [&::-webkit-details-marker]:hidden">
         <Menu aria-hidden="true" className="group-open:hidden" />
         <X aria-hidden="true" className="hidden group-open:block" />
         <span className="sr-only">{label}</span>

@@ -2,7 +2,7 @@ import Image from "next/image";
 import { locale as rootLocale } from "next/root-params";
 import { Suspense } from "react";
 import { getTranslations } from "next-intl/server";
-import { container, secondaryClass } from "@/components/ui/styles";
+import { container } from "@/components/ui/styles";
 import { Link } from "@/i18n/navigation";
 import type { Locale } from "@/i18n/routing";
 import { LanguageSwitcher } from "./LanguageSwitcher";
@@ -42,19 +42,18 @@ export async function Header() {
             ))}
           </ul>
         </nav>
-        <div className="ms-auto flex items-center gap-1">
+        <div className="ms-auto flex items-center gap-1 self-stretch">
           <Suspense>
             <LanguageSwitcher label={t("language")} current={locale} />
           </Suspense>
-          <Link href="/login" className={`max-md:hidden ${secondaryClass}`}>
+          <Link
+            href="/login"
+            className="flex items-center self-stretch bg-brand-blue px-7 font-bold text-white hover:brightness-90 focus-visible:-outline-offset-4 focus-visible:outline-white max-md:hidden"
+          >
             {t("signIn")}
           </Link>
           <Suspense>
-            <MobileMenu
-              label={t("menu")}
-              items={items}
-              signIn={t("signIn")}
-            />
+            <MobileMenu label={t("menu")} items={items} signIn={t("signIn")} />
           </Suspense>
         </div>
       </div>

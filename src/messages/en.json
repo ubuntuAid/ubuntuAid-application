@@ -93,7 +93,18 @@
       "honours": "Honours and awards",
       "associations": "Associations",
       "engagements": "Speaking engagements"
-    }
+    },
+    "count": "{count, plural, one {# profile} other {# profiles}}",
+    "view": "View profile",
+    "languages": "Languages",
+    "areas": "Practice areas",
+    "about": "About",
+    "locations": "Location",
+    "resume": "Experience and education",
+    "onPage": "On this page",
+    "helpTitle": "Need legal help?",
+    "helpText": "Tell us your problem. Our team matches you with a verified lawyer.",
+    "helpButton": "Get help"
   },
   "notFound": {
     "title": "Page not found"
@@ -231,6 +242,12 @@
       "tooMany": "Too many tries. Please wait and try later.",
       "notAccepted": "We cannot accept this application.",
       "network": "Something went wrong. Please try again."
+    },
+    "sections": {
+      "you": "About you",
+      "work": "Your work",
+      "where": "Where you are",
+      "account": "Contact and sign-in"
     }
   },
   "received": {
