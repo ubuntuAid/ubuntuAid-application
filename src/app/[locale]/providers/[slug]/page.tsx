@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { notFound } from "next/navigation";
+import { Suspense } from "react";
 import { getTranslations } from "next-intl/server";
 import { Badges } from "@/components/providers/Badges";
 import { routing, type Locale } from "@/i18n/routing";
@@ -32,14 +33,35 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   );
 }
 
-export default async function ProviderProfile({ params }: Props) {
+// params is URL data: it is read inside <Suspense> so navigations stay instant.
+// Unknown slugs get their HTTP 404 from proxy.ts, before streaming starts.
+export default function ProviderPage({ params }: Props) {
+  return (
+    <article className="mx-auto max-w-3xl px-4 py-10">
+      <Suspense fallback={<ProfileSkeleton />}>
+        <ProviderProfile params={params} />
+      </Suspense>
+    </article>
+  );
+}
+
+function ProfileSkeleton() {
+  return (
+    <div aria-hidden="true">
+      <div className="h-9 w-2/3 rounded bg-neutral-200" />
+      <div className="mt-3 h-5 w-1/3 rounded bg-neutral-200" />
+    </div>
+  );
+}
+
+async function ProviderProfile({ params }: Pick<Props, "params">) {
   const { locale, slug } = await params;
   const provider = await getProvider(locale as Locale, slug);
   if (!provider) notFound();
   const t = await getTranslations("providers");
 
   return (
-    <article className="mx-auto max-w-3xl px-4 py-10">
+    <>
       {provider.photo && (
         <Image
           {...mediaProps(provider.photo)}
@@ -92,6 +114,6 @@ export default async function ProviderProfile({ params }: Props) {
           </section>
         ) : null,
       )}
-    </article>
+    </>
   );
 }
