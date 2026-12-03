@@ -40,9 +40,9 @@
     "checkRequest": "Check your request",
     "how": {
       "title": "How it works",
-      "tell": "Tell us your problem",
-      "match": "We match you with a verified lawyer",
-      "help": "Get free help"
+      "verified": "Verified lawyers",
+      "free": "Free legal help",
+      "language": "In your language"
     },
     "ways": {
       "title": "Reach us your way",
@@ -101,6 +101,37 @@
       "ask": "My landlord says I must leave. What can I do?",
       "received": "We have your request. Keep your reference code safe.",
       "matched": "Our team has given your request to a verified lawyer."
+    },
+    "exampleNote": "Illustration with made-up people and messages",
+    "howArt": {
+      "step": "Step 1 of 6",
+      "question": "What do you need help with?",
+      "asylum": "Asylum and refugee status",
+      "work": "Work and employment",
+      "housing": "Housing",
+      "family": "Family and children",
+      "next": "Next",
+      "lawyerName": "Amina K.",
+      "verifiedLawyer": "Verified lawyer",
+      "city": "Kampala",
+      "speaks": "English · Kiswahili",
+      "request": "Request",
+      "assigned": "A verified lawyer has been assigned to you.",
+      "contact": "They will contact you by phone."
+    },
+    "channelsArt": {
+      "label": "Legal question",
+      "question": "How do I get a refugee ID card?",
+      "guideLabel": "Legal guide",
+      "guideTitle": "Getting your refugee ID",
+      "guideText": "Step by step, in plain words.",
+      "lawyerName": "Joseph M.",
+      "verifiedLawyer": "Verified lawyer",
+      "reply": "I can help you apply. Bring any papers you have and we will go through them together."
+    },
+    "strip": {
+      "free": "Free",
+      "confidential": "Confidential"
     }
   },
   "about": {

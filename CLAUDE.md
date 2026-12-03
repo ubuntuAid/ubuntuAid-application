@@ -78,8 +78,9 @@ Keep these unless the team decides otherwise.
   GET form. "Get help" stays the main action: the team matches people with a lawyer.
 - **Style:** white, with full-width bands on the home page (light blue tint; solid `brand-blue` for
   matching and solid `brand-green-dark` for "For lawyers", white text), a two-colour headline,
-  numbered connected steps and one icon per topic, generous spacing, max width 1100px, Atkinson Hyperlegible Next, large calm
-  headings, square corners everywhere (no `rounded-*` classes), a tinted title band on pages (`components/ui/PageHeader.tsx`), long forms split into titled sections, thin borders and minimal shadow, `brand-blue` for primary
+  one icon per topic, generous spacing, max width 1100px, Atkinson Hyperlegible Next, large calm
+  headings, square corners everywhere (no `rounded-*` classes, except inside the home page illustrations in
+  `components/home/`, which follow `docs/design/`), a tinted title band on pages (`components/ui/PageHeader.tsx`), long forms split into titled sections, thin borders and minimal shadow, `brand-blue` for primary
   actions, `brand-green-dark` for accents (never light green on white for text), `lucide-react`
   line icons, no carousels, no large photos (never distressing images of refugees). Use the
   classes in `components/ui/styles.ts` on every page.

@@ -40,9 +40,9 @@
     "checkRequest": "Angalia ombi lako",
     "how": {
       "title": "Jinsi inavyofanya kazi",
-      "tell": "Tueleze tatizo lako",
-      "match": "Tunakuunganisha na mwanasheria aliyethibitishwa",
-      "help": "Pata msaada bila malipo"
+      "verified": "Wanasheria waliothibitishwa",
+      "free": "Msaada wa kisheria bila malipo",
+      "language": "Kwa lugha yako"
     },
     "ways": {
       "title": "Wasiliana nasi kwa njia yako",
@@ -101,6 +101,37 @@
       "ask": "Mwenye nyumba anasema lazima niondoke. Nifanye nini?",
       "received": "Tumepokea ombi lako. Hifadhi nambari yako ya kumbukumbu.",
       "matched": "Timu yetu imempa ombi lako mwanasheria aliyethibitishwa."
+    },
+    "exampleNote": "Mchoro wenye watu na ujumbe wa kubuni",
+    "howArt": {
+      "step": "Hatua ya 1 kati ya 6",
+      "question": "Unahitaji msaada kuhusu nini?",
+      "asylum": "Hifadhi na ukimbizi",
+      "work": "Kazi na ajira",
+      "housing": "Makazi",
+      "family": "Familia na watoto",
+      "next": "Endelea",
+      "lawyerName": "Amina K.",
+      "verifiedLawyer": "Mwanasheria aliyethibitishwa",
+      "city": "Kampala",
+      "speaks": "Kiingereza · Kiswahili",
+      "request": "Ombi",
+      "assigned": "Umepewa mwanasheria aliyethibitishwa.",
+      "contact": "Atawasiliana nawe kwa simu."
+    },
+    "channelsArt": {
+      "label": "Swali la kisheria",
+      "question": "Ninawezaje kupata kitambulisho cha mkimbizi?",
+      "guideLabel": "Mwongozo wa kisheria",
+      "guideTitle": "Kupata kitambulisho chako cha mkimbizi",
+      "guideText": "Hatua kwa hatua, kwa maneno rahisi.",
+      "lawyerName": "Joseph M.",
+      "verifiedLawyer": "Mwanasheria aliyethibitishwa",
+      "reply": "Ninaweza kukusaidia kuomba. Leta hati ulizonazo tuzipitie pamoja."
+    },
+    "strip": {
+      "free": "Bila malipo",
+      "confidential": "Siri"
     }
   },
   "about": {

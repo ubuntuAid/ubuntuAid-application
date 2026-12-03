@@ -40,9 +40,9 @@
     "checkRequest": "Suivre votre demande",
     "how": {
       "title": "Comment ça marche",
-      "tell": "Expliquez-nous votre problème",
-      "match": "Nous vous mettons en relation avec un juriste vérifié",
-      "help": "Recevez une aide gratuite"
+      "verified": "Juristes vérifiés",
+      "free": "Aide juridique gratuite",
+      "language": "Dans votre langue"
     },
     "ways": {
       "title": "Contactez-nous à votre façon",
@@ -101,6 +101,37 @@
       "ask": "Mon propriétaire dit que je dois partir. Que puis-je faire ?",
       "received": "Nous avons reçu votre demande. Gardez bien votre code de référence.",
       "matched": "Notre équipe a confié votre demande à un juriste vérifié."
+    },
+    "exampleNote": "Illustration avec des personnes et des messages fictifs",
+    "howArt": {
+      "step": "Étape 1 sur 6",
+      "question": "De quelle aide avez-vous besoin ?",
+      "asylum": "Asile et statut de réfugié",
+      "work": "Travail et emploi",
+      "housing": "Logement",
+      "family": "Famille et enfants",
+      "next": "Suivant",
+      "lawyerName": "Amina K.",
+      "verifiedLawyer": "Juriste vérifié",
+      "city": "Kampala",
+      "speaks": "Anglais · Kiswahili",
+      "request": "Demande",
+      "assigned": "Un juriste vérifié vous a été attribué.",
+      "contact": "Il vous contactera par téléphone."
+    },
+    "channelsArt": {
+      "label": "Question juridique",
+      "question": "Comment obtenir une carte de réfugié ?",
+      "guideLabel": "Guide juridique",
+      "guideTitle": "Obtenir votre carte de réfugié",
+      "guideText": "Étape par étape, en mots simples.",
+      "lawyerName": "Joseph M.",
+      "verifiedLawyer": "Juriste vérifié",
+      "reply": "Je peux vous aider à faire la demande. Apportez vos papiers, nous les verrons ensemble."
+    },
+    "strip": {
+      "free": "Gratuit",
+      "confidential": "Confidentiel"
     }
   },
   "about": {
