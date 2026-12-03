@@ -21,6 +21,11 @@
       "offer": "Toa msaada",
       "terms": "Masharti",
       "privacy": "Faragha"
+    },
+    "columns": {
+      "help": "Pata msaada",
+      "lawyers": "Wanasheria",
+      "about": "Kuhusu"
     }
   },
   "home": {
@@ -55,7 +60,11 @@
         "text": "Piga simu tukusaidie kutuma ombi."
       }
     },
-    "topics": "Miongozo kwa mada",
+    "topics": {
+      "title": "Pata msaada kwa mada",
+      "guides": "Miongozo",
+      "lawyers": "Wanasheria"
+    },
     "lawyers": {
       "title": "Wanasheria wetu",
       "none": "Wanasheria wetu wa kwanza waliothibitishwa wataonekana hapa.",
@@ -65,6 +74,33 @@
       "label": "Kwa wanasheria",
       "title": "Toa utaalamu wako",
       "text": "Jiunge kama mwanasheria, msaidizi wa kisheria au shirika la msaada wa kisheria. Timu yetu hukagua kila ombi."
+    },
+    "trust": {
+      "free": {
+        "title": "Msaada bila malipo",
+        "text": "Kuomba msaada hakuna gharama."
+      },
+      "verified": {
+        "title": "Wamekaguliwa na timu yetu",
+        "text": "Tunathibitisha kila mwanasheria kabla hajapokea ombi."
+      },
+      "private": {
+        "title": "Taarifa zako ni siri",
+        "text": "Nambari yako ya simu na maelezo yako ni kwa timu yetu na mwanasheria tunayemchagua."
+      }
+    },
+    "matching": {
+      "title": "Tunakutafutia mwanasheria",
+      "text": "Huhitaji kutafuta. Tueleze tatizo lako na timu yetu itachagua mwanasheria anayefaa aliyethibitishwa."
+    },
+    "headline": "Msaada wa kisheria bila malipo <accent>kwa wakimbizi</accent>",
+    "chat": {
+      "label": "Mfano",
+      "you": "Wewe",
+      "team": "UbuntuAid",
+      "ask": "Mwenye nyumba anasema lazima niondoke. Nifanye nini?",
+      "received": "Tumepokea ombi lako. Hifadhi nambari yako ya kumbukumbu.",
+      "matched": "Timu yetu imempa ombi lako mwanasheria aliyethibitishwa."
     }
   },
   "about": {
@@ -104,7 +140,16 @@
     "onPage": "Kwenye ukurasa huu",
     "helpTitle": "Unahitaji msaada wa kisheria?",
     "helpText": "Tueleze tatizo lako. Timu yetu itakuunganisha na mwanasheria aliyethibitishwa.",
-    "helpButton": "Pata msaada"
+    "helpButton": "Pata msaada",
+    "filters": {
+      "area": "Mada",
+      "language": "Lugha",
+      "district": "Wilaya",
+      "any": "Yoyote",
+      "apply": "Tafuta",
+      "clear": "Ondoa vichujio",
+      "none": "Hakuna wasifu unaolingana. Bado unaweza kuomba msaada."
+    }
   },
   "notFound": {
     "title": "Ukurasa haukupatikana"

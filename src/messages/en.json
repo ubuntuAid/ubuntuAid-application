@@ -21,6 +21,11 @@
       "offer": "Offer aid",
       "terms": "Terms",
       "privacy": "Privacy"
+    },
+    "columns": {
+      "help": "Get help",
+      "lawyers": "Lawyers",
+      "about": "About"
     }
   },
   "home": {
@@ -55,7 +60,11 @@
         "text": "Call and we help you make your request."
       }
     },
-    "topics": "Guides by topic",
+    "topics": {
+      "title": "Find help by topic",
+      "guides": "Guides",
+      "lawyers": "Lawyers"
+    },
     "lawyers": {
       "title": "Our lawyers",
       "none": "Our first verified lawyers will appear here.",
@@ -65,6 +74,33 @@
       "label": "For lawyers",
       "title": "Offer your expertise",
       "text": "Join as a lawyer, paralegal or legal aid organisation. Our team checks every application."
+    },
+    "trust": {
+      "free": {
+        "title": "Free help",
+        "text": "Asking for help costs nothing."
+      },
+      "verified": {
+        "title": "Checked by our team",
+        "text": "We verify every lawyer before they can receive a request."
+      },
+      "private": {
+        "title": "Your details stay private",
+        "text": "Your phone number and your story are for our team and the lawyer we assign."
+      }
+    },
+    "matching": {
+      "title": "We find the lawyer for you",
+      "text": "You do not have to search. Tell us your problem and our team chooses a suitable verified lawyer."
+    },
+    "headline": "Free legal help <accent>for refugees</accent>",
+    "chat": {
+      "label": "Example",
+      "you": "You",
+      "team": "UbuntuAid",
+      "ask": "My landlord says I must leave. What can I do?",
+      "received": "We have your request. Keep your reference code safe.",
+      "matched": "Our team has given your request to a verified lawyer."
     }
   },
   "about": {
@@ -104,7 +140,16 @@
     "onPage": "On this page",
     "helpTitle": "Need legal help?",
     "helpText": "Tell us your problem. Our team matches you with a verified lawyer.",
-    "helpButton": "Get help"
+    "helpButton": "Get help",
+    "filters": {
+      "area": "Topic",
+      "language": "Language",
+      "district": "District",
+      "any": "Any",
+      "apply": "Search",
+      "clear": "Clear filters",
+      "none": "No profile matches. You can still ask for help."
+    }
   },
   "notFound": {
     "title": "Page not found"

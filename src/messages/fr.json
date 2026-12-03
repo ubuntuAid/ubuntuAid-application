@@ -21,6 +21,11 @@
       "offer": "Proposer de l’aide",
       "terms": "Conditions",
       "privacy": "Confidentialité"
+    },
+    "columns": {
+      "help": "Demander de l’aide",
+      "lawyers": "Juristes",
+      "about": "À propos"
     }
   },
   "home": {
@@ -55,7 +60,11 @@
         "text": "Appelez, nous vous aidons à faire votre demande."
       }
     },
-    "topics": "Guides par thème",
+    "topics": {
+      "title": "Trouver de l’aide par thème",
+      "guides": "Guides",
+      "lawyers": "Juristes"
+    },
     "lawyers": {
       "title": "Nos juristes",
       "none": "Nos premiers juristes vérifiés apparaîtront ici.",
@@ -65,6 +74,33 @@
       "label": "Pour les juristes",
       "title": "Offrez votre expertise",
       "text": "Rejoignez-nous comme avocat, parajuriste ou organisation d’aide juridique. Notre équipe vérifie chaque candidature."
+    },
+    "trust": {
+      "free": {
+        "title": "Aide gratuite",
+        "text": "Demander de l’aide ne coûte rien."
+      },
+      "verified": {
+        "title": "Vérifiés par notre équipe",
+        "text": "Nous vérifions chaque juriste avant qu’il reçoive une demande."
+      },
+      "private": {
+        "title": "Vos informations restent privées",
+        "text": "Votre numéro et votre récit sont réservés à notre équipe et au juriste désigné."
+      }
+    },
+    "matching": {
+      "title": "Nous trouvons le juriste pour vous",
+      "text": "Inutile de chercher. Expliquez votre problème et notre équipe choisit un juriste vérifié adapté."
+    },
+    "headline": "Aide juridique gratuite <accent>pour les réfugiés</accent>",
+    "chat": {
+      "label": "Exemple",
+      "you": "Vous",
+      "team": "UbuntuAid",
+      "ask": "Mon propriétaire dit que je dois partir. Que puis-je faire ?",
+      "received": "Nous avons reçu votre demande. Gardez bien votre code de référence.",
+      "matched": "Notre équipe a confié votre demande à un juriste vérifié."
     }
   },
   "about": {
@@ -104,7 +140,16 @@
     "onPage": "Sur cette page",
     "helpTitle": "Besoin d’aide juridique ?",
     "helpText": "Expliquez-nous votre problème. Notre équipe vous met en relation avec un juriste vérifié.",
-    "helpButton": "Demander de l’aide"
+    "helpButton": "Demander de l’aide",
+    "filters": {
+      "area": "Thème",
+      "language": "Langue",
+      "district": "District",
+      "any": "Tous",
+      "apply": "Rechercher",
+      "clear": "Effacer les filtres",
+      "none": "Aucun profil ne correspond. Vous pouvez quand même demander de l’aide."
+    }
   },
   "notFound": {
     "title": "Page introuvable"

@@ -6,12 +6,30 @@ export const links = [
   { href: "/about", key: "about" },
 ] as const;
 
-export const footerLinks = [
-  ...links,
-  { href: "/help/status", key: "status" },
-  { href: "/offer-aid", key: "offer" },
-  { href: "/terms", key: "terms" },
-  { href: "/privacy", key: "privacy" },
+export const footerColumns = [
+  {
+    key: "help",
+    links: [
+      { href: "/help", key: "help" },
+      { href: "/help/status", key: "status" },
+      { href: "/guides", key: "guides" },
+    ],
+  },
+  {
+    key: "lawyers",
+    links: [
+      { href: "/our-lawyers", key: "lawyers" },
+      { href: "/offer-aid", key: "offer" },
+    ],
+  },
+  {
+    key: "about",
+    links: [
+      { href: "/about", key: "about" },
+      { href: "/terms", key: "terms" },
+      { href: "/privacy", key: "privacy" },
+    ],
+  },
 ] as const;
 
 /** Add only accounts that UbuntuAid really owns. Nothing is shown while empty. */

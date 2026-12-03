@@ -43,3 +43,24 @@
 :root:dir(rtl) {
   --menu-from: -100%;
 }
+
+/*
+ * Chat cards rise into place as they are scrolled into view. Browsers without
+ * scroll-driven animations, and people who ask for less motion, see them still.
+ */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .chat-card {
+      animation: chat-in linear both;
+      animation-timeline: view();
+      animation-range: entry 20% cover 35%;
+    }
+  }
+}
+
+@keyframes chat-in {
+  from {
+    opacity: 0;
+    translate: 0 1.5rem;
+  }
+}
