@@ -71,13 +71,12 @@ Keep these unless the team decides otherwise.
   in the reference-code SMS and in the footer.
 - **"Offer aid"** is the hero's secondary button (beside "Get help"), the "For lawyers" home section and a footer link.
 - **Home, in order:** hero → three trust cards (free, checked, private) → How it works →
-  topic cards (guides and lawyers) → 3 verified lawyers + "See all lawyers" → "We find the lawyer
-  for you" → Reach us your way (SMS and call "coming soon" until built) → For lawyers → footer
-  in three columns.
+  "We find the lawyer for you" (`FindLawyer`: tabs, accordion under 768px) → topic cards → 3
+  verified lawyers + "See all lawyers" → Reach us your way (SMS and call "coming soon" until
+  built) → For lawyers → footer in three columns.
 - **Our lawyers** is a card grid with filters (topic, language, district, pro bono) as a plain
   GET form. "Get help" stays the main action: the team matches people with a lawyer.
-- **Style:** white, with full-width bands on the home page (light blue tint; solid `brand-blue` for
-  matching and solid `brand-green-dark` for "For lawyers", white text), a two-colour headline,
+- **Style:** white, with full-width bands on the home page (light blue tint; solid `brand-green-dark` for "For lawyers", white text), a two-colour headline,
   one icon per topic, generous spacing, max width 1100px, Atkinson Hyperlegible Next, large calm
   headings, square corners everywhere (no `rounded-*` classes, except inside the home page illustrations in
   `components/home/`, which follow `docs/design/`), a tinted title band on pages (`components/ui/PageHeader.tsx`), long forms split into titled sections, thin borders and minimal shadow, `brand-blue` for primary

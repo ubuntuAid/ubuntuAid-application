@@ -90,19 +90,7 @@
         "text": "Nambari yako ya simu na maelezo yako ni kwa timu yetu na mwanasheria tunayemchagua."
       }
     },
-    "matching": {
-      "title": "Tunakutafutia mwanasheria",
-      "text": "Huhitaji kutafuta. Tueleze tatizo lako na timu yetu itachagua mwanasheria anayefaa aliyethibitishwa."
-    },
     "headline": "Msaada wa kisheria bila malipo <accent>kwa wakimbizi</accent>",
-    "chat": {
-      "label": "Mfano",
-      "you": "Wewe",
-      "team": "UbuntuAid",
-      "ask": "Mwenye nyumba anasema lazima niondoke. Nifanye nini?",
-      "received": "Tumepokea ombi lako. Hifadhi nambari yako ya kumbukumbu.",
-      "matched": "Timu yetu imempa ombi lako mwanasheria aliyethibitishwa."
-    },
     "howArt": {
       "step": "Hatua ya 1 kati ya 6",
       "question": "Unahitaji msaada kuhusu nini?",
@@ -132,6 +120,41 @@
     "strip": {
       "free": "Bila malipo",
       "confidential": "Siri"
+    },
+    "finder": {
+      "title": "Tunakutafutia mwanasheria",
+      "intro": "Huhitaji kutafuta. Timu yetu hukagua kila mwanasheria na kukuunganisha na anayefaa.",
+      "meet": "Wafahamu wanasheria wetu",
+      "steps": {
+        "checked": {
+          "title": "Kila mwanasheria hukaguliwa",
+          "text": "Timu yetu humthibitisha kila mwanasheria kabla hajamsaidia mtu yeyote."
+        },
+        "read": {
+          "title": "Tunasoma ombi lako",
+          "text": "Tunaangalia tatizo, lugha, mahali na uharaka."
+        },
+        "pick": {
+          "title": "Tunachagua mwanasheria anayefaa",
+          "text": "Kulingana na tatizo na lugha yako, bila malipo."
+        }
+      },
+      "art": {
+        "applicant": "Amina K.",
+        "application": "Ombi la mwanasheria",
+        "todoCheck1": "Usajili umethibitishwa",
+        "todoCheck2": "Marejeo yamekaguliwa",
+        "todoCheck3": "Mahojiano yamefanyika",
+        "verified": "Amethibitishwa",
+        "request": "Ombi",
+        "asylum": "Hifadhi",
+        "language": "Kiswahili",
+        "city": "Kampala",
+        "urgent": "Haraka",
+        "verifiedLawyer": "Mwanasheria aliyethibitishwa",
+        "matched": "Amechaguliwa",
+        "willCall": "Mwanasheria wako atakupigia"
+      }
     }
   },
   "about": {

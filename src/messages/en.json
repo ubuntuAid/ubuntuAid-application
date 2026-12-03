@@ -90,19 +90,7 @@
         "text": "Your phone number and your story are for our team and the lawyer we assign."
       }
     },
-    "matching": {
-      "title": "We find the lawyer for you",
-      "text": "You do not have to search. Tell us your problem and our team chooses a suitable verified lawyer."
-    },
     "headline": "Free legal help <accent>for refugees</accent>",
-    "chat": {
-      "label": "Example",
-      "you": "You",
-      "team": "UbuntuAid",
-      "ask": "My landlord says I must leave. What can I do?",
-      "received": "We have your request. Keep your reference code safe.",
-      "matched": "Our team has given your request to a verified lawyer."
-    },
     "howArt": {
       "step": "Step 1 of 6",
       "question": "What do you need help with?",
@@ -132,6 +120,41 @@
     "strip": {
       "free": "Free",
       "confidential": "Confidential"
+    },
+    "finder": {
+      "title": "We find the lawyer for you",
+      "intro": "You don’t have to search. Our team checks every lawyer and matches you with the right one.",
+      "meet": "Meet our lawyers",
+      "steps": {
+        "checked": {
+          "title": "Every lawyer is checked",
+          "text": "Our team verifies each lawyer before they can help anyone."
+        },
+        "read": {
+          "title": "We read your request",
+          "text": "We look at your issue, language, location and urgency."
+        },
+        "pick": {
+          "title": "We pick the right lawyer",
+          "text": "Matched to your issue and language, free of charge."
+        }
+      },
+      "art": {
+        "applicant": "Amina K.",
+        "application": "Lawyer application",
+        "todoCheck1": "Registration confirmed",
+        "todoCheck2": "References checked",
+        "todoCheck3": "Interview done",
+        "verified": "Verified",
+        "request": "Request",
+        "asylum": "Asylum",
+        "language": "Kiswahili",
+        "city": "Kampala",
+        "urgent": "Urgent",
+        "verifiedLawyer": "Verified lawyer",
+        "matched": "Matched",
+        "willCall": "Your lawyer will call you"
+      }
     }
   },
   "about": {

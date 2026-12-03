@@ -16,7 +16,7 @@ import { locale as rootLocale } from "next/root-params";
 import { getTranslations } from "next-intl/server";
 import { ChannelsIllustration } from "@/components/home/ChannelsIllustration";
 import { HowItWorksIllustration } from "@/components/home/HowItWorksIllustration";
-import { ChatExample } from "@/components/home/ChatExample";
+import { FindLawyer } from "@/components/home/FindLawyer";
 import { LawyerCard } from "@/components/providers/LawyerCard";
 import {
   card,
@@ -131,6 +131,8 @@ export default async function Home() {
         </section>
       </div>
 
+      <FindLawyer />
+
       {areas.length > 0 && (
         <section className={section}>
           <h2 className={h2}>{t("topics.title")}</h2>
@@ -189,24 +191,6 @@ export default async function Home() {
           {t("lawyers.all")}
         </Link>
       </section>
-
-      <div className="bg-brand-blue text-white">
-        <section
-          className={`${section} grid items-center gap-10 text-center lg:grid-cols-2 lg:text-start`}
-        >
-          <div>
-            <h2 className={h2}>{t("matching.title")}</h2>
-            <p className="mt-3 text-lg">{t("matching.text")}</p>
-            <Link
-              href="/help"
-              className="button-motion mt-6 inline-flex min-h-12 items-center bg-white px-8 py-3 font-bold text-brand-blue hover:bg-neutral-100 focus-visible:outline-white"
-            >
-              {t("getHelp")}
-            </Link>
-          </div>
-          <ChatExample />
-        </section>
-      </div>
 
       <section
         className={`${section} grid items-center gap-12 lg:grid-cols-[620px_1fr]`}

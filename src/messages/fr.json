@@ -90,19 +90,7 @@
         "text": "Votre numéro et votre récit sont réservés à notre équipe et au juriste désigné."
       }
     },
-    "matching": {
-      "title": "Nous trouvons le juriste pour vous",
-      "text": "Inutile de chercher. Expliquez votre problème et notre équipe choisit un juriste vérifié adapté."
-    },
     "headline": "Aide juridique gratuite <accent>pour les réfugiés</accent>",
-    "chat": {
-      "label": "Exemple",
-      "you": "Vous",
-      "team": "UbuntuAid",
-      "ask": "Mon propriétaire dit que je dois partir. Que puis-je faire ?",
-      "received": "Nous avons reçu votre demande. Gardez bien votre code de référence.",
-      "matched": "Notre équipe a confié votre demande à un juriste vérifié."
-    },
     "howArt": {
       "step": "Étape 1 sur 6",
       "question": "De quelle aide avez-vous besoin ?",
@@ -132,6 +120,41 @@
     "strip": {
       "free": "Gratuit",
       "confidential": "Confidentiel"
+    },
+    "finder": {
+      "title": "Nous trouvons le juriste pour vous",
+      "intro": "Inutile de chercher. Notre équipe vérifie chaque juriste et vous met en relation avec le bon.",
+      "meet": "Découvrir nos juristes",
+      "steps": {
+        "checked": {
+          "title": "Chaque juriste est vérifié",
+          "text": "Notre équipe vérifie chaque juriste avant qu’il puisse aider qui que ce soit."
+        },
+        "read": {
+          "title": "Nous lisons votre demande",
+          "text": "Nous regardons le problème, la langue, le lieu et l’urgence."
+        },
+        "pick": {
+          "title": "Nous choisissons le bon juriste",
+          "text": "Selon votre problème et votre langue, gratuitement."
+        }
+      },
+      "art": {
+        "applicant": "Amina K.",
+        "application": "Candidature de juriste",
+        "todoCheck1": "Inscription confirmée",
+        "todoCheck2": "Références vérifiées",
+        "todoCheck3": "Entretien effectué",
+        "verified": "Vérifié",
+        "request": "Demande",
+        "asylum": "Asile",
+        "language": "Kiswahili",
+        "city": "Kampala",
+        "urgent": "Urgent",
+        "verifiedLawyer": "Juriste vérifié",
+        "matched": "Choisi",
+        "willCall": "Votre juriste vous appellera"
+      }
     }
   },
   "about": {
