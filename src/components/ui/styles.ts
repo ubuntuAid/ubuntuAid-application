@@ -14,7 +14,7 @@ export const lead = "mt-3 text-lg text-neutral-700";
 export const card = "border border-neutral-200 p-5 shadow-xs";
 
 const button =
-  "inline-flex min-h-12 items-center justify-center gap-2 px-6 py-3 font-bold disabled:opacity-60";
+  "button-motion inline-flex min-h-12 items-center justify-center gap-2 px-6 py-3 font-bold disabled:opacity-60";
 export const primaryClass = `${button} bg-brand-blue text-white hover:brightness-90`;
 export const secondaryClass = `${button} border border-brand-blue text-brand-blue hover:bg-neutral-50`;
 export const accentClass = `${button} bg-brand-green-dark text-white hover:brightness-90`;

@@ -64,3 +64,51 @@
     translate: 0 1.5rem;
   }
 }
+
+/* Small movements, only for people who have not asked for less motion. */
+@media (prefers-reduced-motion: no-preference) {
+  .button-motion {
+    transition:
+      translate 0.15s ease,
+      box-shadow 0.15s ease,
+      filter 0.15s ease;
+  }
+
+  .button-motion:not(:disabled):hover {
+    translate: 0 -2px;
+    box-shadow: 0 6px 14px rgb(30 41 59 / 18%);
+  }
+
+  .button-motion:not(:disabled):active {
+    translate: 0 0;
+    box-shadow: none;
+  }
+
+  /* Topic icons pop in when scrolled to (phones have no hover)... */
+  @supports (animation-timeline: view()) {
+    .topic-icon {
+      animation: icon-in linear both;
+      animation-timeline: view();
+      animation-range: entry 30% cover 35%;
+    }
+  }
+
+  /* ...and tilt when the card is pointed at or focused. */
+  .topic-icon svg {
+    transition:
+      rotate 0.2s ease,
+      scale 0.2s ease;
+  }
+
+  .topic-card:is(:hover, :focus-within) .topic-icon svg {
+    rotate: -8deg;
+    scale: 1.2;
+  }
+}
+
+@keyframes icon-in {
+  from {
+    opacity: 0;
+    scale: 0.4;
+  }
+}

@@ -58,7 +58,8 @@
       "call": {
         "title": "Kupiga simu",
         "text": "Piga simu tukusaidie kutuma ombi."
-      }
+      },
+      "intro": "Huhitaji akaunti kuomba msaada. Chagua njia inayokufaa."
     },
     "topics": {
       "title": "Pata msaada kwa mada",
@@ -102,7 +103,6 @@
       "received": "Tumepokea ombi lako. Hifadhi nambari yako ya kumbukumbu.",
       "matched": "Timu yetu imempa ombi lako mwanasheria aliyethibitishwa."
     },
-    "exampleNote": "Mchoro wenye watu na ujumbe wa kubuni",
     "howArt": {
       "step": "Hatua ya 1 kati ya 6",
       "question": "Unahitaji msaada kuhusu nini?",

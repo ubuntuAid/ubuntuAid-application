@@ -58,7 +58,8 @@
       "call": {
         "title": "Appel téléphonique",
         "text": "Appelez, nous vous aidons à faire votre demande."
-      }
+      },
+      "intro": "Aucun compte n’est nécessaire pour demander de l’aide. Choisissez ce qui vous convient."
     },
     "topics": {
       "title": "Trouver de l’aide par thème",
@@ -102,7 +103,6 @@
       "received": "Nous avons reçu votre demande. Gardez bien votre code de référence.",
       "matched": "Notre équipe a confié votre demande à un juriste vérifié."
     },
-    "exampleNote": "Illustration avec des personnes et des messages fictifs",
     "howArt": {
       "step": "Étape 1 sur 6",
       "question": "De quelle aide avez-vous besoin ?",

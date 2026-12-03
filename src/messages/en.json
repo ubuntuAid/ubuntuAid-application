@@ -58,7 +58,8 @@
       "call": {
         "title": "Phone call",
         "text": "Call and we help you make your request."
-      }
+      },
+      "intro": "You do not need an account to ask for help. Choose what works for you."
     },
     "topics": {
       "title": "Find help by topic",
@@ -102,7 +103,6 @@
       "received": "We have your request. Keep your reference code safe.",
       "matched": "Our team has given your request to a verified lawyer."
     },
-    "exampleNote": "Illustration with made-up people and messages",
     "howArt": {
       "step": "Step 1 of 6",
       "question": "What do you need help with?",

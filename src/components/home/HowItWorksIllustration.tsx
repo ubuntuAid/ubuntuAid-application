@@ -38,13 +38,9 @@ export async function HowItWorksIllustration() {
           </li>
         ))}
       </ol>
-
-      <p className="mt-10 text-center text-sm text-neutral-700">
-        {t("exampleNote")}
-      </p>
       <div
         aria-hidden="true"
-        className="relative mx-auto mt-2 h-[26rem] max-w-[960px] overflow-hidden"
+        className="relative mx-auto mt-10 h-[26rem] max-w-[960px] overflow-hidden"
       >
         <div className="absolute inset-x-0 bottom-0 mx-auto h-80 max-w-[640px] rounded-t-full bg-brand-blue/10" />
         <GetHelpPhone />

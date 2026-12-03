@@ -2,7 +2,6 @@ import {
   BadgeCheck,
   Briefcase,
   FileText,
-  Globe,
   HeartHandshake,
   House,
   IdCard,
@@ -11,8 +10,6 @@ import {
   ShieldAlert,
   Users,
   Lock,
-  Phone,
-  Smartphone,
 } from "lucide-react";
 import type { Metadata } from "next";
 import { locale as rootLocale } from "next/root-params";
@@ -72,11 +69,7 @@ export default async function Home() {
     { key: "verified", Icon: BadgeCheck },
     { key: "private", Icon: Lock },
   ] as const;
-  const ways = [
-    { key: "web", Icon: Globe, href: "/help" },
-    { key: "sms", Icon: Smartphone, href: null },
-    { key: "call", Icon: Phone, href: null },
-  ] as const;
+  const ways = ["web", "sms", "call"] as const;
 
   return (
     <>
@@ -145,11 +138,18 @@ export default async function Home() {
             {areas.map((area) => {
               const Icon = topicIcons[area.slug] ?? FileText;
               return (
-                <li key={area.documentId} className={card}>
-                  <span className="flex size-12 items-center justify-center bg-brand-green-dark/10">
-                    <Icon aria-hidden="true" className={icon} />
-                  </span>
-                  <h3 className="mt-3 text-lg font-bold">{area.name}</h3>
+                <li
+                  key={area.documentId}
+                  className={`topic-card hover:border-brand-green-dark ${card}`}
+                >
+                  <div className="flex items-center gap-3">
+                    <span className="topic-icon flex size-12 shrink-0 items-center justify-center bg-brand-green-dark/10">
+                      <Icon aria-hidden="true" className={icon} />
+                    </span>
+                    <h3 className="text-lg leading-snug font-bold">
+                      {area.name}
+                    </h3>
+                  </div>
                   <div className="flex flex-wrap gap-x-4">
                     <Link href={`/guides#${area.slug}`} className={textLink}>
                       {t("topics.guides")}
@@ -199,7 +199,7 @@ export default async function Home() {
             <p className="mt-3 text-lg">{t("matching.text")}</p>
             <Link
               href="/help"
-              className="mt-6 inline-flex min-h-12 items-center bg-white px-8 py-3 font-bold text-brand-blue hover:bg-neutral-100 focus-visible:outline-white"
+              className="button-motion mt-6 inline-flex min-h-12 items-center bg-white px-8 py-3 font-bold text-brand-blue hover:bg-neutral-100 focus-visible:outline-white"
             >
               {t("getHelp")}
             </Link>
@@ -209,30 +209,29 @@ export default async function Home() {
       </div>
 
       <section
-        className={`${section} grid items-center gap-10 lg:grid-cols-[1fr_620px]`}
+        className={`${section} grid items-center gap-12 lg:grid-cols-[620px_1fr]`}
       >
-        <div>
+        <div className="lg:order-2">
           <h2 className={h2}>{t("ways.title")}</h2>
-          <ul className="mt-6 grid gap-4">
-            {ways.map(({ key, Icon, href }) => (
-              <li key={key} className={card}>
-                <Icon aria-hidden="true" className={icon} />
-                <h3 className="mt-3 text-lg font-bold">
-                  {t(`ways.${key}.title`)}
+          <p className={lead}>{t("ways.intro")}</p>
+          <ol className="mt-6">
+            {ways.map((key, i) => (
+              <li key={key} className="border-b border-neutral-200 py-5">
+                <h3 className="flex flex-wrap items-center gap-3 text-lg font-bold">
+                  {i + 1}. {t(`ways.${key}.title`)}
+                  {key !== "web" && (
+                    <span className="bg-neutral-100 px-2 py-1 text-sm">
+                      {t("ways.soon")}
+                    </span>
+                  )}
                 </h3>
                 <p className="mt-1 text-neutral-700">{t(`ways.${key}.text`)}</p>
-                {href ? (
-                  <Link href={href} className={textLink}>
-                    {t("getHelp")}
-                  </Link>
-                ) : (
-                  <p className="mt-3 inline-block bg-neutral-100 px-2 py-1 text-sm font-bold">
-                    {t("ways.soon")}
-                  </p>
-                )}
               </li>
             ))}
-          </ul>
+          </ol>
+          <Link href="/help" className={`mt-6 min-w-56 ${primaryClass}`}>
+            {t("getHelp")}
+          </Link>
         </div>
         <ChannelsIllustration />
       </section>
@@ -246,7 +245,7 @@ export default async function Home() {
           </p>
           <Link
             href="/offer-aid"
-            className="mt-6 inline-flex min-h-12 items-center bg-white px-8 py-3 font-bold text-brand-green-dark hover:bg-neutral-100 focus-visible:outline-white"
+            className="button-motion mt-6 inline-flex min-h-12 items-center bg-white px-8 py-3 font-bold text-brand-green-dark hover:bg-neutral-100 focus-visible:outline-white"
           >
             {t("offerAid")}
           </Link>

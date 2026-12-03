@@ -8,9 +8,6 @@ export async function ChannelsIllustration() {
   const t = await getTranslations("home");
   return (
     <figure className="mx-auto w-full max-w-[620px]">
-      <figcaption className="mb-2 text-center text-sm text-neutral-700">
-        {t("exampleNote")}
-      </figcaption>
       {/* Phones: the question, then the phone. Wider: cards float around it. */}
       <div aria-hidden="true" className="relative md:h-[640px]">
         <div className="absolute start-16 end-6 top-10 bottom-0 hidden rounded-[2rem] bg-brand-blue/10 md:block" />
