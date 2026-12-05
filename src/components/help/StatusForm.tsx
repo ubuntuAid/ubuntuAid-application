@@ -45,7 +45,7 @@ export function StatusForm({ t }: { t: (typeof messages)["status"] }) {
       {state.status && (
         <p
           role="status"
-          className="mt-6 border border-brand-blue p-5 text-lg font-bold"
+          className="rounded-md mt-6 border border-brand-blue p-5 text-lg font-bold"
         >
           <bdi>{state.referenceCode.toUpperCase()}</bdi>:{" "}
           {t.values[state.status]}

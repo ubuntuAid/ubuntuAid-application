@@ -32,7 +32,7 @@ export default async function Help() {
                 locale={locale}
                 lang={locale}
                 prefetch={false}
-                className="flex min-h-14 items-center justify-center border border-neutral-300 px-4 text-lg font-bold text-brand-blue hover:border-brand-blue"
+                className="rounded-md flex min-h-14 items-center justify-center border border-neutral-300 px-4 text-lg font-bold text-brand-blue hover:border-brand-blue"
               >
                 {localeNames[locale]}
               </Link>

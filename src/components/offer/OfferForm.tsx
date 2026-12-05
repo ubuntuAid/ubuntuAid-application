@@ -41,7 +41,9 @@ export function OfferForm({ locale, areas, languages, t }: Props) {
         {state.error && `${t.errors[state.error]}${wrong ? ` ${wrong}` : ""}`}
       </ErrorMessage>
 
-      <div key={state.attempt}>
+      {/* Two columns on wide screens; the order stays the same on phones. */}
+      <div key={state.attempt} className="grid items-start gap-x-12 lg:grid-cols-2">
+        <div>
         <section className="border-t border-neutral-200 py-8 first:border-t-0 first:pt-0">
           <h2 className="text-xl font-bold">{t.sections.you}</h2>
           <Field
@@ -105,6 +107,15 @@ export function OfferForm({ locale, areas, languages, t }: Props) {
               ))}
             </div>
           </fieldset>
+          <div className="mt-4">
+            <Choice
+              type="checkbox"
+              name="acceptsProBono"
+              value="yes"
+              defaultChecked={value("acceptsProBono") === "yes"}
+              label={t.fields.acceptsProBono}
+            />
+          </div>
           <Field
             name="barNumber"
             label={t.fields.barNumber}
@@ -126,6 +137,8 @@ export function OfferForm({ locale, areas, languages, t }: Props) {
             className={inputClass}
           />
         </section>
+        </div>
+        <div className="max-lg:border-t max-lg:border-neutral-200 max-lg:pt-8">
         <section className="border-t border-neutral-200 py-8 first:border-t-0 first:pt-0">
           <h2 className="text-xl font-bold">{t.sections.where}</h2>
           <div className="grid items-start gap-x-4 sm:grid-cols-2">
@@ -202,15 +215,15 @@ export function OfferForm({ locale, areas, languages, t }: Props) {
             label={t.consent}
           />
         </div>
-      </div>
-
-      <button
+          <button
         type="submit"
         disabled={pending}
         className={`mt-6 w-full ${primaryClass}`}
       >
         {pending ? t.wait : t.send}
       </button>
+        </div>
+      </div>
     </form>
   );
 }

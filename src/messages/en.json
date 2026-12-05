@@ -42,7 +42,10 @@
       "title": "How it works",
       "verified": "Verified lawyers",
       "free": "Free legal help",
-      "language": "In your language"
+      "language": "In your language",
+      "tell": "Tell us your problem",
+      "find": "Our team finds a lawyer",
+      "contact": "The lawyer contacts you"
     },
     "ways": {
       "title": "Reach us your way",
@@ -68,14 +71,19 @@
     },
     "lawyers": {
       "title": "Our lawyers",
-      "none": "Our first verified lawyers will appear here.",
-      "all": "See all lawyers"
+      "none": "Our first verified lawyers will appear here, after our team has checked them.",
+      "all": "See all lawyers",
+      "checked": "Each one has been checked by our team.",
+      "inviteTitle": "Are you a lawyer?",
+      "inviteText": "Paralegals and legal aid organisations are welcome too.",
+      "invite": "Join our lawyers"
     },
     "forLawyers": {
       "label": "For lawyers",
       "title": "Offer your expertise",
       "text": "Join as a lawyer, paralegal or legal aid organisation. Our team checks every application."
     },
+    "photoAlt": "People carrying their belongings along a dirt road",
     "trust": {
       "free": {
         "title": "Free help",
@@ -316,7 +324,8 @@
       "email": "Email",
       "password": "Choose a password",
       "bio": "Short description (optional)",
-      "consentToChecks": "Agreement to checks"
+      "consentToChecks": "Agreement to checks",
+      "acceptsProBono": "I can help for free (pro bono)"
     },
     "hints": {
       "barNumber": "If you have one. Do not send identity documents.",

@@ -27,6 +27,7 @@ const schema = z.object({
     .string()
     .min(10)
     .refine((value) => Buffer.byteLength(value) <= 72),
+  acceptsProBono: z.boolean(),
   consentToChecks: z.literal(true),
 });
 
@@ -54,6 +55,7 @@ export async function registerProvider(
     phone: text(form, "phone"),
     email: text(form, "email"),
     bio: text(form, "bio"),
+    acceptsProBono: text(form, "acceptsProBono"),
   };
   const fail = (
     error: NonNullable<OfferState["error"]>,
@@ -63,6 +65,7 @@ export async function registerProvider(
   const parsed = schema.safeParse({
     ...values,
     password: String(form.get("password") ?? ""),
+    acceptsProBono: values.acceptsProBono === "yes",
     consentToChecks: form.get("consentToChecks") === "yes",
   });
   if (!parsed.success) {

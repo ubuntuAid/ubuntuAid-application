@@ -1,15 +1,15 @@
-import { Heart, Languages, ShieldCheck } from "lucide-react";
+import { MessageSquare, Phone, UserCheck } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 import { GetHelpPhone } from "./GetHelpPhone";
 import { AssignedCard, LawyerProfileCard } from "./HowItWorksCards";
 
 const steps = [
-  { key: "verified", Icon: ShieldCheck, ring: "bg-brand-green-dark" },
-  { key: "free", Icon: Heart, ring: "bg-brand-blue" },
-  { key: "language", Icon: Languages, ring: "bg-brand-green-dark" },
+  { key: "tell", Icon: MessageSquare, ring: "bg-brand-green-dark" },
+  { key: "find", Icon: UserCheck, ring: "bg-brand-blue" },
+  { key: "contact", Icon: Phone, ring: "bg-brand-green-dark" },
 ] as const;
 
-/** Three real steps, then a decorative picture of the service. */
+/** What happens, in three steps, then a decorative picture of the service. */
 export async function HowItWorksIllustration() {
   const t = await getTranslations("home");
   return (

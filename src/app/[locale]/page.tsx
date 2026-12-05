@@ -14,10 +14,11 @@ import {
 import type { Metadata } from "next";
 import { locale as rootLocale } from "next/root-params";
 import { getTranslations } from "next-intl/server";
+import { CreditedPhoto } from "@/components/ui/CreditedPhoto";
 import { ChannelsIllustration } from "@/components/home/ChannelsIllustration";
-import { HowItWorksIllustration } from "@/components/home/HowItWorksIllustration";
 import { FindLawyer } from "@/components/home/FindLawyer";
-import { LawyerCard } from "@/components/providers/LawyerCard";
+import { HowItWorksIllustration } from "@/components/home/HowItWorksIllustration";
+import { LawyerPlaces } from "@/components/home/LawyerPlaces";
 import {
   card,
   container,
@@ -28,7 +29,7 @@ import {
   textLink,
 } from "@/components/ui/styles";
 import { Link } from "@/i18n/navigation";
-import type { Locale } from "@/i18n/routing";
+import { localeNames, routing, type Locale } from "@/i18n/routing";
 import { pageMetadata } from "@/lib/metadata";
 import { getPracticeAreas, getProviders } from "@/lib/strapi";
 
@@ -73,12 +74,13 @@ export default async function Home() {
 
   return (
     <>
-      <div className="border-b border-neutral-200 bg-brand-blue/5">
+      {/* The first screen: hero and the three promises, filling it below the header. */}
+      <div className="flex min-h-[calc(100svh-4rem-1px)] flex-col overflow-x-clip border-b border-neutral-200 bg-brand-blue/5">
         <section
-          className={`${container} grid items-center gap-10 py-10 sm:py-16`}
+          className={`${container} grid flex-1 content-center items-center gap-10 py-8 lg:grid-cols-2`}
         >
-          <div className="text-center">
-            <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">
+          <div className="text-center lg:text-start">
+            <h1 className="text-4xl font-bold tracking-tight sm:text-5xl 2xl:text-6xl">
               {t.rich("headline", {
                 accent: (words) => (
                   <span className="text-brand-blue">{words}</span>
@@ -86,7 +88,7 @@ export default async function Home() {
               })}
             </h1>
             <p className={lead}>{t("intro")}</p>
-            <div className="mt-8 flex justify-center gap-3">
+            <div className="mt-8 flex justify-center gap-3 lg:justify-start">
               <Link
                 href="/help"
                 className={`${primaryClass} flex-1 text-center sm:max-w-52`}
@@ -106,32 +108,64 @@ export default async function Home() {
                 {t("checkRequest")}
               </Link>
             </p>
+            <ul className="mt-2 flex flex-wrap justify-center gap-x-5 lg:justify-start">
+              {routing.locales.map((l) => (
+                <li key={l}>
+                  <Link
+                    href="/"
+                    locale={l}
+                    lang={l}
+                    aria-current={l === locale ? "true" : undefined}
+                    className={`inline-flex min-h-11 items-center ${l === locale ? "font-bold" : "text-brand-blue underline underline-offset-4"}`}
+                  >
+                    {localeNames[l]}
+                  </Link>
+                </li>
+              ))}
+            </ul>
           </div>
+          {/* No consent from the people shown is on record. Settle this before publishing. */}
+            <CreditedPhoto
+              src="/photos/bambasi-george-levi.jpg"
+              width={800}
+              height={386}
+              sizes="(max-width: 1023px) 100vw, 530px"
+              alt={t("photoAlt")}
+              credit="George Levi / Wikimedia Commons"
+              licence={{
+                name: "CC BY-SA 4.0",
+                url: "https://creativecommons.org/licenses/by-sa/4.0/",
+              }}
+              className="rounded-xl mx-auto w-full max-w-[800px]"
+            />
         </section>
+        <div className={`${container} pb-8`}>
+          <ul className="rounded-xl grid border border-neutral-200 bg-white shadow-sm max-md:divide-y md:grid-cols-3 md:divide-x divide-neutral-200">
+            {trust.map(({ key, Icon }) => (
+              <li key={key} className="flex gap-4 p-5">
+                <span className="rounded-md flex size-12 shrink-0 items-center justify-center bg-brand-green-dark/10">
+                  <Icon aria-hidden="true" className={icon} />
+                </span>
+                <div>
+                  <h2 className="font-bold">{t(`trust.${key}.title`)}</h2>
+                  <p className="mt-1 text-sm text-neutral-700">
+                    {t(`trust.${key}.text`)}
+                  </p>
+                </div>
+              </li>
+            ))}
+          </ul>
+        </div>
       </div>
 
-      <section className={section}>
-        <ul className="grid gap-4 sm:grid-cols-3">
-          {trust.map(({ key, Icon }) => (
-            <li key={key} className={card}>
-              <Icon aria-hidden="true" className={icon} />
-              <h2 className="mt-3 text-lg font-bold">
-                {t(`trust.${key}.title`)}
-              </h2>
-              <p className="mt-1 text-neutral-700">{t(`trust.${key}.text`)}</p>
-            </li>
-          ))}
-        </ul>
+      <section className={`${container} pt-12 sm:pt-16`}>
+        <h2 className={`text-center ${h2}`}>{t("how.title")}</h2>
+        <HowItWorksIllustration />
       </section>
 
       <div className="border-y border-neutral-200 bg-brand-blue/5">
-        <section className={section}>
-          <h2 className={`text-center ${h2}`}>{t("how.title")}</h2>
-          <HowItWorksIllustration />
-        </section>
+        <FindLawyer />
       </div>
-
-      <FindLawyer />
 
       {areas.length > 0 && (
         <section className={section}>
@@ -142,10 +176,10 @@ export default async function Home() {
               return (
                 <li
                   key={area.documentId}
-                  className={`topic-card hover:border-brand-green-dark ${card}`}
+                  className={`topic-card bg-white hover:border-brand-green-dark ${card}`}
                 >
                   <div className="flex items-center gap-3">
-                    <span className="topic-icon flex size-12 shrink-0 items-center justify-center bg-brand-green-dark/10">
+                    <span className="topic-icon rounded-md flex size-12 shrink-0 items-center justify-center bg-brand-green-dark/10">
                       <Icon aria-hidden="true" className={icon} />
                     </span>
                     <h3 className="text-lg leading-snug font-bold">
@@ -172,25 +206,20 @@ export default async function Home() {
         </section>
       )}
 
-      <section className={section}>
-        <h2 className={h2}>{t("lawyers.title")}</h2>
-        {lawyers.length ? (
-          <ul className="mt-6 grid gap-4 sm:grid-cols-3">
-            {lawyers.map((provider) => (
-              <LawyerCard
-                key={provider.documentId}
-                provider={provider}
-                heading="h3"
-              />
-            ))}
-          </ul>
-        ) : (
-          <p className={lead}>{t("lawyers.none")}</p>
-        )}
-        <Link href="/our-lawyers" className={`mt-4 ${textLink}`}>
-          {t("lawyers.all")}
-        </Link>
+      <div className="border-y border-neutral-200 bg-brand-blue/5">
+<section className={section}>
+        <div className="flex flex-wrap items-end justify-between gap-x-6">
+          <h2 className={h2}>{t("lawyers.title")}</h2>
+          <Link href="/our-lawyers" className={textLink}>
+            {t("lawyers.all")}
+          </Link>
+        </div>
+        <p className={lead}>
+          {lawyers.length ? t("lawyers.checked") : t("lawyers.none")}
+        </p>
+        <LawyerPlaces lawyers={lawyers} />
       </section>
+</div>
 
       <section
         className={`${section} grid items-center gap-12 lg:grid-cols-[620px_1fr]`}
@@ -204,7 +233,7 @@ export default async function Home() {
                 <h3 className="flex flex-wrap items-center gap-3 text-lg font-bold">
                   {i + 1}. {t(`ways.${key}.title`)}
                   {key !== "web" && (
-                    <span className="bg-neutral-100 px-2 py-1 text-sm">
+                    <span className="rounded-md bg-neutral-100 px-2 py-1 text-sm">
                       {t("ways.soon")}
                     </span>
                   )}
@@ -229,7 +258,7 @@ export default async function Home() {
           </p>
           <Link
             href="/offer-aid"
-            className="button-motion mt-6 inline-flex min-h-12 items-center bg-white px-8 py-3 font-bold text-brand-green-dark hover:bg-neutral-100 focus-visible:outline-white"
+            className="rounded-md button-motion mt-6 inline-flex min-h-12 items-center bg-white px-8 py-3 font-bold text-brand-green-dark hover:bg-neutral-100 focus-visible:outline-white"
           >
             {t("offerAid")}
           </Link>

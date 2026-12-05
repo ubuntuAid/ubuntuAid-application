@@ -42,7 +42,10 @@
       "title": "Comment ça marche",
       "verified": "Juristes vérifiés",
       "free": "Aide juridique gratuite",
-      "language": "Dans votre langue"
+      "language": "Dans votre langue",
+      "tell": "Expliquez-nous votre problème",
+      "find": "Notre équipe trouve un juriste",
+      "contact": "Le juriste vous contacte"
     },
     "ways": {
       "title": "Contactez-nous à votre façon",
@@ -68,14 +71,19 @@
     },
     "lawyers": {
       "title": "Nos juristes",
-      "none": "Nos premiers juristes vérifiés apparaîtront ici.",
-      "all": "Voir tous les juristes"
+      "none": "Nos premiers juristes apparaîtront ici, après vérification par notre équipe.",
+      "all": "Voir tous les juristes",
+      "checked": "Chacun a été vérifié par notre équipe.",
+      "inviteTitle": "Vous êtes juriste ?",
+      "inviteText": "Les parajuristes et les organisations d’aide juridique sont aussi les bienvenus.",
+      "invite": "Rejoindre nos juristes"
     },
     "forLawyers": {
       "label": "Pour les juristes",
       "title": "Offrez votre expertise",
       "text": "Rejoignez-nous comme avocat, parajuriste ou organisation d’aide juridique. Notre équipe vérifie chaque candidature."
     },
+    "photoAlt": "Des personnes portant leurs affaires sur une route en terre",
     "trust": {
       "free": {
         "title": "Aide gratuite",
@@ -316,7 +324,8 @@
       "email": "E-mail",
       "password": "Choisissez un mot de passe",
       "bio": "Courte présentation (facultatif)",
-      "consentToChecks": "Accord aux vérifications"
+      "consentToChecks": "Accord aux vérifications",
+      "acceptsProBono": "Je peux aider gratuitement (pro bono)"
     },
     "hints": {
       "barNumber": "Si vous en avez un. N’envoyez pas de pièces d’identité.",

@@ -122,3 +122,31 @@
     opacity: 1;
   }
 }
+
+/* Hero shapes (HeroShapes.tsx): still unless motion is welcome. */
+@media (prefers-reduced-motion: no-preference) {
+  .drift {
+    animation: drift ease-in-out infinite alternate;
+  }
+}
+
+@keyframes drift {
+  to {
+    translate: 14px -28px;
+    rotate: 45deg;
+  }
+}
+
+/* Dropdowns: our own arrow, so it keeps its distance from the edge. */
+select {
+  appearance: none;
+  padding-inline-end: 2.75rem;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23404040' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-size: 1.25rem;
+  background-position: right 1rem center;
+}
+
+[dir="rtl"] select {
+  background-position: left 1rem center;
+}

@@ -16,7 +16,7 @@ export async function ChannelsIllustration() {
         <GuideCard />
         <ReplyCard />
       </div>
-      <ul className="mt-4 flex flex-wrap justify-center gap-x-4 gap-y-2 bg-brand-blue/5 p-4 font-bold text-brand-blue">
+      <ul className="rounded-xl mt-4 flex flex-wrap justify-center gap-x-4 gap-y-2 bg-brand-blue/5 p-4 font-bold text-brand-blue">
         <li>{t("strip.free")}</li>
         <li>{t("strip.confidential")}</li>
         {routing.locales.map((locale) => (

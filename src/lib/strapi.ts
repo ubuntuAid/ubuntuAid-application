@@ -30,7 +30,6 @@ export type Provider = {
   practiceAreas?: PracticeArea[];
   languages?: string[] | null;
   locations?: { id: number; district: string; country: string }[];
-  phone?: string | null;
   acceptsProBono: boolean;
   verificationStatus: "pending" | "verified" | "rejected" | "suspended";
   isDemo: boolean;

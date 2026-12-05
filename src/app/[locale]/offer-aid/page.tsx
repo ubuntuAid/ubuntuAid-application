@@ -1,5 +1,5 @@
 import { PageHeader } from "@/components/ui/PageHeader";
-import { narrow } from "@/components/ui/styles";
+import { wide } from "@/components/ui/styles";
 import type { Metadata } from "next";
 import { locale as rootLocale } from "next/root-params";
 import { getMessages, getTranslations } from "next-intl/server";
@@ -32,8 +32,8 @@ export default async function OfferAid() {
   }));
   return (
     <>
-      <PageHeader title={offer.title} intro={offer.intro} />
-      <div className={narrow}>
+      <PageHeader title={offer.title} intro={offer.intro} wide />
+      <div className={wide}>
         {areas.length ? (
           <OfferForm
             locale={locale}

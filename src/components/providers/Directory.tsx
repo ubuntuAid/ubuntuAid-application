@@ -72,7 +72,7 @@ export async function Directory({
         // Redrawn when the address changes, so the choices stay in step.
         key={[area, language, district, proBono].join("|")}
         action={`/${locale}/our-lawyers`}
-        className="grid items-end gap-4 border border-neutral-200 p-4 sm:grid-cols-2 lg:grid-cols-[1fr_1fr_1fr_auto_auto]"
+        className="rounded-xl grid items-end gap-4 border border-neutral-200 p-4 sm:grid-cols-2 lg:grid-cols-[1fr_1fr_1fr_auto_auto]"
       >
         {select(
           "area",

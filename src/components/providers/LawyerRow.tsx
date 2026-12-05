@@ -1,6 +1,6 @@
-import { Languages, MapPin, Phone } from "lucide-react";
+import { Languages, MapPin } from "lucide-react";
 import { getTranslations } from "next-intl/server";
-import { primaryClass, secondaryClass } from "@/components/ui/styles";
+import { primaryClass } from "@/components/ui/styles";
 import { Link } from "@/i18n/navigation";
 import type { Locale } from "@/i18n/routing";
 import type { Provider } from "@/lib/strapi";
@@ -22,7 +22,7 @@ export async function LawyerRow({
   const fact = "flex items-center gap-2 text-neutral-700";
 
   return (
-    <li className="flex flex-col border border-neutral-200 p-4 shadow-xs">
+    <li className="rounded-md flex flex-col border border-neutral-200 p-4 shadow-xs">
       <div className="flex items-start gap-3">
         <Avatar provider={provider} className="size-16" />
         <div className="min-w-0 flex-1">
@@ -58,7 +58,7 @@ export async function LawyerRow({
             {provider.practiceAreas.map((area) => (
               <li
                 key={area.documentId}
-                className="border border-neutral-300 px-2 py-1 text-sm"
+                className="rounded-md border border-neutral-300 px-2 py-1 text-sm"
               >
                 {area.name}
               </li>
@@ -68,12 +68,6 @@ export async function LawyerRow({
       </div>
       <div className="mt-4 grid gap-2 border-t border-neutral-200 pt-4">
         {/* Demo records never get a clickable number. */}
-        {provider.phone && !provider.isDemo && (
-          <a href={`tel:${provider.phone}`} className={secondaryClass}>
-            <Phone aria-hidden="true" className="size-4" />
-            {t("call")} <bdi dir="ltr">{provider.phone}</bdi>
-          </a>
-        )}
         <Link href={href} className={primaryClass}>
           {t("view")}
           <span className="sr-only">

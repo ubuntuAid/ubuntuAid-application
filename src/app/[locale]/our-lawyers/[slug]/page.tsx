@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { ChevronLeft, MapPin, Phone } from "lucide-react";
+import { ChevronLeft, MapPin } from "lucide-react";
 import { notFound } from "next/navigation";
 import { Suspense } from "react";
 import { getTranslations } from "next-intl/server";
@@ -106,15 +106,6 @@ async function ProviderProfile({ params }: Pick<Props, "params">) {
               )}
               <Badges provider={provider} />
               {/* Demo records never get a clickable number. */}
-              {provider.phone && !provider.isDemo && (
-                <a
-                  href={`tel:${provider.phone}`}
-                  className={`mt-4 ${primaryClass}`}
-                >
-                  <Phone aria-hidden="true" className="size-4" />
-                  {t("call")} <bdi dir="ltr">{provider.phone}</bdi>
-                </a>
-              )}
             </div>
           </div>
         </div>
@@ -172,7 +163,7 @@ async function ProviderProfile({ params }: Pick<Props, "params">) {
                   {places.map((place) => (
                     <li
                       key={place.id}
-                      className="flex items-center gap-3 border border-neutral-200 p-4"
+                      className="rounded-md flex items-center gap-3 border border-neutral-200 p-4"
                     >
                       <MapPin
                         aria-hidden="true"
@@ -222,7 +213,7 @@ async function ProviderProfile({ params }: Pick<Props, "params">) {
           </div>
 
           {/* Requests go to the team, who choose the lawyer (see CLAUDE.md). */}
-          <aside className="mt-8 self-start border border-t-4 border-neutral-200 border-t-brand-blue p-5 lg:sticky lg:top-4">
+          <aside className="rounded-xl mt-8 self-start border border-t-4 border-neutral-200 border-t-brand-blue p-5 lg:sticky lg:top-4">
             <h2 className="text-xl font-bold">{t("helpTitle")}</h2>
             <p className="mt-2">{t("helpText")}</p>
             <Link href="/help" className={`mt-4 w-full ${primaryClass}`}>

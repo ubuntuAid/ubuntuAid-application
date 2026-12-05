@@ -16,7 +16,7 @@ export function Avatar({
         {...mediaProps(provider.photo)}
         alt=""
         sizes="144px"
-        className={`shrink-0 object-cover ${className}`}
+        className={`shrink-0 rounded-full object-cover ${className}`}
       />
     );
   }
@@ -28,7 +28,7 @@ export function Avatar({
   return (
     <div
       aria-hidden="true"
-      className={`flex shrink-0 items-center justify-center bg-brand-blue/10 text-2xl font-bold text-brand-blue ${className}`}
+      className={`rounded-full flex shrink-0 items-center justify-center bg-brand-blue/10 text-2xl font-bold text-brand-blue ${className}`}
     >
       {initials}
     </div>

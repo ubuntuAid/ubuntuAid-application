@@ -42,7 +42,10 @@
       "title": "Jinsi inavyofanya kazi",
       "verified": "Wanasheria waliothibitishwa",
       "free": "Msaada wa kisheria bila malipo",
-      "language": "Kwa lugha yako"
+      "language": "Kwa lugha yako",
+      "tell": "Tueleze tatizo lako",
+      "find": "Timu yetu inatafuta mwanasheria",
+      "contact": "Mwanasheria anawasiliana nawe"
     },
     "ways": {
       "title": "Wasiliana nasi kwa njia yako",
@@ -68,14 +71,19 @@
     },
     "lawyers": {
       "title": "Wanasheria wetu",
-      "none": "Wanasheria wetu wa kwanza waliothibitishwa wataonekana hapa.",
-      "all": "Ona wanasheria wote"
+      "none": "Wanasheria wetu wa kwanza wataonekana hapa baada ya timu yetu kuwakagua.",
+      "all": "Ona wanasheria wote",
+      "checked": "Kila mmoja amekaguliwa na timu yetu.",
+      "inviteTitle": "Wewe ni mwanasheria?",
+      "inviteText": "Wasaidizi wa kisheria na mashirika ya msaada wa kisheria pia wanakaribishwa.",
+      "invite": "Jiunge nasi"
     },
     "forLawyers": {
       "label": "Kwa wanasheria",
       "title": "Toa utaalamu wako",
       "text": "Jiunge kama mwanasheria, msaidizi wa kisheria au shirika la msaada wa kisheria. Timu yetu hukagua kila ombi."
     },
+    "photoAlt": "Watu wakiwa wamebeba mali zao kwenye barabara ya vumbi",
     "trust": {
       "free": {
         "title": "Msaada bila malipo",
@@ -316,7 +324,8 @@
       "email": "Barua pepe",
       "password": "Chagua nenosiri",
       "bio": "Maelezo mafupi (si lazima)",
-      "consentToChecks": "Idhini ya ukaguzi"
+      "consentToChecks": "Idhini ya ukaguzi",
+      "acceptsProBono": "Ninaweza kusaidia bila malipo (pro bono)"
     },
     "hints": {
       "barNumber": "Kama unayo. Usitume hati za utambulisho.",
