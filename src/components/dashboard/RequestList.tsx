@@ -1,10 +1,12 @@
-import { getTranslations } from "next-intl/server";
+import { getMessages, getTranslations } from "next-intl/server";
 import type { RequestStatus } from "@/actions/status";
 import { card, textLink } from "@/components/ui/styles";
 import { Link } from "@/i18n/navigation";
 import type { Locale } from "@/i18n/routing";
 import { callStrapi } from "@/lib/api";
 import { getPracticeAreas } from "@/lib/strapi";
+import type messages from "@/messages/en.json";
+import { RequestUpdateForm } from "./RequestUpdateForm";
 
 type Requests = {
   data: {
@@ -17,6 +19,7 @@ type Requests = {
     description?: string | null;
     contactPhone?: string;
     location?: string | null;
+    providerNotes?: string | null;
     practiceArea: { documentId: string; name: string } | null;
   }[];
   meta: { pagination: { page: number; pageCount: number } };
@@ -27,10 +30,12 @@ export async function RequestList({
   locale,
   token,
   page,
+  canUpdate = false,
 }: {
   locale: Locale;
   token: string;
   page: number;
+  canUpdate?: boolean;
 }) {
   const [requests, areas, t, language, status] = await Promise.all([
     callStrapi<Requests>(`my/help-requests?page=${page}`, { token }),
@@ -43,6 +48,13 @@ export async function RequestList({
   const { data, meta } = requests.data;
   if (!data.length) return <p className="mt-6">{t("none")}</p>;
 
+  const updateText = ((await getMessages()) as typeof messages).dashboard
+    .update;
+  const statusNames = {
+    in_progress: status("in_progress"),
+    referred: status("referred"),
+    closed: status("closed"),
+  };
   const areaNames = new Map(areas.map((a) => [a.documentId, a.name]));
   const date = new Intl.DateTimeFormat(locale, {
     dateStyle: "medium",
@@ -88,6 +100,28 @@ export async function RequestList({
                 </a>
               </p>
             )}
+            {canUpdate &&
+              (request.status === "closed" ? (
+                <>
+                  <p className="mt-3 font-bold">{updateText.finalNote}</p>
+                  {request.providerNotes && (
+                    <p
+                      dir="auto"
+                      className="mt-2 break-words whitespace-pre-wrap"
+                    >
+                      {request.providerNotes}
+                    </p>
+                  )}
+                </>
+              ) : (
+                <RequestUpdateForm
+                  documentId={request.documentId}
+                  status={request.status}
+                  providerNotes={request.providerNotes ?? ""}
+                  t={updateText}
+                  statusNames={statusNames}
+                />
+              ))}
           </li>
         ))}
       </ul>

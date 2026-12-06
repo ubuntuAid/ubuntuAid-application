@@ -406,7 +406,24 @@
     },
     "assignedTitle": "Requests assigned to me",
     "partnerTitle": "Your organisation’s requests",
-    "nothing": "There is nothing to show for this account. Contact the UbuntuAid team if you expected something."
+    "nothing": "There is nothing to show for this account. Contact the UbuntuAid team if you expected something.",
+    "update": {
+      "status": "Change status",
+      "keep": "Keep as it is",
+      "notes": "My notes",
+      "notesHint": "Only you and the UbuntuAid team can see these. Do not write anything the client would not want shared.",
+      "save": "Save",
+      "wait": "Please wait…",
+      "saved": "Saved.",
+      "finalNote": "This request is closed.",
+      "errors": {
+        "invalid": "Check the form and try again.",
+        "transition": "This status change is not possible now. Refresh the page.",
+        "notFound": "This request is no longer assigned to you.",
+        "tooMany": "Too many changes. Please wait and try later.",
+        "network": "Something went wrong. Please try again."
+      }
+    }
   },
   "forgot": {
     "title": "Forgot password",

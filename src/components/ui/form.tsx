@@ -29,6 +29,69 @@ export function Field({
   );
 }
 
+function Labelled({
+  label,
+  hint,
+  name,
+  children,
+}: {
+  label: string;
+  hint?: string;
+  name: string;
+  children: React.ReactNode;
+}) {
+  return (
+    <div className="mt-4">
+      <label htmlFor={name} className="font-bold">
+        {label}
+      </label>
+      {hint && (
+        <p id={`${name}-hint`} className="text-sm text-neutral-700">
+          {hint}
+        </p>
+      )}
+      {children}
+    </div>
+  );
+}
+
+export function TextArea({
+  label,
+  hint,
+  ...props
+}: ComponentProps<"textarea"> & {
+  label: string;
+  hint?: string;
+  name: string;
+}) {
+  return (
+    <Labelled label={label} hint={hint} name={props.name}>
+      <textarea
+        id={props.name}
+        aria-describedby={hint ? `${props.name}-hint` : undefined}
+        rows={4}
+        dir="auto"
+        className={inputClass}
+        {...props}
+      />
+    </Labelled>
+  );
+}
+
+export function Select({
+  label,
+  children,
+  ...props
+}: ComponentProps<"select"> & { label: string; name: string }) {
+  return (
+    <Labelled label={label} name={props.name}>
+      <select id={props.name} className={inputClass} {...props}>
+        {children}
+      </select>
+    </Labelled>
+  );
+}
+
 export function Choice({
   label,
   tile = false,

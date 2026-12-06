@@ -62,6 +62,10 @@ Keep these unless the team decides otherwise.
 - **Header:** logo | Get help, Guides, Our lawyers, About | language dropdown (globe icon) |
   "Sign in". Mobile: slide-out menu. Nothing else goes in the main nav (links in
   `components/layout/links.ts`).
+- **Signed-in area:** `/dashboard` lives in the `(portal)` route group with its own slim bar
+  (`components/layout/PortalBar.tsx`: logo, language menu, Sign out) and no public header or
+  footer. Public pages live in `(site)` with the header and footer. Never show "Sign in" to
+  someone who is signed in; new signed-in pages go in `(portal)`.
 - **"Our lawyers"** is the name everywhere, at `/our-lawyers` (`/providers` redirects).
 - **One "Sign in" page** for all accounts, with no "helper" wording: email, password, "Forgot
   password?", and "Need legal help? You don't need an account. Get help". After sign-in,

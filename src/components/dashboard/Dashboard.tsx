@@ -1,7 +1,5 @@
 import { redirect } from "next/navigation";
 import { getTranslations } from "next-intl/server";
-import { signOut } from "@/actions/auth";
-import { secondaryClass } from "@/components/ui/form";
 import { h1, lead } from "@/components/ui/styles";
 import type { Locale } from "@/i18n/routing";
 import { callStrapi } from "@/lib/api";
@@ -14,11 +12,7 @@ type Account = {
         role: "provider";
         provider: {
           name: string;
-          verificationStatus:
-            | "pending"
-            | "verified"
-            | "rejected"
-            | "suspended";
+          verificationStatus: "pending" | "verified" | "rejected" | "suspended";
         };
       }
     | { role: "partner"; organisation: { name: string } }
@@ -40,14 +34,6 @@ export async function Dashboard({
   if (!result.ok && result.status === 401) redirect(`/${locale}/login`);
 
   const t = await getTranslations("dashboard");
-  const leave = (
-    <form action={signOut} className="mt-10">
-      <input type="hidden" name="locale" value={locale} />
-      <button type="submit" className={secondaryClass}>
-        {t("signOut")}
-      </button>
-    </form>
-  );
   const message = (title: string, text: string, name?: string) => (
     <>
       <h1 className={h1}>{title}</h1>
@@ -57,7 +43,6 @@ export async function Dashboard({
         </p>
       )}
       <p className={lead}>{text}</p>
-      {leave}
     </>
   );
 
@@ -86,17 +71,15 @@ export async function Dashboard({
   return (
     <>
       <p className="text-neutral-700">
-        <bdi>
-          {partner ? account.organisation.name : account.provider.name}
-        </bdi>
+        <bdi>{partner ? account.organisation.name : account.provider.name}</bdi>
       </p>
       <h1 className={h1}>{partner ? t("partnerTitle") : t("assignedTitle")}</h1>
       <RequestList
         locale={locale}
         token={token}
         page={Math.max(1, Number(page) || 1)}
+        canUpdate={!partner}
       />
-      {leave}
     </>
   );
 }

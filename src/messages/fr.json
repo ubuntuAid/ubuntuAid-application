@@ -406,7 +406,24 @@
     },
     "assignedTitle": "Demandes qui me sont confiées",
     "partnerTitle": "Demandes de votre organisation",
-    "nothing": "Rien à afficher pour ce compte. Contactez l’équipe UbuntuAid si vous attendiez autre chose."
+    "nothing": "Rien à afficher pour ce compte. Contactez l’équipe UbuntuAid si vous attendiez autre chose.",
+    "update": {
+      "status": "Changer le statut",
+      "keep": "Ne pas changer",
+      "notes": "Mes notes",
+      "notesHint": "Seuls vous et l’équipe UbuntuAid pouvez les voir. N’écrivez rien que la personne ne voudrait pas voir partagé.",
+      "save": "Enregistrer",
+      "wait": "Veuillez patienter…",
+      "saved": "Enregistré.",
+      "finalNote": "Cette demande est clôturée.",
+      "errors": {
+        "invalid": "Vérifiez le formulaire et réessayez.",
+        "transition": "Ce changement de statut n’est pas possible maintenant. Actualisez la page.",
+        "notFound": "Cette demande ne vous est plus attribuée.",
+        "tooMany": "Trop de modifications. Veuillez patienter puis réessayer.",
+        "network": "Un problème est survenu. Veuillez réessayer."
+      }
+    }
   },
   "forgot": {
     "title": "Mot de passe oublié",

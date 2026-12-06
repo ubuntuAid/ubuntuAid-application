@@ -3,8 +3,6 @@ import { locale as rootLocale } from "next/root-params";
 import { hasLocale, NextIntlClientProvider } from "next-intl";
 import { getTranslations } from "next-intl/server";
 import { atkinson } from "@/app/fonts";
-import { Footer } from "@/components/layout/Footer";
-import { Header } from "@/components/layout/Header";
 import { direction, routing } from "@/i18n/routing";
 import "../globals.css";
 
@@ -27,11 +25,7 @@ export default async function RootLayout({
           <a href="#main" className="sr-only focus:not-sr-only focus:p-3">
             {t("skip")}
           </a>
-          <Header />
-          <main id="main" className="flex-1">
-            {children}
-          </main>
-          <Footer />
+          {children}
         </NextIntlClientProvider>
       </body>
     </html>

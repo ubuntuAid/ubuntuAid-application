@@ -406,7 +406,24 @@
     },
     "assignedTitle": "Maombi niliyopewa",
     "partnerTitle": "Maombi ya shirika lako",
-    "nothing": "Hakuna cha kuonyesha kwa akaunti hii. Wasiliana na timu ya UbuntuAid kama ulitarajia kitu."
+    "nothing": "Hakuna cha kuonyesha kwa akaunti hii. Wasiliana na timu ya UbuntuAid kama ulitarajia kitu.",
+    "update": {
+      "status": "Badilisha hali",
+      "keep": "Iache kama ilivyo",
+      "notes": "Maelezo yangu",
+      "notesHint": "Ni wewe tu na timu ya UbuntuAid mnaweza kuyaona. Usiandike kitu ambacho mteja hangependa kishirikishwe.",
+      "save": "Hifadhi",
+      "wait": "Tafadhali subiri…",
+      "saved": "Imehifadhiwa.",
+      "finalNote": "Ombi hili limefungwa.",
+      "errors": {
+        "invalid": "Angalia fomu kisha ujaribu tena.",
+        "transition": "Mabadiliko haya ya hali hayawezekani sasa. Onyesha upya ukurasa.",
+        "notFound": "Ombi hili halijakabidhiwa kwako tena.",
+        "tooMany": "Mabadiliko mengi mno. Tafadhali subiri kisha ujaribu tena.",
+        "network": "Hitilafu imetokea. Tafadhali jaribu tena."
+      }
+    }
   },
   "forgot": {
     "title": "Umesahau nenosiri",
