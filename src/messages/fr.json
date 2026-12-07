@@ -1,0 +1,470 @@
+{
+  "nav": {
+    "help": "Demander de l’aide",
+    "guides": "Guides",
+    "lawyers": "Nos juristes",
+    "about": "À propos",
+    "signIn": "Se connecter",
+    "main": "Navigation principale",
+    "menu": "Menu",
+    "language": "Langue",
+    "skip": "Aller au contenu"
+  },
+  "footer": {
+    "rights": "© UbuntuAid",
+    "links": {
+      "help": "Aide",
+      "guides": "Guides",
+      "lawyers": "Juristes",
+      "about": "À propos",
+      "status": "Suivre votre demande",
+      "offer": "Proposer de l’aide",
+      "terms": "Conditions",
+      "privacy": "Confidentialité"
+    },
+    "columns": {
+      "help": "Demander de l’aide",
+      "lawyers": "Juristes",
+      "about": "À propos"
+    }
+  },
+  "home": {
+    "metaTitle": "UbuntuAid: Aide juridique gratuite pour les réfugiés",
+    "ubuntuTitle": "Le sens d’Ubuntu",
+    "ubuntu": "Ubuntu (ou-boun-tou) signifie « l’humanité envers les autres ». UbuntuAid apporte cet esprit aux réfugiés et aux demandeurs d’asile.",
+    "title": "Aide juridique gratuite pour les réfugiés",
+    "intro": "Expliquez-nous votre problème. Un juriste vérifié peut vous aider, sans créer de compte.",
+    "getHelp": "Demander de l’aide",
+    "offerAid": "Proposer de l’aide",
+    "asked": "Vous avez déjà demandé de l’aide ?",
+    "checkRequest": "Suivre votre demande",
+    "how": {
+      "title": "Comment ça marche",
+      "verified": "Juristes vérifiés",
+      "free": "Aide juridique gratuite",
+      "language": "Dans votre langue",
+      "tell": "Expliquez-nous votre problème",
+      "find": "Notre équipe trouve un juriste",
+      "contact": "Le juriste vous contacte"
+    },
+    "ways": {
+      "title": "Contactez-nous à votre façon",
+      "soon": "Bientôt disponible",
+      "web": {
+        "title": "Web",
+        "text": "Répondez à quelques questions sur ce site."
+      },
+      "sms": {
+        "title": "SMS",
+        "text": "Demandez par SMS depuis n’importe quel téléphone."
+      },
+      "call": {
+        "title": "Appel téléphonique",
+        "text": "Appelez, nous vous aidons à faire votre demande."
+      },
+      "intro": "Aucun compte n’est nécessaire pour demander de l’aide. Choisissez ce qui vous convient."
+    },
+    "topics": {
+      "title": "Trouver de l’aide par thème",
+      "guides": "Guides",
+      "lawyers": "Juristes"
+    },
+    "lawyers": {
+      "title": "Nos juristes",
+      "none": "Nos premiers juristes apparaîtront ici, après vérification par notre équipe.",
+      "all": "Voir tous les juristes",
+      "checked": "Chacun a été vérifié par notre équipe.",
+      "inviteTitle": "Vous êtes juriste ?",
+      "inviteText": "Les parajuristes et les organisations d’aide juridique sont aussi les bienvenus.",
+      "invite": "Rejoindre nos juristes"
+    },
+    "forLawyers": {
+      "label": "Pour les juristes",
+      "title": "Offrez votre expertise",
+      "text": "Rejoignez-nous comme avocat, parajuriste ou organisation d’aide juridique. Notre équipe vérifie chaque candidature."
+    },
+    "photoAlt": "Des personnes portant leurs affaires sur une route en terre",
+    "trust": {
+      "free": {
+        "title": "Aide gratuite",
+        "text": "Demander de l’aide ne coûte rien."
+      },
+      "verified": {
+        "title": "Vérifiés par notre équipe",
+        "text": "Nous vérifions chaque juriste avant qu’il reçoive une demande."
+      },
+      "private": {
+        "title": "Vos informations restent privées",
+        "text": "Votre numéro et votre récit sont réservés à notre équipe et au juriste désigné."
+      }
+    },
+    "headline": "Aide juridique gratuite <accent>pour les réfugiés</accent>",
+    "howArt": {
+      "step": "Étape 1 sur 6",
+      "question": "De quelle aide avez-vous besoin ?",
+      "asylum": "Asile et statut de réfugié",
+      "work": "Travail et emploi",
+      "housing": "Logement",
+      "family": "Famille et enfants",
+      "next": "Suivant",
+      "lawyerName": "Amina K.",
+      "verifiedLawyer": "Juriste vérifié",
+      "city": "Kampala",
+      "speaks": "Anglais · Kiswahili",
+      "request": "Demande",
+      "assigned": "Un juriste vérifié vous a été attribué.",
+      "contact": "Il vous contactera par téléphone."
+    },
+    "channelsArt": {
+      "label": "Question juridique",
+      "question": "Comment obtenir une carte de réfugié ?",
+      "guideLabel": "Guide juridique",
+      "guideTitle": "Obtenir votre carte de réfugié",
+      "guideText": "Étape par étape, en mots simples.",
+      "lawyerName": "Joseph M.",
+      "verifiedLawyer": "Juriste vérifié",
+      "reply": "Je peux vous aider à faire la demande. Apportez vos papiers, nous les verrons ensemble."
+    },
+    "strip": {
+      "free": "Gratuit",
+      "confidential": "Confidentiel"
+    },
+    "finder": {
+      "title": "Nous trouvons le juriste pour vous",
+      "intro": "Inutile de chercher. Notre équipe vérifie chaque juriste et vous met en relation avec le bon.",
+      "meet": "Découvrir nos juristes",
+      "steps": {
+        "checked": {
+          "title": "Chaque juriste est vérifié",
+          "text": "Notre équipe vérifie chaque juriste avant qu’il puisse aider qui que ce soit."
+        },
+        "read": {
+          "title": "Nous lisons votre demande",
+          "text": "Nous regardons le problème, la langue, le lieu et l’urgence."
+        },
+        "pick": {
+          "title": "Nous choisissons le bon juriste",
+          "text": "Selon votre problème et votre langue, gratuitement."
+        }
+      },
+      "art": {
+        "applicant": "Amina K.",
+        "application": "Candidature de juriste",
+        "todoCheck1": "Inscription confirmée",
+        "todoCheck2": "Références vérifiées",
+        "todoCheck3": "Entretien effectué",
+        "verified": "Vérifié",
+        "request": "Demande",
+        "asylum": "Asile",
+        "language": "Kiswahili",
+        "city": "Kampala",
+        "urgent": "Urgent",
+        "verifiedLawyer": "Juriste vérifié",
+        "matched": "Choisi",
+        "willCall": "Votre juriste vous appellera"
+      }
+    }
+  },
+  "about": {
+    "title": "À propos d’UbuntuAid",
+    "why": "Nous voulons que les réfugiés puissent accéder à la justice, comprendre la loi et s’en servir.",
+    "ubuntu": "Ubuntu (ou-boun-tou) signifie « l’humanité envers les autres ». UbuntuAid apporte cet esprit aux réfugiés et aux demandeurs d’asile.",
+    "ubuntuTitle": "Ce que signifie Ubuntu"
+  },
+  "providers": {
+    "title": "Nos juristes",
+    "intro": "Avocats, parajuristes et organisations d’aide juridique vérifiés.",
+    "empty": "Aucun juriste pour le moment.",
+    "demo": "Profil de démonstration : personne fictive",
+    "verified": "Vérifié",
+    "proBono": "Aide gratuite (pro bono)",
+    "call": "Appeler",
+    "type": {
+      "lawyer": "Avocat",
+      "paralegal": "Parajuriste",
+      "organisation": "Organisation"
+    },
+    "sections": {
+      "experience": "Expérience professionnelle",
+      "education": "Formation",
+      "publications": "Publications",
+      "honours": "Distinctions",
+      "associations": "Associations",
+      "engagements": "Conférences"
+    },
+    "count": "{count, plural, one {# profil} other {# profils}}",
+    "view": "Voir le profil",
+    "languages": "Langues",
+    "areas": "Domaines",
+    "about": "Présentation",
+    "locations": "Lieu",
+    "resume": "Expérience et formation",
+    "onPage": "Sur cette page",
+    "helpTitle": "Besoin d’aide juridique ?",
+    "helpText": "Expliquez-nous votre problème. Notre équipe vous met en relation avec un juriste vérifié.",
+    "helpButton": "Demander de l’aide",
+    "filters": {
+      "area": "Thème",
+      "language": "Langue",
+      "district": "District",
+      "any": "Tous",
+      "apply": "Rechercher",
+      "clear": "Effacer les filtres",
+      "none": "Aucun profil ne correspond. Vous pouvez quand même demander de l’aide."
+    }
+  },
+  "notFound": {
+    "title": "Page introuvable"
+  },
+  "languageNames": {
+    "en": "Anglais",
+    "fr": "Français",
+    "sw": "Kiswahili",
+    "ar": "Arabe"
+  },
+  "helpStart": {
+    "title": "Obtenir une aide juridique",
+    "intro": "C’est gratuit. Pas besoin de compte. Il vous faut un téléphone qui reçoit les SMS.",
+    "choose": "Choisissez votre langue",
+    "check": "J’ai déjà fait une demande. La suivre"
+  },
+  "help": {
+    "progress": "Étape # sur %",
+    "next": "Suivant",
+    "back": "Retour",
+    "wait": "Veuillez patienter…",
+    "unavailable": "Le service ne fonctionne pas pour le moment. Réessayez plus tard.",
+    "issue": {
+      "title": "De quoi s’agit-il ?"
+    },
+    "describe": {
+      "title": "Que s’est-il passé ?",
+      "hint": "Écrivez quelques phrases, avec vos mots."
+    },
+    "location": {
+      "title": "Où êtes-vous ?",
+      "label": "Ville, district ou camp",
+      "hint": "Vous pouvez laisser vide."
+    },
+    "phone": {
+      "title": "Votre numéro de téléphone",
+      "label": "Numéro de téléphone",
+      "hint": "Commencez par l’indicatif : +256 Ouganda, +254 Kenya. Nous enverrons un code par SMS."
+    },
+    "code": {
+      "title": "Entrez le code",
+      "label": "Code à 6 chiffres",
+      "hint": "Envoyé par SMS au #.",
+      "resend": "Envoyer un nouveau code",
+      "resent": "Un nouveau code arrive."
+    },
+    "consent": {
+      "title": "Êtes-vous d’accord ?",
+      "text": "L’équipe UbuntuAid lira votre demande. Nous pouvons la transmettre, avec votre numéro, à un aidant juridique que nous avons vérifié, pour qu’il vous aide.",
+      "agree": "Oui, je suis d’accord",
+      "send": "Envoyer ma demande"
+    },
+    "done": {
+      "title": "Nous avons reçu votre demande",
+      "code": "Votre code de référence :",
+      "keep": "Notez-le maintenant. Il faut ce code pour suivre votre demande.",
+      "next": "Notre équipe lira votre demande et cherchera un aidant.",
+      "check": "Suivre ma demande"
+    },
+    "errors": {
+      "chooseIssue": "Choisissez une réponse.",
+      "describeMore": "Écrivez un peu plus.",
+      "tooLong": "C’est trop long.",
+      "phone": "Vérifiez le numéro. Commencez par + et l’indicatif.",
+      "code": "Code erroné ou expiré. Réessayez ou demandez-en un nouveau.",
+      "consent": "Nous ne pouvons l’envoyer qu’avec votre accord.",
+      "confirmAgain": "Confirmez à nouveau votre téléphone.",
+      "tooMany": "Trop d’essais. Réessayez plus tard.",
+      "notAccepted": "Nous ne pouvons pas accepter cette demande.",
+      "smsFailed": "Impossible d’envoyer le SMS. Réessayez plus tard.",
+      "network": "Un problème est survenu. Réessayez."
+    }
+  },
+  "status": {
+    "title": "Suivre ma demande",
+    "intro": "Voyez où en est votre demande.",
+    "code": "Code de référence",
+    "codeHint": "Par exemple UA-7K3P",
+    "digits": "Les 4 derniers chiffres de votre numéro",
+    "check": "Vérifier",
+    "wait": "Veuillez patienter…",
+    "values": {
+      "new": "Reçue",
+      "triaged": "En cours d’examen",
+      "assigned": "Confiée à un juriste",
+      "in_progress": "Un juriste s’en occupe",
+      "referred": "Orientée vers un autre service",
+      "closed": "Clôturée"
+    },
+    "errors": {
+      "invalid": "Entrez le code et 4 chiffres.",
+      "notFound": "Aucune demande ne correspond.",
+      "tooMany": "Trop d’essais. Réessayez plus tard.",
+      "network": "Un problème est survenu. Réessayez."
+    }
+  },
+  "offer": {
+    "title": "Proposer une aide juridique",
+    "intro": "Pour les avocats, parajuristes et organisations d’aide juridique. Notre équipe vérifie chaque candidature.",
+    "unavailable": "Les candidatures sont indisponibles pour le moment.",
+    "fields": {
+      "name": "Votre nom ou celui de l’organisation",
+      "type": "Vous êtes",
+      "practiceAreas": "Domaines où vous pouvez aider",
+      "languages": "Langues parlées",
+      "district": "Ville ou district",
+      "country": "Pays",
+      "barNumber": "Numéro au barreau ou d’enregistrement",
+      "phone": "Numéro de téléphone",
+      "email": "E-mail",
+      "password": "Choisissez un mot de passe",
+      "bio": "Courte présentation (facultatif)",
+      "consentToChecks": "Accord aux vérifications",
+      "acceptsProBono": "Je peux aider gratuitement (pro bono)"
+    },
+    "hints": {
+      "barNumber": "Si vous en avez un. N’envoyez pas de pièces d’identité.",
+      "phone": "Avec l’indicatif, par exemple +256…",
+      "email": "Il servira à vous connecter.",
+      "password": "Au moins 10 caractères."
+    },
+    "types": {
+      "lawyer": "Avocat",
+      "paralegal": "Parajuriste",
+      "organisation": "Organisation"
+    },
+    "countries": {
+      "UG": "Ouganda",
+      "KE": "Kenya"
+    },
+    "consent": "J’accepte qu’UbuntuAid vérifie mes informations et qualifications.",
+    "send": "Envoyer la candidature",
+    "wait": "Veuillez patienter…",
+    "errors": {
+      "invalid": "Veuillez vérifier :",
+      "tooMany": "Trop d’essais. Réessayez plus tard.",
+      "notAccepted": "Nous ne pouvons pas accepter cette candidature.",
+      "network": "Un problème est survenu. Réessayez."
+    },
+    "sections": {
+      "you": "Vous",
+      "work": "Votre travail",
+      "where": "Où vous êtes",
+      "account": "Contact et connexion"
+    }
+  },
+  "received": {
+    "title": "Nous allons examiner votre candidature",
+    "intro": "Merci. L’équipe UbuntuAid vérifie chaque candidature.",
+    "next": "Votre profil n’est pas public et vous ne voyez aucune demande avant notre accord. Connectez-vous pour voir le statut. Si vous avez déjà postulé avec cet e-mail, utilisez ce mot de passe.",
+    "signIn": "Se connecter"
+  },
+  "login": {
+    "title": "Se connecter",
+    "email": "E-mail",
+    "password": "Mot de passe",
+    "send": "Se connecter",
+    "wait": "Veuillez patienter…",
+    "forgot": "Mot de passe oublié ?",
+    "needHelp": "Besoin d’aide juridique ? Aucun compte n’est nécessaire.",
+    "getHelp": "Demander de l’aide",
+    "errors": {
+      "wrong": "E-mail ou mot de passe incorrect.",
+      "tooMany": "Trop d’essais. Réessayez plus tard.",
+      "network": "Un problème est survenu. Réessayez."
+    }
+  },
+  "dashboard": {
+    "title": "Tableau de bord",
+    "intro": "Votre compte UbuntuAid.",
+    "loading": "Chargement…",
+    "none": "Aucune demande pour le moment.",
+    "location": "Lieu",
+    "phone": "Téléphone",
+    "previous": "Précédent",
+    "next": "Suivant",
+    "signOut": "Se déconnecter",
+    "unavailable": "Chargement impossible. Réessayez plus tard.",
+    "application": {
+      "pending": {
+        "title": "Votre candidature est en cours d’examen",
+        "text": "Notre équipe vérifie vos informations. Les demandes n’apparaîtront qu’après approbation."
+      },
+      "rejected": {
+        "title": "Votre candidature n’a pas été retenue",
+        "text": "Contactez l’équipe UbuntuAid si vous pensez qu’il s’agit d’une erreur."
+      },
+      "suspended": {
+        "title": "Votre compte est suspendu",
+        "text": "Vous ne pouvez pas voir les demandes. Contactez l’équipe UbuntuAid."
+      }
+    },
+    "assignedTitle": "Demandes qui me sont confiées",
+    "partnerTitle": "Demandes de votre organisation",
+    "nothing": "Rien à afficher pour ce compte. Contactez l’équipe UbuntuAid si vous attendiez autre chose.",
+    "update": {
+      "status": "Changer le statut",
+      "keep": "Ne pas changer",
+      "notes": "Mes notes",
+      "notesHint": "Seuls vous et l’équipe UbuntuAid pouvez les voir. N’écrivez rien que la personne ne voudrait pas voir partagé.",
+      "save": "Enregistrer",
+      "wait": "Veuillez patienter…",
+      "saved": "Enregistré.",
+      "finalNote": "Cette demande est clôturée.",
+      "errors": {
+        "invalid": "Vérifiez le formulaire et réessayez.",
+        "transition": "Ce changement de statut n’est pas possible maintenant. Actualisez la page.",
+        "notFound": "Cette demande ne vous est plus attribuée.",
+        "tooMany": "Trop de modifications. Veuillez patienter puis réessayer.",
+        "network": "Un problème est survenu. Veuillez réessayer."
+      }
+    }
+  },
+  "forgot": {
+    "title": "Mot de passe oublié",
+    "intro": "Saisissez votre e-mail : nous vous enverrons un lien pour choisir un nouveau mot de passe.",
+    "email": "E-mail",
+    "send": "Envoyer le lien",
+    "wait": "Veuillez patienter…",
+    "sent": "Si un compte utilise cet e-mail, un lien vous est envoyé.",
+    "errors": {
+      "tooMany": "Trop d’essais. Réessayez plus tard.",
+      "network": "Un problème est survenu. Réessayez."
+    }
+  },
+  "reset": {
+    "title": "Choisissez un nouveau mot de passe",
+    "password": "Nouveau mot de passe",
+    "hint": "Au moins 10 caractères.",
+    "send": "Enregistrer",
+    "wait": "Veuillez patienter…",
+    "done": "Votre mot de passe est modifié.",
+    "signIn": "Se connecter",
+    "again": "Demander un nouveau lien",
+    "errors": {
+      "invalid": "Ce lien est invalide ou expiré. Demandez-en un nouveau.",
+      "short": "Utilisez au moins 10 caractères.",
+      "tooMany": "Trop d’essais. Réessayez plus tard.",
+      "network": "Un problème est survenu. Réessayez."
+    }
+  },
+  "guides": {
+    "title": "Guides par thème",
+    "intro": "Des informations simples sur vos droits, vérifiées par un juriste avant publication.",
+    "none": "Pas encore de guide.",
+    "getHelp": "Demander de l’aide"
+  },
+  "terms": {
+    "title": "Conditions d’utilisation",
+    "pending": "Cette page est en cours de rédaction. Un juriste la relira avant le lancement d’UbuntuAid."
+  },
+  "privacy": {
+    "title": "Confidentialité",
+    "pending": "Cette page est en cours de rédaction. Un juriste la relira avant le lancement d’UbuntuAid."
+  }
+}

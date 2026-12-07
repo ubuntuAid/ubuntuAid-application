@@ -1,0 +1,152 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-blue: #0a72ba;
+  --color-brand-green: #6aa84f;
+  /* Darker green for text and buttons: brand green with white fails AA contrast. */
+  --color-brand-green-dark: #3f7a2a;
+}
+
+@theme inline {
+  /* Resolved per language below. */
+  --font-sans: var(--font-app);
+}
+
+:root {
+  --font-app: var(--font-atkinson), system-ui, sans-serif;
+}
+
+/* Atkinson has no Arabic glyphs: use system fonts, with nothing to download. */
+:root:lang(ar) {
+  --font-app:
+    "Noto Sans Arabic", "Noto Naskh Arabic", "Segoe UI", Tahoma, system-ui,
+    sans-serif;
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-brand-blue);
+  outline-offset: 2px;
+}
+/* Mobile menu: slides in from the end side (left in Arabic). */
+@media (prefers-reduced-motion: no-preference) {
+  details[open] > .menu-panel {
+    animation: menu-in 0.2s ease-out;
+  }
+}
+
+@keyframes menu-in {
+  from {
+    translate: var(--menu-from, 100%) 0;
+  }
+}
+
+:root:dir(rtl) {
+  --menu-from: -100%;
+}
+
+/* Small movements, only for people who have not asked for less motion. */
+@media (prefers-reduced-motion: no-preference) {
+  .button-motion {
+    transition:
+      translate 0.15s ease,
+      box-shadow 0.15s ease,
+      filter 0.15s ease;
+  }
+
+  .button-motion:not(:disabled):hover {
+    translate: 0 -2px;
+    box-shadow: 0 6px 14px rgb(30 41 59 / 18%);
+  }
+
+  .button-motion:not(:disabled):active {
+    translate: 0 0;
+    box-shadow: none;
+  }
+
+  /* Topic icons pop in when scrolled to (phones have no hover)... */
+  @supports (animation-timeline: view()) {
+    .topic-icon {
+      animation: icon-in linear both;
+      animation-timeline: view();
+      animation-range: entry 30% cover 35%;
+    }
+  }
+
+  /* ...and tilt when the card is pointed at or focused. */
+  .topic-icon svg {
+    transition:
+      rotate 0.2s ease,
+      scale 0.2s ease;
+  }
+
+  .topic-card:is(:hover, :focus-within) .topic-icon svg {
+    rotate: -8deg;
+    scale: 1.2;
+  }
+}
+
+@keyframes icon-in {
+  from {
+    opacity: 0;
+    scale: 0.4;
+  }
+}
+
+/*
+ * "We find the lawyer for you". The styles in the markup are the final state, so
+ * with reduced motion nothing moves. Animations restart when a step is shown.
+ */
+@media (prefers-reduced-motion: no-preference) {
+  .finder-pop {
+    animation: finder-pop 0.4s ease-out both;
+  }
+
+  .finder-dim {
+    animation: finder-dim 0.6s ease 1s both;
+  }
+
+  .finder[data-paused="true"] :is(.finder-pop, .finder-dim) {
+    animation-play-state: paused;
+  }
+}
+
+@keyframes finder-pop {
+  from {
+    opacity: 0;
+    scale: 0.6;
+  }
+}
+
+@keyframes finder-dim {
+  from {
+    opacity: 1;
+  }
+}
+
+/* Hero shapes (HeroShapes.tsx): still unless motion is welcome. */
+@media (prefers-reduced-motion: no-preference) {
+  .drift {
+    animation: drift ease-in-out infinite alternate;
+  }
+}
+
+@keyframes drift {
+  to {
+    translate: 14px -28px;
+    rotate: 45deg;
+  }
+}
+
+/* Dropdowns: our own arrow, so it keeps its distance from the edge. */
+select {
+  appearance: none;
+  padding-inline-end: 2.75rem;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23404040' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-size: 1.25rem;
+  background-position: right 1rem center;
+}
+
+[dir="rtl"] select {
+  background-position: left 1rem center;
+}

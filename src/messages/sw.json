@@ -1,0 +1,470 @@
+{
+  "nav": {
+    "help": "Pata msaada",
+    "guides": "Miongozo",
+    "lawyers": "Wanasheria wetu",
+    "about": "Kuhusu",
+    "signIn": "Ingia",
+    "main": "Urambazaji mkuu",
+    "menu": "Menyu",
+    "language": "Lugha",
+    "skip": "Ruka hadi maudhui"
+  },
+  "footer": {
+    "rights": "© UbuntuAid",
+    "links": {
+      "help": "Msaada",
+      "guides": "Miongozo",
+      "lawyers": "Wanasheria",
+      "about": "Kuhusu",
+      "status": "Angalia ombi lako",
+      "offer": "Toa msaada",
+      "terms": "Masharti",
+      "privacy": "Faragha"
+    },
+    "columns": {
+      "help": "Pata msaada",
+      "lawyers": "Wanasheria",
+      "about": "Kuhusu"
+    }
+  },
+  "home": {
+    "metaTitle": "UbuntuAid: Msaada wa kisheria bila malipo kwa wakimbizi",
+    "ubuntuTitle": "Maana ya Ubuntu",
+    "ubuntu": "Ubuntu inamaanisha “utu kwa wengine”. UbuntuAid inaleta moyo huo kwa wakimbizi na waomba hifadhi.",
+    "title": "Msaada wa kisheria bila malipo kwa wakimbizi",
+    "intro": "Tueleze tatizo lako. Mwanasheria aliyethibitishwa anaweza kukusaidia, bila kufungua akaunti.",
+    "getHelp": "Pata msaada",
+    "offerAid": "Toa msaada",
+    "asked": "Umeshaomba msaada?",
+    "checkRequest": "Angalia ombi lako",
+    "how": {
+      "title": "Jinsi inavyofanya kazi",
+      "verified": "Wanasheria waliothibitishwa",
+      "free": "Msaada wa kisheria bila malipo",
+      "language": "Kwa lugha yako",
+      "tell": "Tueleze tatizo lako",
+      "find": "Timu yetu inatafuta mwanasheria",
+      "contact": "Mwanasheria anawasiliana nawe"
+    },
+    "ways": {
+      "title": "Wasiliana nasi kwa njia yako",
+      "soon": "Inakuja hivi karibuni",
+      "web": {
+        "title": "Tovuti",
+        "text": "Jibu maswali machache mafupi kwenye tovuti hii."
+      },
+      "sms": {
+        "title": "SMS",
+        "text": "Omba kwa ujumbe mfupi kutoka simu yoyote."
+      },
+      "call": {
+        "title": "Kupiga simu",
+        "text": "Piga simu tukusaidie kutuma ombi."
+      },
+      "intro": "Huhitaji akaunti kuomba msaada. Chagua njia inayokufaa."
+    },
+    "topics": {
+      "title": "Pata msaada kwa mada",
+      "guides": "Miongozo",
+      "lawyers": "Wanasheria"
+    },
+    "lawyers": {
+      "title": "Wanasheria wetu",
+      "none": "Wanasheria wetu wa kwanza wataonekana hapa baada ya timu yetu kuwakagua.",
+      "all": "Ona wanasheria wote",
+      "checked": "Kila mmoja amekaguliwa na timu yetu.",
+      "inviteTitle": "Wewe ni mwanasheria?",
+      "inviteText": "Wasaidizi wa kisheria na mashirika ya msaada wa kisheria pia wanakaribishwa.",
+      "invite": "Jiunge nasi"
+    },
+    "forLawyers": {
+      "label": "Kwa wanasheria",
+      "title": "Toa utaalamu wako",
+      "text": "Jiunge kama mwanasheria, msaidizi wa kisheria au shirika la msaada wa kisheria. Timu yetu hukagua kila ombi."
+    },
+    "photoAlt": "Watu wakiwa wamebeba mali zao kwenye barabara ya vumbi",
+    "trust": {
+      "free": {
+        "title": "Msaada bila malipo",
+        "text": "Kuomba msaada hakuna gharama."
+      },
+      "verified": {
+        "title": "Wamekaguliwa na timu yetu",
+        "text": "Tunathibitisha kila mwanasheria kabla hajapokea ombi."
+      },
+      "private": {
+        "title": "Taarifa zako ni siri",
+        "text": "Nambari yako ya simu na maelezo yako ni kwa timu yetu na mwanasheria tunayemchagua."
+      }
+    },
+    "headline": "Msaada wa kisheria bila malipo <accent>kwa wakimbizi</accent>",
+    "howArt": {
+      "step": "Hatua ya 1 kati ya 6",
+      "question": "Unahitaji msaada kuhusu nini?",
+      "asylum": "Hifadhi na ukimbizi",
+      "work": "Kazi na ajira",
+      "housing": "Makazi",
+      "family": "Familia na watoto",
+      "next": "Endelea",
+      "lawyerName": "Amina K.",
+      "verifiedLawyer": "Mwanasheria aliyethibitishwa",
+      "city": "Kampala",
+      "speaks": "Kiingereza · Kiswahili",
+      "request": "Ombi",
+      "assigned": "Umepewa mwanasheria aliyethibitishwa.",
+      "contact": "Atawasiliana nawe kwa simu."
+    },
+    "channelsArt": {
+      "label": "Swali la kisheria",
+      "question": "Ninawezaje kupata kitambulisho cha mkimbizi?",
+      "guideLabel": "Mwongozo wa kisheria",
+      "guideTitle": "Kupata kitambulisho chako cha mkimbizi",
+      "guideText": "Hatua kwa hatua, kwa maneno rahisi.",
+      "lawyerName": "Joseph M.",
+      "verifiedLawyer": "Mwanasheria aliyethibitishwa",
+      "reply": "Ninaweza kukusaidia kuomba. Leta hati ulizonazo tuzipitie pamoja."
+    },
+    "strip": {
+      "free": "Bila malipo",
+      "confidential": "Siri"
+    },
+    "finder": {
+      "title": "Tunakutafutia mwanasheria",
+      "intro": "Huhitaji kutafuta. Timu yetu hukagua kila mwanasheria na kukuunganisha na anayefaa.",
+      "meet": "Wafahamu wanasheria wetu",
+      "steps": {
+        "checked": {
+          "title": "Kila mwanasheria hukaguliwa",
+          "text": "Timu yetu humthibitisha kila mwanasheria kabla hajamsaidia mtu yeyote."
+        },
+        "read": {
+          "title": "Tunasoma ombi lako",
+          "text": "Tunaangalia tatizo, lugha, mahali na uharaka."
+        },
+        "pick": {
+          "title": "Tunachagua mwanasheria anayefaa",
+          "text": "Kulingana na tatizo na lugha yako, bila malipo."
+        }
+      },
+      "art": {
+        "applicant": "Amina K.",
+        "application": "Ombi la mwanasheria",
+        "todoCheck1": "Usajili umethibitishwa",
+        "todoCheck2": "Marejeo yamekaguliwa",
+        "todoCheck3": "Mahojiano yamefanyika",
+        "verified": "Amethibitishwa",
+        "request": "Ombi",
+        "asylum": "Hifadhi",
+        "language": "Kiswahili",
+        "city": "Kampala",
+        "urgent": "Haraka",
+        "verifiedLawyer": "Mwanasheria aliyethibitishwa",
+        "matched": "Amechaguliwa",
+        "willCall": "Mwanasheria wako atakupigia"
+      }
+    }
+  },
+  "about": {
+    "title": "Kuhusu UbuntuAid",
+    "why": "Tunataka wakimbizi waweze kupata haki, waielewe sheria na kuitumia.",
+    "ubuntu": "Ubuntu inamaanisha “utu kwa wengine”. UbuntuAid inaleta moyo huo kwa wakimbizi na waomba hifadhi.",
+    "ubuntuTitle": "Maana ya Ubuntu"
+  },
+  "providers": {
+    "title": "Wanasheria wetu",
+    "intro": "Wanasheria, wasaidizi wa kisheria na mashirika yaliyothibitishwa.",
+    "empty": "Bado hakuna wanasheria walioorodheshwa.",
+    "demo": "Wasifu wa majaribio: si mtu halisi",
+    "verified": "Amethibitishwa",
+    "proBono": "Msaada wa bure",
+    "call": "Piga simu",
+    "type": {
+      "lawyer": "Wakili",
+      "paralegal": "Msaidizi wa kisheria",
+      "organisation": "Shirika"
+    },
+    "sections": {
+      "experience": "Uzoefu wa kazi",
+      "education": "Elimu",
+      "publications": "Machapisho",
+      "honours": "Tuzo na heshima",
+      "associations": "Uanachama",
+      "engagements": "Mihadhara"
+    },
+    "count": "{count, plural, one {Wasifu #} other {Wasifu #}}",
+    "view": "Ona wasifu",
+    "languages": "Lugha",
+    "areas": "Maeneo ya sheria",
+    "about": "Kuhusu",
+    "locations": "Mahali",
+    "resume": "Uzoefu na elimu",
+    "onPage": "Kwenye ukurasa huu",
+    "helpTitle": "Unahitaji msaada wa kisheria?",
+    "helpText": "Tueleze tatizo lako. Timu yetu itakuunganisha na mwanasheria aliyethibitishwa.",
+    "helpButton": "Pata msaada",
+    "filters": {
+      "area": "Mada",
+      "language": "Lugha",
+      "district": "Wilaya",
+      "any": "Yoyote",
+      "apply": "Tafuta",
+      "clear": "Ondoa vichujio",
+      "none": "Hakuna wasifu unaolingana. Bado unaweza kuomba msaada."
+    }
+  },
+  "notFound": {
+    "title": "Ukurasa haukupatikana"
+  },
+  "languageNames": {
+    "en": "Kiingereza",
+    "fr": "Kifaransa",
+    "sw": "Kiswahili",
+    "ar": "Kiarabu"
+  },
+  "helpStart": {
+    "title": "Pata msaada wa kisheria",
+    "intro": "Ni bure. Huhitaji akaunti. Unahitaji simu inayopokea SMS.",
+    "choose": "Chagua lugha yako",
+    "check": "Nimeshaomba. Angalia ombi langu"
+  },
+  "help": {
+    "progress": "Hatua # kati ya %",
+    "next": "Endelea",
+    "back": "Rudi",
+    "wait": "Tafadhali subiri…",
+    "unavailable": "Huduma haifanyi kazi kwa sasa. Jaribu tena baadaye.",
+    "issue": {
+      "title": "Tatizo lako linahusu nini?"
+    },
+    "describe": {
+      "title": "Nini kilitokea?",
+      "hint": "Andika sentensi chache kwa maneno yako."
+    },
+    "location": {
+      "title": "Uko wapi?",
+      "label": "Mji, wilaya au makazi",
+      "hint": "Unaweza kuacha wazi."
+    },
+    "phone": {
+      "title": "Nambari yako ya simu",
+      "label": "Nambari ya simu",
+      "hint": "Anza na msimbo wa nchi: +256 Uganda, +254 Kenya. Tutakutumia nambari kwa SMS."
+    },
+    "code": {
+      "title": "Weka nambari",
+      "label": "Nambari ya tarakimu 6",
+      "hint": "Tumeituma kwa SMS kwa #.",
+      "resend": "Tuma nambari mpya",
+      "resent": "Nambari mpya inakuja."
+    },
+    "consent": {
+      "title": "Je, unakubali?",
+      "text": "Timu ya UbuntuAid itasoma ombi lako. Tunaweza kulishiriki, pamoja na nambari yako ya simu, na msaidizi wa kisheria tuliyemthibitisha ili akusaidie.",
+      "agree": "Ndiyo, nakubali",
+      "send": "Tuma ombi langu"
+    },
+    "done": {
+      "title": "Tumepokea ombi lako",
+      "code": "Nambari yako ya kumbukumbu:",
+      "keep": "Iandike sasa. Utaihitaji kuangalia ombi lako.",
+      "next": "Timu yetu itasoma ombi lako na kutafuta msaidizi.",
+      "check": "Angalia ombi langu"
+    },
+    "errors": {
+      "chooseIssue": "Chagua moja.",
+      "describeMore": "Tafadhali andika zaidi kidogo.",
+      "tooLong": "Maandishi ni marefu mno.",
+      "phone": "Angalia nambari. Anza na + na msimbo wa nchi.",
+      "code": "Nambari si sahihi au imeisha muda. Jaribu tena au omba mpya.",
+      "consent": "Tunaweza kutuma ombi lako tu ukikubali.",
+      "confirmAgain": "Tafadhali thibitisha simu yako tena.",
+      "tooMany": "Umejaribu mara nyingi mno. Jaribu baadaye.",
+      "notAccepted": "Hatuwezi kupokea ombi hili.",
+      "smsFailed": "Hatukuweza kutuma SMS. Jaribu baadaye.",
+      "network": "Hitilafu imetokea. Tafadhali jaribu tena."
+    }
+  },
+  "status": {
+    "title": "Angalia ombi langu",
+    "intro": "Ona ombi lako limefika wapi.",
+    "code": "Nambari ya kumbukumbu",
+    "codeHint": "Kwa mfano UA-7K3P",
+    "digits": "Tarakimu 4 za mwisho za nambari ya simu",
+    "check": "Angalia",
+    "wait": "Tafadhali subiri…",
+    "values": {
+      "new": "Limepokelewa",
+      "triaged": "Linakaguliwa",
+      "assigned": "Limepewa mwanasheria",
+      "in_progress": "Mwanasheria analishughulikia",
+      "referred": "Limepelekwa kwa huduma nyingine",
+      "closed": "Limefungwa"
+    },
+    "errors": {
+      "invalid": "Weka nambari ya kumbukumbu na tarakimu 4.",
+      "notFound": "Hatukupata ombi lenye maelezo haya.",
+      "tooMany": "Umejaribu mara nyingi mno. Jaribu baadaye.",
+      "network": "Hitilafu imetokea. Tafadhali jaribu tena."
+    }
+  },
+  "offer": {
+    "title": "Toa msaada wa kisheria",
+    "intro": "Kwa wanasheria, wasaidizi wa kisheria na mashirika ya msaada wa kisheria. Timu yetu hukagua kila ombi.",
+    "unavailable": "Maombi hayafanyi kazi kwa sasa. Jaribu baadaye.",
+    "fields": {
+      "name": "Jina lako au la shirika",
+      "type": "Wewe ni",
+      "practiceAreas": "Maeneo unayoweza kusaidia",
+      "languages": "Lugha unazozungumza",
+      "district": "Mji au wilaya",
+      "country": "Nchi",
+      "barNumber": "Nambari ya uwakili au usajili",
+      "phone": "Nambari ya simu",
+      "email": "Barua pepe",
+      "password": "Chagua nenosiri",
+      "bio": "Maelezo mafupi (si lazima)",
+      "consentToChecks": "Idhini ya ukaguzi",
+      "acceptsProBono": "Ninaweza kusaidia bila malipo (pro bono)"
+    },
+    "hints": {
+      "barNumber": "Kama unayo. Usitume hati za utambulisho.",
+      "phone": "Pamoja na msimbo wa nchi, kwa mfano +256…",
+      "email": "Utaitumia kuingia.",
+      "password": "Angalau herufi 10."
+    },
+    "types": {
+      "lawyer": "Mwanasheria",
+      "paralegal": "Msaidizi wa kisheria",
+      "organisation": "Shirika"
+    },
+    "countries": {
+      "UG": "Uganda",
+      "KE": "Kenya"
+    },
+    "consent": "Nakubali UbuntuAid ikague taarifa na sifa zangu.",
+    "send": "Tuma maombi",
+    "wait": "Tafadhali subiri…",
+    "errors": {
+      "invalid": "Tafadhali angalia:",
+      "tooMany": "Umejaribu mara nyingi mno. Jaribu baadaye.",
+      "notAccepted": "Hatuwezi kupokea ombi hili.",
+      "network": "Hitilafu imetokea. Tafadhali jaribu tena."
+    },
+    "sections": {
+      "you": "Kukuhusu",
+      "work": "Kazi yako",
+      "where": "Mahali ulipo",
+      "account": "Mawasiliano na kuingia"
+    }
+  },
+  "received": {
+    "title": "Tutakagua maombi yako",
+    "intro": "Asante. Timu ya UbuntuAid hukagua kila ombi.",
+    "next": "Wasifu wako hautaonekana, wala hutaona ombi lolote, hadi tuidhinishe. Unaweza kuingia kuona hali. Kama uliomba awali kwa barua pepe hii, tumia nenosiri lile.",
+    "signIn": "Ingia"
+  },
+  "login": {
+    "title": "Ingia",
+    "email": "Barua pepe",
+    "password": "Nenosiri",
+    "send": "Ingia",
+    "wait": "Tafadhali subiri…",
+    "forgot": "Umesahau nenosiri?",
+    "needHelp": "Unahitaji msaada wa kisheria? Huhitaji akaunti.",
+    "getHelp": "Pata msaada",
+    "errors": {
+      "wrong": "Barua pepe au nenosiri si sahihi.",
+      "tooMany": "Umejaribu mara nyingi mno. Jaribu baadaye.",
+      "network": "Hitilafu imetokea. Tafadhali jaribu tena."
+    }
+  },
+  "dashboard": {
+    "title": "Dashibodi",
+    "intro": "Akaunti yako ya UbuntuAid.",
+    "loading": "Inapakia…",
+    "none": "Bado hakuna maombi.",
+    "location": "Mahali",
+    "phone": "Simu",
+    "previous": "Iliyotangulia",
+    "next": "Inayofuata",
+    "signOut": "Ondoka",
+    "unavailable": "Hatuwezi kupakia kwa sasa. Jaribu baadaye.",
+    "application": {
+      "pending": {
+        "title": "Maombi yako yanakaguliwa",
+        "text": "Timu yetu inakagua taarifa zako. Utaona maombi hapa baada ya kuidhinishwa."
+      },
+      "rejected": {
+        "title": "Maombi yako hayakukubaliwa",
+        "text": "Wasiliana na timu ya UbuntuAid ukiona ni kosa."
+      },
+      "suspended": {
+        "title": "Akaunti yako imesimamishwa",
+        "text": "Huwezi kuona maombi kwa sasa. Wasiliana na timu ya UbuntuAid."
+      }
+    },
+    "assignedTitle": "Maombi niliyopewa",
+    "partnerTitle": "Maombi ya shirika lako",
+    "nothing": "Hakuna cha kuonyesha kwa akaunti hii. Wasiliana na timu ya UbuntuAid kama ulitarajia kitu.",
+    "update": {
+      "status": "Badilisha hali",
+      "keep": "Iache kama ilivyo",
+      "notes": "Maelezo yangu",
+      "notesHint": "Ni wewe tu na timu ya UbuntuAid mnaweza kuyaona. Usiandike kitu ambacho mteja hangependa kishirikishwe.",
+      "save": "Hifadhi",
+      "wait": "Tafadhali subiri…",
+      "saved": "Imehifadhiwa.",
+      "finalNote": "Ombi hili limefungwa.",
+      "errors": {
+        "invalid": "Angalia fomu kisha ujaribu tena.",
+        "transition": "Mabadiliko haya ya hali hayawezekani sasa. Onyesha upya ukurasa.",
+        "notFound": "Ombi hili halijakabidhiwa kwako tena.",
+        "tooMany": "Mabadiliko mengi mno. Tafadhali subiri kisha ujaribu tena.",
+        "network": "Hitilafu imetokea. Tafadhali jaribu tena."
+      }
+    }
+  },
+  "forgot": {
+    "title": "Umesahau nenosiri",
+    "intro": "Weka barua pepe yako, tutakutumia kiungo cha kuchagua nenosiri jipya.",
+    "email": "Barua pepe",
+    "send": "Tuma kiungo",
+    "wait": "Tafadhali subiri…",
+    "sent": "Kama kuna akaunti yenye barua pepe hii, kiungo kinatumwa.",
+    "errors": {
+      "tooMany": "Umejaribu mara nyingi mno. Jaribu baadaye.",
+      "network": "Hitilafu imetokea. Tafadhali jaribu tena."
+    }
+  },
+  "reset": {
+    "title": "Chagua nenosiri jipya",
+    "password": "Nenosiri jipya",
+    "hint": "Angalau herufi 10.",
+    "send": "Hifadhi nenosiri",
+    "wait": "Tafadhali subiri…",
+    "done": "Nenosiri lako limebadilishwa.",
+    "signIn": "Ingia",
+    "again": "Omba kiungo kipya",
+    "errors": {
+      "invalid": "Kiungo hiki si sahihi au kimeisha muda. Omba kipya.",
+      "short": "Tumia angalau herufi 10.",
+      "tooMany": "Umejaribu mara nyingi mno. Jaribu baadaye.",
+      "network": "Hitilafu imetokea. Tafadhali jaribu tena."
+    }
+  },
+  "guides": {
+    "title": "Miongozo kwa mada",
+    "intro": "Maelezo rahisi kuhusu haki zako, yaliyokaguliwa na mwanasheria kabla ya kuchapishwa.",
+    "none": "Bado hakuna mwongozo.",
+    "getHelp": "Pata msaada"
+  },
+  "terms": {
+    "title": "Masharti ya matumizi",
+    "pending": "Ukurasa huu unaandikwa. Mwanasheria ataukagua kabla UbuntuAid haijaanza rasmi."
+  },
+  "privacy": {
+    "title": "Faragha",
+    "pending": "Ukurasa huu unaandikwa. Mwanasheria ataukagua kabla UbuntuAid haijaanza rasmi."
+  }
+}
