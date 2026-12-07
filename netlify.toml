@@ -1,0 +1,9 @@
+[build]
+  command = "npm run build"
+  publish = ".next"
+
+# Runs the Next.js app on Netlify (server rendering, proxy.ts, server actions,
+# image optimisation). Without it the `.next` folder is uploaded as plain static
+# files and every page returns 404.
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
